@@ -339,7 +339,7 @@
     "source": "open-meteo-weather",
     "unit": "%",
     "hour_count": 24,
-    "value": 81
+    "value": 81.0
   },
   {
     "city": "izmir",
