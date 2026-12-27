@@ -1,5 +1,11 @@
 # Açık Şehir · Urban Data Türkiye
 
+[![Son 48 saatte sıcaklık ve PM2.5](docs/data/overview.svg)](https://onurcan-b.github.io/acik-sehir/)
+
+[Şehir atlası](https://onurcan-b.github.io/acik-sehir/) · [Harita verisi](docs/data/atlas.json)
+
+Harita her saat 17 geçe planlanan çalışmada [NOAA METAR](https://aviationweather.gov/) havalimanı sıcaklıklarını ve [USGS](https://earthquake.usgs.gov/) son 7 günlük Türkiye çevresi depremlerini derler. Kapsam eksik olabilir. Acil uyarı sistemi değildir.
+
 İstanbul ve İzmir için saatlik, kaynakları izlenebilir şehir verisi. GitHub Actions verileri toplar; CSV ve JSON dosyaları ile statik dashboard üretir.
 
 ## MVP
@@ -16,6 +22,7 @@ Python 3.11+ (ek paket yok).
 ```bash
 python -m unittest discover -s tests
 python scripts/collect.py
+python atlas_build.py
 python -m http.server 8000 --directory docs
 ```
 Dashboard: http://localhost:8000. Otomatik güncellemeler her saat GitHub Actions ile planlanır. Kaynak arızaları latest.json içinde görünür; eksik veri asla sıfır olarak yazılmaz.
@@ -34,11 +41,11 @@ Dashboard: http://localhost:8000. Otomatik güncellemeler her saat GitHub Action
 - [Open-Meteo Air Quality API](https://open-meteo.com/en/docs/air-quality-api), Copernicus Atmosphere Monitoring Service (CAMS). Model alanı, şehir merkezi koordinatıdır; kent geneli ölçüm değildir.
 - [İBB trafik indeksi](https://data.ibb.gov.tr/dataset/trafik-indeks-degeri-web-servisi), İstanbul Büyükşehir Belediyesi.
 
-Open-Meteo ücretsiz endpoint'i ticari olmayan kullanıma yöneliktir. Verilerin lisansı ve atıf şartları kaynak bazındadır. İBB yeniden yayın koşulları ve canlı erişimi public yayın öncesi doğrulanmalıdır. Repo şimdilik private bir geliştirme prototipidir.
+Open-Meteo ücretsiz endpoint'i ticari olmayan kullanıma yöneliktir. Verilerin lisansı ve atıf şartları kaynak bazındadır. İBB erişimi kesintili olabilir.
 
 ## Yol haritası
 
 - Belediye ölçüm istasyonları ve kalite kontrolü.
 - İSPARK, İETT, İzmir ulaşım ve belediye açık veri kaynakları.
 - Trafik/hava kalitesi eşleştirmesi ve hava koşullarına göre betimsel analiz.
-- Kaynak lisans kontrolü, GitHub Pages ve public sürüm.
+- Kaynak lisans kontrolü.
