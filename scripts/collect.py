@@ -86,6 +86,17 @@ def write_outputs(rows, status, now, out=OUT):
     writer=csv.DictWriter(buf,fieldnames=FIELDS,lineterminator="\n")
     writer.writeheader();writer.writerows(records)
     atomic(file,buf.getvalue())
+    # Research-friendly wide panel, joining by city and UTC hour.
+    panel={}
+    for r in records:
+        panel.setdefault((r["city"],r["hour_utc"]),{})[r["metric"]]=r["value"]
+    wide=io.StringIO()
+    columns=["city","hour_utc",*UNITS]
+    wide_writer=csv.DictWriter(wide,fieldnames=columns,lineterminator="\n")
+    wide_writer.writeheader()
+    for (city,t),metrics in sorted(panel.items()):
+        wide_writer.writerow({"city":city,"hour_utc":t,**metrics})
+    atomic(out/"panel.csv",wide.getvalue())
     recent=[r for r in records if datetime.fromisoformat(r["hour_utc"])>=now-timedelta(days=14)]
     groups={}
     for r in records:
