@@ -8,6 +8,7 @@ on:
     paths:
       - 'scripts/**'
       - 'tests/**'
+      - 'atlas_build.py'
       - '.github/workflows/collect.yml'
 permissions:
   contents: write
@@ -26,7 +27,9 @@ jobs:
       - name: Unit tests
         run: python -m unittest discover -s tests -v
       - name: Collect
-        run: python scripts/collect.py
+        run: |
+          python scripts/collect.py
+          python atlas_build.py
       - name: Commit data
         run: |
           git config user.name "github-actions[bot]"
