@@ -1,0 +1,56 @@
+import json, math
+from datetime import datetime, timezone, timedelta
+from scripts.collect import OUT, fetch, atomic, TR
+
+stations = dict(zip(['istanbul','izmir','ankara','antalya','adana','samsun','trabzon','diyarbakir','erzurum','van'], 'LTFM LTBJ LTAC LTAI LTDB LTFH LTCG LTCC LTCE LTCI'.split()))
+points = dict(zip(stations,[(41.01,28.98),(38.42,27.14),(39.93,32.86),(36.89,30.71),(37,35.32),(41.29,36.33),(41,39.72),(37.91,40.23),(39.9,41.27),(38.49,43.38)]))
+names = dict(zip(stations,'İstanbul İzmir Ankara Antalya Adana Samsun Trabzon Diyarbakır Erzurum Van'.split()))
+now=datetime.now(timezone.utc)
+data=json.loads((OUT/'latest.json').read_text())
+d={'cities':points,'names':names,'airports':{},'quakes':[],'errors':[],'time':now.isoformat()}
+try:
+    reports=fetch('https://aviationweather.gov/api/data/metar',{'ids':','.join(stations.values()),'format':'json'})
+    for r in reports:
+        if r['icaoId'] in stations.values() and isinstance(r.get('temp'),(int,float)) and abs(now.timestamp()-r['obsTime'])<10800:
+            d['airports'][r['icaoId']]={'temp':r['temp'],'time':r['obsTime'],'lat':r['lat'],'lon':r['lon']}
+    if not d['airports']: raise ValueError('empty')
+except Exception as e:
+    print(e);d['errors'].append('METAR')
+try:
+    feed=fetch('https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.geojson')
+    for f in feed['features']:
+        x,y,z=f['geometry']['coordinates'];p=f['properties']
+        if 25<x<45 and 35<y<43 and p['mag'] is not None:
+            d['quakes'].append([x,y,p['mag'],p['time'],z])
+except Exception as e:
+    print(e);d['errors'].append('USGS')
+print('METAR',len(d['airports']),'USGS',len(d['quakes']))
+d['stations']=stations
+atomic(OUT/'atlas.json',json.dumps(d,ensure_ascii=False,indent=2))
+svg=['<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" font-family="DejaVu Sans,sans-serif" fill="#ecf6fa"><rect width="1000" height="340" rx="18" fill="#102636"/>']
+def label(x,y,t,size=16,color='#ecf6fa'):
+    svg.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}">{t}</text>')
+label(35,47,'AÇIK ŞEHİR   /   SON 48 SAAT',22)
+label(710,47,now.astimezone(TR).strftime('%d.%m.%Y   %H:%M TRT'),17)
+for i,(m,title,u) in enumerate([('temperature_2m','Sıcaklık','°C'),('pm2_5','PM2.5','µg/m³')]):
+    x=40+i*485
+    label(x,94,title,22)
+    series=[[r for r in data['recent'] if r['city']==c and r['metric']==m][-48:] for c in ('istanbul','izmir')]
+    vals=[r['value'] for s in series for r in s]
+    if not vals: continue
+    for j in range(4):
+        y=120+40*j
+        svg.append(f'<path d="M{x} {y}h425" stroke="#304958"/>')
+    for j,(s,color) in enumerate(zip(series,['#5fe2c9','#ffb76a'])):
+        if not s: continue
+        path=''
+        for k,r in enumerate(s):
+            t=datetime.fromisoformat(r['hour_utc'])
+            a=x+425*(1-(now-t).total_seconds()/172800)
+            b=240-120*(r['value']-min(vals))/max(.01,max(vals)-min(vals))
+            path+=('M' if k==0 or (t-prev).total_seconds()>3600 else 'L')+f'{a:.1f} {b:.1f}'
+            prev=t
+        svg.append(f'<path d="{path}" stroke="{color}" stroke-width="3" fill="none"/>')
+        label(x+215*j,278,names[s[-1]['city']]+'  '+str(s[-1]['value'])+' '+u,16,color)
+label(40,316,'Open-Meteo · Copernicus CAMS   /   Şehir merkezi model değerleri',14,'#adc3cd')
+atomic(OUT/'overview.svg',''.join(svg)+'</svg>')
