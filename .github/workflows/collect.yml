@@ -34,4 +34,5 @@ jobs:
           git add docs/data
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Update city observations"
+          git pull --rebase origin main
           git push
