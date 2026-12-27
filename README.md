@@ -1,2 +1,43 @@
-# acik-sehir
-Türkiye şehirlerinin otomatik güncellenen açık veri arşivi ve dashboard’u.
+# Açık Şehir · Urban Data Türkiye
+
+İstanbul ve İzmir için saatlik, kaynakları izlenebilir şehir verisi. GitHub Actions verileri toplar; CSV ve JSON dosyaları ile statik dashboard üretir.
+
+## MVP
+
+- Open-Meteo meteoroloji (sıcaklık, nem, yağış, rüzgâr).
+- Open-Meteo / Copernicus CAMS hava kalitesi (PM2.5, PM10, NO₂, Avrupa AQI). Model tahmini; istasyon ölçümü değildir.
+- İBB trafik indeksi (İstanbul; erişim başarısız olursa boş kalır).
+- Ortak anahtar: şehir, UTC saat, metrik, kaynak. İlk toplanan değer korunur; gelecek saatler dışlanır.
+- Günlük toplulaştırma Türkiye saatine göre; yağış toplamı ve diğer metriklerin ortalaması. Eksik saatler doldurulmaz; hour_count kapsamı gösterir.
+
+## Kullanım
+
+Python 3.11+ (ek paket yok).
+```bash
+python -m unittest discover -s tests
+python scripts/collect.py
+python -m http.server 8000 --directory docs
+```
+Dashboard: http://localhost:8000. Otomatik güncellemeler her saat GitHub Actions ile planlanır. Kaynak arızaları latest.json içinde görünür; eksik veri asla sıfır olarak yazılmaz.
+
+| Dosya | Açıklama |
+|---|---|
+| docs/data/hourly.csv | Tüm saatlik kayıt arşivi |
+| docs/data/daily.json | Yerel güne göre günlük özet ve örnek sayısı |
+| docs/data/latest.json | 14 günlük seri ve en son kaynak durumları |
+| docs/index.html | Şehir seçimi ve zaman serileri |
+
+## Kaynaklar ve atıf
+
+- [Open-Meteo Weather API](https://open-meteo.com/en/docs)
+- [Open-Meteo Air Quality API](https://open-meteo.com/en/docs/air-quality-api), Copernicus Atmosphere Monitoring Service (CAMS). Model alanı, şehir merkezi koordinatıdır; kent geneli ölçüm değildir.
+- [İBB trafik indeksi](https://data.ibb.gov.tr/dataset/trafik-indeks-degeri-web-servisi), İstanbul Büyükşehir Belediyesi.
+
+Open-Meteo ücretsiz endpoint'i ticari olmayan kullanıma yöneliktir. Verilerin lisansı ve atıf şartları kaynak bazındadır. İBB yeniden yayın koşulları ve canlı erişimi public yayın öncesi doğrulanmalıdır. Repo şimdilik private bir geliştirme prototipidir.
+
+## Yol haritası
+
+- Belediye ölçüm istasyonları ve kalite kontrolü.
+- İSPARK, İETT, İzmir ulaşım ve belediye açık veri kaynakları.
+- Trafik/hava kalitesi eşleştirmesi ve hava koşullarına göre betimsel analiz.
+- Kaynak lisans kontrolü, GitHub Pages ve public sürüm.
