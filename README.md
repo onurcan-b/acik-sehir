@@ -23,6 +23,7 @@ Dashboard: http://localhost:8000. Otomatik güncellemeler her saat GitHub Action
 | Dosya | Açıklama |
 |---|---|
 | docs/data/hourly.csv | Tüm saatlik kayıt arşivi |
+| docs/data/panel.csv | Şehir × UTC saat birleşik tablo, metrikler ayrı sütunlarda |
 | docs/data/daily.json | Yerel güne göre günlük özet ve örnek sayısı |
 | docs/data/latest.json | 14 günlük seri ve en son kaynak durumları |
 | docs/index.html | Şehir seçimi ve zaman serileri |
