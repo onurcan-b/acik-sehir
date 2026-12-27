@@ -1,0 +1,141 @@
+{
+  "cities": {
+    "istanbul": [
+      41.01,
+      28.98
+    ],
+    "izmir": [
+      38.42,
+      27.14
+    ],
+    "ankara": [
+      39.93,
+      32.86
+    ],
+    "antalya": [
+      36.89,
+      30.71
+    ],
+    "adana": [
+      37,
+      35.32
+    ],
+    "samsun": [
+      41.29,
+      36.33
+    ],
+    "trabzon": [
+      41,
+      39.72
+    ],
+    "diyarbakir": [
+      37.91,
+      40.23
+    ],
+    "erzurum": [
+      39.9,
+      41.27
+    ],
+    "van": [
+      38.49,
+      43.38
+    ]
+  },
+  "names": {
+    "istanbul": "İstanbul",
+    "izmir": "İzmir",
+    "ankara": "Ankara",
+    "antalya": "Antalya",
+    "adana": "Adana",
+    "samsun": "Samsun",
+    "trabzon": "Trabzon",
+    "diyarbakir": "Diyarbakır",
+    "erzurum": "Erzurum",
+    "van": "Van"
+  },
+  "airports": {
+    "LTAC": {
+      "temp": 5,
+      "time": 1798388400,
+      "lat": 40.128,
+      "lon": 32.995
+    },
+    "LTAI": {
+      "temp": 10,
+      "time": 1798388400,
+      "lat": 36.9,
+      "lon": 30.798
+    },
+    "LTBJ": {
+      "temp": 9,
+      "time": 1798388400,
+      "lat": 38.285,
+      "lon": 27.155
+    },
+    "LTCC": {
+      "temp": 9,
+      "time": 1798388400,
+      "lat": 37.894,
+      "lon": 40.201
+    },
+    "LTCE": {
+      "temp": -5,
+      "time": 1798388400,
+      "lat": 39.956,
+      "lon": 41.17
+    },
+    "LTCG": {
+      "temp": 10,
+      "time": 1798388400,
+      "lat": 40.995,
+      "lon": 39.782
+    },
+    "LTCI": {
+      "temp": 1,
+      "time": 1798386600,
+      "lat": 38.469,
+      "lon": 43.337
+    },
+    "LTDB": {
+      "temp": 13,
+      "time": 1798388400,
+      "lat": 36.8939,
+      "lon": 35.07
+    },
+    "LTFH": {
+      "temp": 10,
+      "time": 1798386600,
+      "lat": 41.255,
+      "lon": 36.567
+    },
+    "LTFM": {
+      "temp": 6,
+      "time": 1798388400,
+      "lat": 41.262,
+      "lon": 28.74
+    }
+  },
+  "quakes": [
+    [
+      43.6766,
+      38.866,
+      5.3,
+      1797856837432,
+      10
+    ]
+  ],
+  "errors": [],
+  "time": "2026-12-27T16:39:36.552067+00:00",
+  "stations": {
+    "istanbul": "LTFM",
+    "izmir": "LTBJ",
+    "ankara": "LTAC",
+    "antalya": "LTAI",
+    "adana": "LTDB",
+    "samsun": "LTFH",
+    "trabzon": "LTCG",
+    "diyarbakir": "LTCC",
+    "erzurum": "LTCE",
+    "van": "LTCI"
+  }
+}
