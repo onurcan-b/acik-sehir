@@ -22,16 +22,16 @@ function element(tag,cls,txt){let e=document.createElement(tag);if(cls)e.classNa
 function draw(canvas,rows){const dpr=devicePixelRatio||1,w=canvas.clientWidth,h=115;canvas.width=w*dpr;canvas.height=h*dpr;const ctx=canvas.getContext('2d');ctx.scale(dpr,dpr);if(rows.length<2)return;const start=Date.parse(rows[0].hour_utc),end=Date.parse(rows.at(-1).hour_utc),lo=Math.min(...rows.map(r=>r.value)),hi=Math.max(...rows.map(r=>r.value));ctx.strokeStyle='#dce4e6';for(let i=0;i<4;i++){ctx.beginPath();ctx.moveTo(0,i*(h-9)/3+4);ctx.lineTo(w,i*(h-9)/3+4);ctx.stroke()}ctx.strokeStyle='#237b75';ctx.lineWidth=1.8;ctx.beginPath();let last=null;for(const r of rows){let t=Date.parse(r.hour_utc),x=2+(w-4)*(t-start)/Math.max(end-start,1),y=h-4-(h-8)*(r.value-lo)/Math.max(hi-lo,0.001);if(last===null||t-last>3600000)ctx.moveTo(x,y);else ctx.lineTo(x,y);last=t}ctx.stroke()}
 function render(){if(!dataset)return;cards.replaceChildren();status.replaceChildren();for(const s of dataset.sources.filter(x=>x.city===city.value))status.append(element('span','chip '+(s.ok?'good':'bad'),s.source+' · '+(s.ok?s.rows+' kayıt':'erişim hatası')));for(const [metric,label] of Object.entries(metrics)){if(metric==='traffic_index'&&city.value!=='istanbul')continue;const rows=dataset.recent.filter(x=>x.city===city.value&&x.metric===metric).sort((a,b)=>a.hour_utc.localeCompare(b.hour_utc));const card=element('section','card');card.append(element('h2','',label));const latest=rows.at(-1);if(latest){const value=element('div','value',Number(latest.value).toLocaleString('tr-TR',{maximumFractionDigits:1})+' ');value.append(element('span','unit',latest.unit));card.append(value,element('p','small',format(latest.hour_utc)+' · '+latest.source));const canvas=element('canvas');canvas.setAttribute('aria-label',label+' saatlik grafik');card.append(canvas);cards.append(card);draw(canvas,rows)}else{card.append(element('p','','Henüz veri yok'));cards.append(card)}}}
 city.addEventListener('change',render);window.addEventListener('resize',render);
-fetch('data/latest.json').then(r=>{if(!r.ok)throw Error('Veri bulunamadı');return r.json()}).then(d=>{dataset=d;time.textContent='Son toplama: '+format(d.generated_at_utc)+' · '+d.total_observations.toLocaleString('tr-TR')+' kayıt';render()}).catch(()=>{time.textContent='İlk veri toplama henüz tamamlanmadı.';cards.append(element('p','','GitHub Actions tamamlandığında grafikler burada görünecek.'))});
+fetch('data/latest.json').then(r=>{if(!r.ok)throw Error('Veri bulunamadı');return r.json()}).then(d=>{dataset=d;for(const c of [...new Set(d.recent.map(r=>r.city))].sort()){if(!Array.from(city.options).some(o=>o.value===c)){const o=document.createElement('option');o.value=c;o.textContent=c.replace(/_/g,' ').replace(/^./,x=>x.toLocaleUpperCase('tr'));city.append(o)}}time.textContent='Son toplama: '+format(d.generated_at_utc)+' · '+d.total_observations.toLocaleString('tr-TR')+' kayıt';render()}).catch(()=>{time.textContent='İlk veri toplama henüz tamamlanmadı.';cards.append(element('p','','GitHub Actions tamamlandığında grafikler burada görünecek.'))});
 </script><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
-setInterval(()=>location.reload(),900000)
+
 async function atlasView(){
  const d=await (await fetch('data/atlas.json')).json()
  const m=L.map('atlas',{scrollWheelZoom:false,zoomSnap:.1})
  function fit(){m.fitBounds([[35.6,25.5],[42.6,45]],{padding:[26,36]})}
  fit()
- L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap contributors © CARTO'}).addTo(m)
+ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'<a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>'}).addTo(m)
  const air=L.layerGroup().addTo(m),eq=L.layerGroup().addTo(m)
  for(const [id,code] of Object.entries(d.stations)){
  const a=d.airports[code]
