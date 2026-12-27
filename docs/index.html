@@ -1,11 +1,18 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Açık Şehir</title>
-<style>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><style>
+#atlas{height:clamp(335px,44vw,510px);background:#15232b;color:#14292e}.pin{text-align:center;color:white;text-shadow:0 1px 5px black;font-weight:bold}.pin b{display:block;background:#93f5dc;color:#0c3336;text-shadow:none;font-size:16px;border-radius:20px;margin:auto;width:44px;box-shadow:0 0 0 5px #69e2d322}.pin span{background:#102329cb;padding:2px 4px;border-radius:4px}input{accent-color:#42b89e}@media(max-width:700px){.pin span{display:none}.pin b{font-size:11px;width:26px}main{padding:12px!important}}
+
 :root{color-scheme:light;--bg:#f4f6f7;--ink:#172b32;--muted:#60717a;--line:#dce4e6;--accent:#237b75}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}main{max-width:1180px;padding:32px 22px 40px;margin:auto}header{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:25px}h1{font-size:clamp(34px,6vw,55px);letter-spacing:-.06em;margin:0;font-weight:750}h2{font-size:19px;margin:0 0 12px}p{margin:6px 0;color:var(--muted)}select,button{padding:9px 14px;border:1px solid var(--line);background:white;border-radius:8px;font:inherit;color:var(--ink)}a{color:var(--accent)}.bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:23px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:14px}.card{background:white;border:1px solid var(--line);border-radius:13px;padding:18px;min-width:0}.value{font-size:32px;font-weight:700;letter-spacing:-.04em}.unit{font-size:13px;color:var(--muted);font-weight:400}.small{font-size:12px;color:var(--muted)}canvas{width:100%;height:115px;margin-top:12px}.status{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0 26px}.chip{padding:6px 10px;border:1px solid var(--line);border-radius:20px;background:#fff;font-size:12px}.bad{color:#ab5237}.good{color:#237b75}footer{margin-top:30px;border-top:1px solid var(--line);padding-top:15px;font-size:13px}
 </style></head><body><main>
 <header><div><h1>Açık Şehir</h1><p>Türkiye'nin şehir verileri · Saatlik arşiv</p></div><div><label for="city">Şehir</label> <select id="city"><option value="istanbul">İstanbul</option><option value="izmir">İzmir</option></select></div></header>
 <div class="bar"><span id="time" class="small" role="status">Veri yükleniyor…</span><a href="data/panel.csv" download>Birleşik CSV</a><a href="data/hourly.csv" download>Ham CSV</a><a href="data/daily.json">Günlük JSON</a></div>
-<div class="status" id="status"></div><div class="grid" id="cards"></div>
+<section style="background:#102329;color:white;border-radius:20px;overflow:hidden">
+<div style="padding:20px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px"><div><small style="letter-spacing:3px;color:#84e7cf">TÜRKİYE / 01</small><h2 style="margin:0;font-size:26px">Gökyüzü ve yer hareketleri</h2></div>
+<label><input id="airLayer" type="checkbox" checked> Havalimanı °C</label><label style="color:#ffb484"><input id="eqLayer" type="checkbox" checked> Depremler · 7 gün</label></div>
+<div id="atlas"></div><div style="padding:16px 24px;font-size:13px" id="summary">Harita yükleniyor…</div></section>
+<p class="small">NOAA METAR · USGS · Daire büyüklüğü deprem magnitüdünü gösterir. Kayıtlar eksik olabilir.</p>
+<h2 style="margin-top:32px">Şehir merkezinde son 14 gün</h2><div class="status" id="status"></div><div class="grid" id="cards"></div>
 <footer><p>Kaynaklar <a href="https://open-meteo.com/">Open-Meteo</a> · Copernicus CAMS · <a href="https://data.ibb.gov.tr/">İBB Açık Veri</a>. Hava ve hava kalitesi verileri merkez koordinatındaki model değerleridir. Trafik İstanbul genelini temsil eder.</p><p>Grafikler son 14 günün saatlik kayıtlarını gösterir. Eksik veri doldurulmaz. Saatler Türkiye saatiyle gösterilir.</p></footer>
 </main><script>
 const metrics={temperature_2m:"Sıcaklık",relative_humidity_2m:"Bağıl nem",precipitation:"Yağış",wind_speed_10m:"Rüzgâr",pm2_5:"PM2.5",pm10:"PM10",nitrogen_dioxide:"NO₂",european_aqi:"Avrupa AQI",traffic_index:"Trafik yoğunluğu"};
@@ -16,4 +23,27 @@ function draw(canvas,rows){const dpr=devicePixelRatio||1,w=canvas.clientWidth,h=
 function render(){if(!dataset)return;cards.replaceChildren();status.replaceChildren();for(const s of dataset.sources.filter(x=>x.city===city.value))status.append(element('span','chip '+(s.ok?'good':'bad'),s.source+' · '+(s.ok?s.rows+' kayıt':'erişim hatası')));for(const [metric,label] of Object.entries(metrics)){if(metric==='traffic_index'&&city.value!=='istanbul')continue;const rows=dataset.recent.filter(x=>x.city===city.value&&x.metric===metric).sort((a,b)=>a.hour_utc.localeCompare(b.hour_utc));const card=element('section','card');card.append(element('h2','',label));const latest=rows.at(-1);if(latest){const value=element('div','value',Number(latest.value).toLocaleString('tr-TR',{maximumFractionDigits:1})+' ');value.append(element('span','unit',latest.unit));card.append(value,element('p','small',format(latest.hour_utc)+' · '+latest.source));const canvas=element('canvas');canvas.setAttribute('aria-label',label+' saatlik grafik');card.append(canvas);cards.append(card);draw(canvas,rows)}else{card.append(element('p','','Henüz veri yok'));cards.append(card)}}}
 city.addEventListener('change',render);window.addEventListener('resize',render);
 fetch('data/latest.json').then(r=>{if(!r.ok)throw Error('Veri bulunamadı');return r.json()}).then(d=>{dataset=d;time.textContent='Son toplama: '+format(d.generated_at_utc)+' · '+d.total_observations.toLocaleString('tr-TR')+' kayıt';render()}).catch(()=>{time.textContent='İlk veri toplama henüz tamamlanmadı.';cards.append(element('p','','GitHub Actions tamamlandığında grafikler burada görünecek.'))});
+</script><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+setInterval(()=>location.reload(),900000)
+async function atlasView(){
+ const d=await (await fetch('data/atlas.json')).json()
+ const m=L.map('atlas',{scrollWheelZoom:false,zoomSnap:.1})
+ function fit(){m.fitBounds([[35.6,25.5],[42.6,45]],{padding:[26,36]})}
+ fit()
+ L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap contributors © CARTO'}).addTo(m)
+ const air=L.layerGroup().addTo(m),eq=L.layerGroup().addTo(m)
+ for(const [id,code] of Object.entries(d.stations)){
+ const a=d.airports[code]
+ if(a?.temp==null) continue
+ const label=d.names[id]
+ L.marker([a.lat,a.lon],{title:label,icon:L.divIcon({className:'pin',iconSize:[64,44],html:'<b>'+a.temp+'°</b><span>'+label+'</span>'})}).bindPopup(label+' · '+code+'<br>'+a.temp+' °C · '+format(a.time*1000)).addTo(air)
+ }
+ for(const [lon,lat,mag,t,z] of d.quakes){
+ L.circleMarker([lat,lon],{radius:mag*3,color:'#ff965c',weight:2,fillOpacity:.42}).bindPopup('M '+mag+' · '+z+' km<br>'+format(t)).addTo(eq)
+ }
+ for(const [id,l] of [['airLayer',air],['eqLayer',eq]])document.getElementById(id).onchange=e=>e.target.checked?l.addTo(m):m.removeLayer(l)
+ document.querySelector('#summary').textContent=air.getLayers().length+' istasyon   /   '+d.quakes.length+' deprem kaydı   ·   '+format(d.time)+' TSİ'+(d.errors.length?' · Bazı kaynaklara ulaşılamadı':'')
+}
+atlasView().catch(()=>document.querySelector('#summary').textContent='Harita yüklenemedi.')
 </script></body></html>
