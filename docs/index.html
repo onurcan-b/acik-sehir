@@ -221,7 +221,13 @@ async function init(){
  let af=feed('afad');const afFresh=af.ok&&Array.isArray(af.data);quakeList=afFresh?af.data:(d.quakes||[]);quakeSource=afFresh?'AFAD':d.errors?.includes('USGS')?'':'USGS';if(!quakeSource)quakeList=[];
  $('updated').textContent='Son toplama '+date(meta.generated_at_utc)+' · '+fmt(meta.total_observations,0)+' saatlik kayıt';
  $('city').add(new Option('Türkiye ortalaması','tr'));
- for(const p of Object.values(profiles).sort((a,b)=>a.name.localeCompare(b.name,'tr'))){let o=el('option','',p.name);o.value=p.id;$('city').append(o)}for(const [k,[label]] of Object.entries(fields)){let o=el('option','',label);o.value=k;$('layer').append(o)}
+ for(const p of Object.values(profiles).sort((a,b)=>a.name.localeCompare(b.name,'tr'))){let o=el('option','',p.name);o.value=p.id;$('city').append(o)}const primaryKeys=['living','personalFit'],secondaryKeys=['pulseScore','structural','environment','comfort'];
+ const layerGroups=[
+  ['Genel bileşik skorlar',primaryKeys],
+  ['Alt bileşik skorlar',secondaryKeys],
+  ['Tekil göstergeler',Object.keys(fields).filter(k=>!primaryKeys.includes(k)&&!secondaryKeys.includes(k))]
+ ];
+ for(const [name,keys] of layerGroups){const group=el('optgroup');group.label=name;for(const k of keys){const o=el('option','',fields[k][0]);o.value=k;group.append(o)}$('layer').append(group)}
  range();for(let p of Object.values(profiles))quakes[p.id]=quakeSource?quakeList.filter(q=>distance(p,q)<=100).length:null;
  $('layer').value='pulseScore';$('city').onchange=e=>setCity(e.target.value,true);$('city').value=city;
  let src=$('sources');src.append(chip('AFAD · '+(af.ok?'erişilebilir':'erişilemedi'),af.ok),chip('USGS · '+(d.errors?.includes('USGS')?'erişilemedi':'erişilebilir'),!d.errors?.includes('USGS')));for(const k of ['parking','rail','dam','gtfs','traffic_izmir']){let f=feed(k);src.append(chip(feedDetail(f),f.ok))}let weather=(meta.sources||[]).filter(s=>s.source==='weather'&&s.ok).length,air=(meta.sources||[]).filter(s=>s.source==='air'&&s.ok).length;src.append(chip('Open-Meteo hava '+weather+'/81',weather>0),chip('CAMS '+air+'/81',air>0));
