@@ -62,3 +62,44 @@ for i,(m,title,u) in enumerate([('temperature_2m','Sıcaklık','°C'),('pm2_5','
         label(x+215*j,278,names[s[-1]['city']]+'  '+str(s[-1]['value'])+' '+u,16,color)
 label(40,316,'Open-Meteo · Copernicus CAMS   /   Şehir merkezi model değerleri',14,'#adc3cd')
 atomic(OUT/'overview.svg',''.join(svg)+'</svg>')
+
+
+# Cache open administrative geometry and retain 30 days of compact map frames.
+import csv, urllib.request, unicodedata
+geom=OUT/'borders.json'
+if not geom.exists():
+    base='https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/main/releaseData/gbOpen/TUR/ADM1/geoBoundaries-TUR-ADM1'
+    def read_geo(suffix):
+        with urllib.request.urlopen(base+suffix,timeout=45) as response:
+            return json.load(response)
+    geo=read_geo('_simplified.geojson')
+    def slug(s):
+        return ''.join(c for c in unicodedata.normalize('NFD',s.lower().replace('ı','i')) if 'a'<=c<='z')
+    ids=set(d['profiles'])
+    def inside(ring,x,y):
+        return sum((a[1]>y)!=(b[1]>y) and x<(b[0]-a[0])*(y-a[1])/(b[1]-a[1])+a[0] for a,b in zip(ring,ring[1:]))%2
+    for f in geo['features']:
+        prop=f['properties']
+        key=slug(prop.get('shapeName',''))
+        if key not in ids:
+            polys=f['geometry']['coordinates']
+            if f['geometry']['type']=='Polygon':polys=[polys]
+            matches=[i for i in ids if any(inside(poly[0],d['profiles'][i]['lon'],d['profiles'][i]['lat']) for poly in polys)]
+            if len(matches)==1:key=matches[0]
+            else:
+                code=prop.get('shapeISO','')[-2:]
+                if code.isdigit() and 1<=int(code)<=81:key=PROVINCES[int(code)-1]['id']
+        if key not in ids:raise ValueError((prop,ids))
+        ids.remove(key)
+        f['properties']={'id':key}
+    assert not ids and len(geo['features'])==81
+    atomic(geom,json.dumps(geo,separators=(',',':')))
+    print('Matched 81 provinces')
+history=OUT/'frames.json'
+frames=json.loads(history.read_text()) if history.exists() else {}
+with (OUT/'panel.csv').open(encoding='utf-8-sig') as file:
+    for row in csv.DictReader(file):
+        t=row.pop('hour_utc');i=row.pop('city')
+        frames.setdefault(t,{})[i]={k:float(v) for k,v in row.items() if v}
+frames={t:frames[t] for t in sorted(frames) if now-timedelta(days=30)<=datetime.fromisoformat(t)<=now}
+atomic(history,json.dumps(frames,separators=(',',':'),allow_nan=False))
