@@ -185,8 +185,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 36.167
+    "hour_count": 21,
+    "value": 36.619
   },
   {
     "city": "adana",
@@ -194,8 +194,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 5.928
+    "hour_count": 21,
+    "value": 6.729
   },
   {
     "city": "adana",
@@ -203,8 +203,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 19.439
+    "hour_count": 21,
+    "value": 20.057
   },
   {
     "city": "adana",
@@ -212,8 +212,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 13.711
+    "hour_count": 21,
+    "value": 14.157
   },
   {
     "city": "adana",
@@ -221,7 +221,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 19.1
   },
   {
@@ -230,8 +230,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 83.333
+    "hour_count": 21,
+    "value": 83.429
   },
   {
     "city": "adana",
@@ -239,8 +239,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 11.511
+    "hour_count": 21,
+    "value": 11.524
   },
   {
     "city": "adana",
@@ -248,7 +248,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.15
   },
   {
@@ -257,8 +257,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 22.172
+    "hour_count": 21,
+    "value": 27.363
   },
   {
     "city": "adana",
@@ -266,8 +266,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 8.478
+    "hour_count": 21,
+    "value": 8.086
   },
   {
     "city": "adiyaman",
@@ -455,8 +455,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 39.222
+    "hour_count": 21,
+    "value": 40.0
   },
   {
     "city": "adiyaman",
@@ -464,8 +464,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 4.889
+    "hour_count": 21,
+    "value": 5.738
   },
   {
     "city": "adiyaman",
@@ -473,8 +473,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 24.194
+    "hour_count": 21,
+    "value": 25.562
   },
   {
     "city": "adiyaman",
@@ -482,8 +482,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 16.739
+    "hour_count": 21,
+    "value": 17.7
   },
   {
     "city": "adiyaman",
@@ -491,8 +491,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 17.4
+    "hour_count": 21,
+    "value": 19.8
   },
   {
     "city": "adiyaman",
@@ -500,8 +500,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 84.944
+    "hour_count": 21,
+    "value": 85.333
   },
   {
     "city": "adiyaman",
@@ -509,8 +509,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 8.867
+    "hour_count": 21,
+    "value": 8.762
   },
   {
     "city": "adiyaman",
@@ -518,7 +518,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.45
   },
   {
@@ -527,8 +527,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 79.367
+    "hour_count": 21,
+    "value": 76.703
   },
   {
     "city": "adiyaman",
@@ -536,8 +536,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 13.194
+    "hour_count": 21,
+    "value": 11.819
   },
   {
     "city": "afyonkarahisar",
@@ -725,8 +725,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 25.111
+    "hour_count": 21,
+    "value": 26.0
   },
   {
     "city": "afyonkarahisar",
@@ -734,8 +734,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 7.828
+    "hour_count": 21,
+    "value": 8.238
   },
   {
     "city": "afyonkarahisar",
@@ -743,8 +743,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 11.283
+    "hour_count": 21,
+    "value": 11.762
   },
   {
     "city": "afyonkarahisar",
@@ -752,8 +752,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 7.494
+    "hour_count": 21,
+    "value": 7.962
   },
   {
     "city": "afyonkarahisar",
@@ -761,7 +761,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.0
   },
   {
@@ -770,8 +770,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 89.778
+    "hour_count": 21,
+    "value": 89.095
   },
   {
     "city": "afyonkarahisar",
@@ -779,8 +779,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 2.856
+    "hour_count": 21,
+    "value": 2.905
   },
   {
     "city": "afyonkarahisar",
@@ -788,7 +788,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.55
   },
   {
@@ -797,8 +797,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 337.096
+    "hour_count": 21,
+    "value": 324.443
   },
   {
     "city": "afyonkarahisar",
@@ -806,8 +806,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 5.678
+    "hour_count": 21,
+    "value": 5.581
   },
   {
     "city": "agri",
@@ -995,8 +995,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 42.667
+    "hour_count": 21,
+    "value": 43.0
   },
   {
     "city": "agri",
@@ -1004,8 +1004,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 7.139
+    "hour_count": 21,
+    "value": 7.562
   },
   {
     "city": "agri",
@@ -1013,8 +1013,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 29.739
+    "hour_count": 21,
+    "value": 30.376
   },
   {
     "city": "agri",
@@ -1022,8 +1022,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 19.917
+    "hour_count": 21,
+    "value": 20.486
   },
   {
     "city": "agri",
@@ -1031,8 +1031,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 0.3
+    "hour_count": 21,
+    "value": 0.4
   },
   {
     "city": "agri",
@@ -1040,8 +1040,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 92.222
+    "hour_count": 21,
+    "value": 92.762
   },
   {
     "city": "agri",
@@ -1049,8 +1049,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": -4.483
+    "hour_count": 21,
+    "value": -4.243
   },
   {
     "city": "agri",
@@ -1058,7 +1058,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 3.0
   },
   {
@@ -1067,8 +1067,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 145.302
+    "hour_count": 21,
+    "value": 132.143
   },
   {
     "city": "agri",
@@ -1076,8 +1076,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 4.217
+    "hour_count": 21,
+    "value": 3.995
   },
   {
     "city": "aksaray",
@@ -1265,8 +1265,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 35.944
+    "hour_count": 21,
+    "value": 36.667
   },
   {
     "city": "aksaray",
@@ -1274,8 +1274,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 3.4
+    "hour_count": 21,
+    "value": 4.133
   },
   {
     "city": "aksaray",
@@ -1283,8 +1283,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 16.75
+    "hour_count": 21,
+    "value": 17.69
   },
   {
     "city": "aksaray",
@@ -1292,8 +1292,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 12.994
+    "hour_count": 21,
+    "value": 13.69
   },
   {
     "city": "aksaray",
@@ -1301,7 +1301,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.7
   },
   {
@@ -1310,8 +1310,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 91.444
+    "hour_count": 21,
+    "value": 91.524
   },
   {
     "city": "aksaray",
@@ -1319,8 +1319,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 4.689
+    "hour_count": 21,
+    "value": 4.748
   },
   {
     "city": "aksaray",
@@ -1328,7 +1328,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.45
   },
   {
@@ -1337,8 +1337,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 6.6
+    "hour_count": 21,
+    "value": 343.39
   },
   {
     "city": "aksaray",
@@ -1346,8 +1346,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 5.061
+    "hour_count": 21,
+    "value": 4.819
   },
   {
     "city": "amasya",
@@ -1535,8 +1535,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 40.778
+    "hour_count": 21,
+    "value": 41.238
   },
   {
     "city": "amasya",
@@ -1544,8 +1544,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 2.233
+    "hour_count": 21,
+    "value": 2.686
   },
   {
     "city": "amasya",
@@ -1553,8 +1553,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 23.478
+    "hour_count": 21,
+    "value": 24.571
   },
   {
     "city": "amasya",
@@ -1562,8 +1562,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 16.65
+    "hour_count": 21,
+    "value": 17.4
   },
   {
     "city": "amasya",
@@ -1571,7 +1571,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 4.5
   },
   {
@@ -1580,8 +1580,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 74.0
+    "hour_count": 21,
+    "value": 76.524
   },
   {
     "city": "amasya",
@@ -1589,8 +1589,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 9.439
+    "hour_count": 21,
+    "value": 9.271
   },
   {
     "city": "amasya",
@@ -1598,7 +1598,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.25
   },
   {
@@ -1607,8 +1607,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 82.635
+    "hour_count": 21,
+    "value": 97.084
   },
   {
     "city": "amasya",
@@ -1616,8 +1616,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 4.361
+    "hour_count": 21,
+    "value": 4.052
   },
   {
     "city": "ankara",
@@ -1805,8 +1805,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 45.333
+    "hour_count": 21,
+    "value": 47.952
   },
   {
     "city": "ankara",
@@ -1814,8 +1814,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 31.45
+    "hour_count": 21,
+    "value": 34.538
   },
   {
     "city": "ankara",
@@ -1823,8 +1823,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 30.756
+    "hour_count": 21,
+    "value": 37.01
   },
   {
     "city": "ankara",
@@ -1832,8 +1832,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 22.767
+    "hour_count": 21,
+    "value": 27.49
   },
   {
     "city": "ankara",
@@ -1841,8 +1841,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 2.5
+    "hour_count": 21,
+    "value": 2.8
   },
   {
     "city": "ankara",
@@ -1850,8 +1850,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 87.056
+    "hour_count": 21,
+    "value": 87.762
   },
   {
     "city": "ankara",
@@ -1859,8 +1859,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 5.917
+    "hour_count": 21,
+    "value": 5.905
   },
   {
     "city": "ankara",
@@ -1868,7 +1868,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.6
   },
   {
@@ -1877,8 +1877,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 22.33
+    "hour_count": 21,
+    "value": 356.504
   },
   {
     "city": "ankara",
@@ -1886,8 +1886,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 3.689
+    "hour_count": 21,
+    "value": 3.557
   },
   {
     "city": "antalya",
@@ -2075,8 +2075,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 26.333
+    "hour_count": 21,
+    "value": 29.286
   },
   {
     "city": "antalya",
@@ -2084,8 +2084,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 3.7
+    "hour_count": 21,
+    "value": 4.838
   },
   {
     "city": "antalya",
@@ -2093,8 +2093,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 9.344
+    "hour_count": 21,
+    "value": 13.148
   },
   {
     "city": "antalya",
@@ -2102,8 +2102,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 7.572
+    "hour_count": 21,
+    "value": 10.39
   },
   {
     "city": "antalya",
@@ -2111,7 +2111,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 7.3
   },
   {
@@ -2120,8 +2120,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 67.722
+    "hour_count": 21,
+    "value": 66.476
   },
   {
     "city": "antalya",
@@ -2129,8 +2129,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 13.711
+    "hour_count": 21,
+    "value": 13.867
   },
   {
     "city": "antalya",
@@ -2138,7 +2138,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.9
   },
   {
@@ -2147,8 +2147,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 334.481
+    "hour_count": 21,
+    "value": 330.956
   },
   {
     "city": "antalya",
@@ -2156,8 +2156,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 9.739
+    "hour_count": 21,
+    "value": 8.957
   },
   {
     "city": "ardahan",
@@ -2345,8 +2345,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 42.167
+    "hour_count": 21,
+    "value": 42.333
   },
   {
     "city": "ardahan",
@@ -2354,8 +2354,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 3.317
+    "hour_count": 21,
+    "value": 4.019
   },
   {
     "city": "ardahan",
@@ -2363,8 +2363,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 25.633
+    "hour_count": 21,
+    "value": 26.957
   },
   {
     "city": "ardahan",
@@ -2372,8 +2372,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 18.861
+    "hour_count": 21,
+    "value": 19.157
   },
   {
     "city": "ardahan",
@@ -2381,7 +2381,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.1
   },
   {
@@ -2390,8 +2390,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 85.389
+    "hour_count": 21,
+    "value": 85.714
   },
   {
     "city": "ardahan",
@@ -2399,8 +2399,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": -4.3
+    "hour_count": 21,
+    "value": -4.086
   },
   {
     "city": "ardahan",
@@ -2408,7 +2408,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 3.15
   },
   {
@@ -2417,8 +2417,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 25.078
+    "hour_count": 21,
+    "value": 29.228
   },
   {
     "city": "ardahan",
@@ -2426,8 +2426,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 3.589
+    "hour_count": 21,
+    "value": 3.533
   },
   {
     "city": "artvin",
@@ -2615,8 +2615,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 40.889
+    "hour_count": 21,
+    "value": 41.286
   },
   {
     "city": "artvin",
@@ -2624,8 +2624,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 1.994
+    "hour_count": 21,
+    "value": 2.295
   },
   {
     "city": "artvin",
@@ -2633,8 +2633,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 22.906
+    "hour_count": 21,
+    "value": 23.862
   },
   {
     "city": "artvin",
@@ -2642,8 +2642,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 16.339
+    "hour_count": 21,
+    "value": 17.067
   },
   {
     "city": "artvin",
@@ -2651,7 +2651,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.1
   },
   {
@@ -2660,8 +2660,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 46.444
+    "hour_count": 21,
+    "value": 47.905
   },
   {
     "city": "artvin",
@@ -2669,8 +2669,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 11.211
+    "hour_count": 21,
+    "value": 10.933
   },
   {
     "city": "artvin",
@@ -2678,7 +2678,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.25
   },
   {
@@ -2687,8 +2687,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 133.517
+    "hour_count": 21,
+    "value": 137.564
   },
   {
     "city": "artvin",
@@ -2696,8 +2696,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 10.244
+    "hour_count": 21,
+    "value": 9.786
   },
   {
     "city": "aydin",
@@ -2885,8 +2885,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 31.889
+    "hour_count": 21,
+    "value": 32.81
   },
   {
     "city": "aydin",
@@ -2894,8 +2894,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 8.011
+    "hour_count": 21,
+    "value": 8.405
   },
   {
     "city": "aydin",
@@ -2903,8 +2903,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 13.178
+    "hour_count": 21,
+    "value": 14.39
   },
   {
     "city": "aydin",
@@ -2912,8 +2912,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 11.167
+    "hour_count": 21,
+    "value": 11.852
   },
   {
     "city": "aydin",
@@ -2921,7 +2921,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.0
   },
   {
@@ -2930,8 +2930,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 88.833
+    "hour_count": 21,
+    "value": 87.857
   },
   {
     "city": "aydin",
@@ -2939,8 +2939,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 9.05
+    "hour_count": 21,
+    "value": 9.119
   },
   {
     "city": "aydin",
@@ -2948,7 +2948,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.6
   },
   {
@@ -2957,8 +2957,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 229.131
+    "hour_count": 21,
+    "value": 230.439
   },
   {
     "city": "aydin",
@@ -2966,8 +2966,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 4.178
+    "hour_count": 21,
+    "value": 4.3
   },
   {
     "city": "balikesir",
@@ -3155,8 +3155,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 18.222
+    "hour_count": 21,
+    "value": 21.286
   },
   {
     "city": "balikesir",
@@ -3164,8 +3164,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 3.939
+    "hour_count": 21,
+    "value": 4.748
   },
   {
     "city": "balikesir",
@@ -3173,8 +3173,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 5.783
+    "hour_count": 21,
+    "value": 7.962
   },
   {
     "city": "balikesir",
@@ -3182,8 +3182,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 4.639
+    "hour_count": 21,
+    "value": 6.586
   },
   {
     "city": "balikesir",
@@ -3191,7 +3191,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.9
   },
   {
@@ -3200,8 +3200,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 85.333
+    "hour_count": 21,
+    "value": 85.381
   },
   {
     "city": "balikesir",
@@ -3209,8 +3209,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 6.356
+    "hour_count": 21,
+    "value": 6.271
   },
   {
     "city": "balikesir",
@@ -3218,7 +3218,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.35
   },
   {
@@ -3227,8 +3227,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 352.604
+    "hour_count": 21,
+    "value": 350.365
   },
   {
     "city": "balikesir",
@@ -3236,8 +3236,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 13.394
+    "hour_count": 21,
+    "value": 12.324
   },
   {
     "city": "bartin",
@@ -3425,8 +3425,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 53.889
+    "hour_count": 21,
+    "value": 50.381
   },
   {
     "city": "bartin",
@@ -3434,8 +3434,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 10.267
+    "hour_count": 21,
+    "value": 9.21
   },
   {
     "city": "bartin",
@@ -3443,8 +3443,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 44.539
+    "hour_count": 21,
+    "value": 39.871
   },
   {
     "city": "bartin",
@@ -3452,8 +3452,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 40.144
+    "hour_count": 21,
+    "value": 35.79
   },
   {
     "city": "bartin",
@@ -3461,8 +3461,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 4.1
+    "hour_count": 21,
+    "value": 11.4
   },
   {
     "city": "bartin",
@@ -3470,8 +3470,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 96.833
+    "hour_count": 21,
+    "value": 96.429
   },
   {
     "city": "bartin",
@@ -3479,8 +3479,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 8.383
+    "hour_count": 21,
+    "value": 8.467
   },
   {
     "city": "bartin",
@@ -3488,7 +3488,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.2
   },
   {
@@ -3497,8 +3497,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 161.571
+    "hour_count": 21,
+    "value": 178.017
   },
   {
     "city": "bartin",
@@ -3506,8 +3506,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 2.772
+    "hour_count": 21,
+    "value": 4.124
   },
   {
     "city": "batman",
@@ -3695,8 +3695,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 41.222
+    "hour_count": 21,
+    "value": 40.952
   },
   {
     "city": "batman",
@@ -3704,8 +3704,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 4.844
+    "hour_count": 21,
+    "value": 5.81
   },
   {
     "city": "batman",
@@ -3713,8 +3713,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 28.9
+    "hour_count": 21,
+    "value": 28.471
   },
   {
     "city": "batman",
@@ -3722,8 +3722,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 19.111
+    "hour_count": 21,
+    "value": 18.829
   },
   {
     "city": "batman",
@@ -3731,8 +3731,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 1.6
+    "hour_count": 21,
+    "value": 2.5
   },
   {
     "city": "batman",
@@ -3740,8 +3740,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 71.056
+    "hour_count": 21,
+    "value": 72.524
   },
   {
     "city": "batman",
@@ -3749,8 +3749,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 9.294
+    "hour_count": 21,
+    "value": 9.081
   },
   {
     "city": "batman",
@@ -3758,7 +3758,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.5
   },
   {
@@ -3767,8 +3767,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 89.082
+    "hour_count": 21,
+    "value": 84.452
   },
   {
     "city": "batman",
@@ -3776,8 +3776,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 14.667
+    "hour_count": 21,
+    "value": 13.238
   },
   {
     "city": "bayburt",
@@ -3965,8 +3965,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 38.944
+    "hour_count": 21,
+    "value": 38.571
   },
   {
     "city": "bayburt",
@@ -3974,8 +3974,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 1.85
+    "hour_count": 21,
+    "value": 2.086
   },
   {
     "city": "bayburt",
@@ -3983,8 +3983,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 24.117
+    "hour_count": 21,
+    "value": 23.829
   },
   {
     "city": "bayburt",
@@ -3992,8 +3992,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 14.528
+    "hour_count": 21,
+    "value": 14.343
   },
   {
     "city": "bayburt",
@@ -4001,7 +4001,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.2
   },
   {
@@ -4010,8 +4010,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 67.611
+    "hour_count": 21,
+    "value": 69.333
   },
   {
     "city": "bayburt",
@@ -4019,8 +4019,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 2.406
+    "hour_count": 21,
+    "value": 2.105
   },
   {
     "city": "bayburt",
@@ -4028,7 +4028,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 3.5
   },
   {
@@ -4037,8 +4037,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 92.425
+    "hour_count": 21,
+    "value": 99.176
   },
   {
     "city": "bayburt",
@@ -4046,8 +4046,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 9.467
+    "hour_count": 21,
+    "value": 8.948
   },
   {
     "city": "bilecik",
@@ -4235,8 +4235,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 29.056
+    "hour_count": 21,
+    "value": 30.952
   },
   {
     "city": "bilecik",
@@ -4244,8 +4244,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 5.928
+    "hour_count": 21,
+    "value": 6.29
   },
   {
     "city": "bilecik",
@@ -4253,8 +4253,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 10.789
+    "hour_count": 21,
+    "value": 12.357
   },
   {
     "city": "bilecik",
@@ -4262,8 +4262,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 9.494
+    "hour_count": 21,
+    "value": 10.948
   },
   {
     "city": "bilecik",
@@ -4271,7 +4271,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 5.8
   },
   {
@@ -4280,8 +4280,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 87.278
+    "hour_count": 21,
+    "value": 87.476
   },
   {
     "city": "bilecik",
@@ -4289,8 +4289,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 5.861
+    "hour_count": 21,
+    "value": 5.729
   },
   {
     "city": "bilecik",
@@ -4298,7 +4298,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.15
   },
   {
@@ -4307,8 +4307,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 312.445
+    "hour_count": 21,
+    "value": 315.393
   },
   {
     "city": "bilecik",
@@ -4316,8 +4316,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 5.461
+    "hour_count": 21,
+    "value": 5.205
   },
   {
     "city": "bingol",
@@ -4505,8 +4505,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 41.389
+    "hour_count": 21,
+    "value": 41.429
   },
   {
     "city": "bingol",
@@ -4514,8 +4514,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 2.95
+    "hour_count": 21,
+    "value": 3.29
   },
   {
     "city": "bingol",
@@ -4523,8 +4523,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 22.794
+    "hour_count": 21,
+    "value": 23.119
   },
   {
     "city": "bingol",
@@ -4532,8 +4532,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 17.744
+    "hour_count": 21,
+    "value": 17.762
   },
   {
     "city": "bingol",
@@ -4541,8 +4541,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 3.1
+    "hour_count": 21,
+    "value": 3.3
   },
   {
     "city": "bingol",
@@ -4550,8 +4550,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 79.889
+    "hour_count": 21,
+    "value": 81.095
   },
   {
     "city": "bingol",
@@ -4559,8 +4559,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 4.111
+    "hour_count": 21,
+    "value": 4.105
   },
   {
     "city": "bingol",
@@ -4568,7 +4568,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.7
   },
   {
@@ -4577,8 +4577,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 326.408
+    "hour_count": 21,
+    "value": 318.499
   },
   {
     "city": "bingol",
@@ -4586,8 +4586,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 3.9
+    "hour_count": 21,
+    "value": 3.671
   },
   {
     "city": "bitlis",
@@ -4775,8 +4775,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 38.5
+    "hour_count": 21,
+    "value": 37.952
   },
   {
     "city": "bitlis",
@@ -4784,8 +4784,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 1.728
+    "hour_count": 21,
+    "value": 2.186
   },
   {
     "city": "bitlis",
@@ -4793,8 +4793,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 23.594
+    "hour_count": 21,
+    "value": 23.276
   },
   {
     "city": "bitlis",
@@ -4802,8 +4802,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 13.706
+    "hour_count": 21,
+    "value": 13.514
   },
   {
     "city": "bitlis",
@@ -4811,8 +4811,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 9.1
+    "hour_count": 21,
+    "value": 10.1
   },
   {
     "city": "bitlis",
@@ -4820,8 +4820,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 82.889
+    "hour_count": 21,
+    "value": 84.905
   },
   {
     "city": "bitlis",
@@ -4829,8 +4829,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 1.611
+    "hour_count": 21,
+    "value": 1.557
   },
   {
     "city": "bitlis",
@@ -4838,7 +4838,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.35
   },
   {
@@ -4847,8 +4847,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 342.561
+    "hour_count": 21,
+    "value": 339.689
   },
   {
     "city": "bitlis",
@@ -4856,8 +4856,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 3.122
+    "hour_count": 21,
+    "value": 2.957
   },
   {
     "city": "bolu",
@@ -5045,8 +5045,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 28.167
+    "hour_count": 21,
+    "value": 28.095
   },
   {
     "city": "bolu",
@@ -5054,8 +5054,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 3.239
+    "hour_count": 21,
+    "value": 3.59
   },
   {
     "city": "bolu",
@@ -5063,8 +5063,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 10.939
+    "hour_count": 21,
+    "value": 11.171
   },
   {
     "city": "bolu",
@@ -5072,8 +5072,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 9.528
+    "hour_count": 21,
+    "value": 9.414
   },
   {
     "city": "bolu",
@@ -5081,8 +5081,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 2.2
+    "hour_count": 21,
+    "value": 2.4
   },
   {
     "city": "bolu",
@@ -5090,8 +5090,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 91.167
+    "hour_count": 21,
+    "value": 91.19
   },
   {
     "city": "bolu",
@@ -5099,8 +5099,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 4.65
+    "hour_count": 21,
+    "value": 4.448
   },
   {
     "city": "bolu",
@@ -5108,7 +5108,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.2
   },
   {
@@ -5117,8 +5117,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 297.985
+    "hour_count": 21,
+    "value": 290.78
   },
   {
     "city": "bolu",
@@ -5126,8 +5126,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 6.483
+    "hour_count": 21,
+    "value": 6.338
   },
   {
     "city": "burdur",
@@ -5315,8 +5315,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 22.722
+    "hour_count": 21,
+    "value": 22.81
   },
   {
     "city": "burdur",
@@ -5324,8 +5324,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 5.433
+    "hour_count": 21,
+    "value": 5.133
   },
   {
     "city": "burdur",
@@ -5333,8 +5333,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 6.456
+    "hour_count": 21,
+    "value": 6.657
   },
   {
     "city": "burdur",
@@ -5342,8 +5342,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 5.15
+    "hour_count": 21,
+    "value": 5.257
   },
   {
     "city": "burdur",
@@ -5351,7 +5351,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.0
   },
   {
@@ -5360,8 +5360,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 80.444
+    "hour_count": 21,
+    "value": 79.667
   },
   {
     "city": "burdur",
@@ -5369,8 +5369,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 5.317
+    "hour_count": 21,
+    "value": 5.433
   },
   {
     "city": "burdur",
@@ -5378,7 +5378,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.35
   },
   {
@@ -5387,8 +5387,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 348.167
+    "hour_count": 21,
+    "value": 23.307
   },
   {
     "city": "burdur",
@@ -5396,8 +5396,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 3.661
+    "hour_count": 21,
+    "value": 3.643
   },
   {
     "city": "bursa",
@@ -5585,8 +5585,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 36.444
+    "hour_count": 21,
+    "value": 38.286
   },
   {
     "city": "bursa",
@@ -5594,8 +5594,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 18.511
+    "hour_count": 21,
+    "value": 19.3
   },
   {
     "city": "bursa",
@@ -5603,8 +5603,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 15.933
+    "hour_count": 21,
+    "value": 18.952
   },
   {
     "city": "bursa",
@@ -5612,8 +5612,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 13.383
+    "hour_count": 21,
+    "value": 15.981
   },
   {
     "city": "bursa",
@@ -5621,7 +5621,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 3.2
   },
   {
@@ -5630,8 +5630,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 95.333
+    "hour_count": 21,
+    "value": 94.952
   },
   {
     "city": "bursa",
@@ -5639,8 +5639,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 6.294
+    "hour_count": 21,
+    "value": 6.219
   },
   {
     "city": "bursa",
@@ -5648,7 +5648,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.2
   },
   {
@@ -5657,8 +5657,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 255.685
+    "hour_count": 21,
+    "value": 256.862
   },
   {
     "city": "bursa",
@@ -5666,8 +5666,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 4.072
+    "hour_count": 21,
+    "value": 4.067
   },
   {
     "city": "canakkale",
@@ -5855,8 +5855,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 33.389
+    "hour_count": 21,
+    "value": 36.381
   },
   {
     "city": "canakkale",
@@ -5864,8 +5864,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 21.061
+    "hour_count": 21,
+    "value": 25.238
   },
   {
     "city": "canakkale",
@@ -5873,8 +5873,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 8.75
+    "hour_count": 21,
+    "value": 10.633
   },
   {
     "city": "canakkale",
@@ -5882,8 +5882,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 6.311
+    "hour_count": 21,
+    "value": 7.771
   },
   {
     "city": "canakkale",
@@ -5891,7 +5891,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.3
   },
   {
@@ -5900,8 +5900,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 78.944
+    "hour_count": 21,
+    "value": 77.857
   },
   {
     "city": "canakkale",
@@ -5909,8 +5909,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 6.628
+    "hour_count": 21,
+    "value": 6.876
   },
   {
     "city": "canakkale",
@@ -5918,7 +5918,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.45
   },
   {
@@ -5927,8 +5927,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 38.53
+    "hour_count": 21,
+    "value": 39.736
   },
   {
     "city": "canakkale",
@@ -5936,8 +5936,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 11.489
+    "hour_count": 21,
+    "value": 10.4
   },
   {
     "city": "cankiri",
@@ -6125,8 +6125,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 36.111
+    "hour_count": 21,
+    "value": 37.095
   },
   {
     "city": "cankiri",
@@ -6134,8 +6134,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 3.106
+    "hour_count": 21,
+    "value": 3.352
   },
   {
     "city": "cankiri",
@@ -6143,8 +6143,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 16.756
+    "hour_count": 21,
+    "value": 18.09
   },
   {
     "city": "cankiri",
@@ -6152,8 +6152,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 13.6
+    "hour_count": 21,
+    "value": 14.59
   },
   {
     "city": "cankiri",
@@ -6161,8 +6161,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 4.0
+    "hour_count": 21,
+    "value": 4.7
   },
   {
     "city": "cankiri",
@@ -6170,8 +6170,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 91.278
+    "hour_count": 21,
+    "value": 91.238
   },
   {
     "city": "cankiri",
@@ -6179,8 +6179,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 6.172
+    "hour_count": 21,
+    "value": 6.214
   },
   {
     "city": "cankiri",
@@ -6188,7 +6188,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.2
   },
   {
@@ -6197,8 +6197,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 278.419
+    "hour_count": 21,
+    "value": 279.255
   },
   {
     "city": "cankiri",
@@ -6206,8 +6206,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 3.017
+    "hour_count": 21,
+    "value": 2.89
   },
   {
     "city": "corum",
@@ -6395,8 +6395,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 43.944
+    "hour_count": 21,
+    "value": 44.286
   },
   {
     "city": "corum",
@@ -6404,8 +6404,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 13.444
+    "hour_count": 21,
+    "value": 14.971
   },
   {
     "city": "corum",
@@ -6413,8 +6413,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 28.783
+    "hour_count": 21,
+    "value": 30.776
   },
   {
     "city": "corum",
@@ -6422,8 +6422,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 21.817
+    "hour_count": 21,
+    "value": 22.414
   },
   {
     "city": "corum",
@@ -6431,7 +6431,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 4.3
   },
   {
@@ -6440,8 +6440,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 85.556
+    "hour_count": 21,
+    "value": 86.333
   },
   {
     "city": "corum",
@@ -6449,8 +6449,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 6.011
+    "hour_count": 21,
+    "value": 5.9
   },
   {
     "city": "corum",
@@ -6458,7 +6458,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.1
   },
   {
@@ -6467,8 +6467,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 59.872
+    "hour_count": 21,
+    "value": 75.62
   },
   {
     "city": "corum",
@@ -6476,8 +6476,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 4.394
+    "hour_count": 21,
+    "value": 4.286
   },
   {
     "city": "denizli",
@@ -6665,8 +6665,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 27.222
+    "hour_count": 21,
+    "value": 28.238
   },
   {
     "city": "denizli",
@@ -6674,8 +6674,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 6.433
+    "hour_count": 21,
+    "value": 6.748
   },
   {
     "city": "denizli",
@@ -6683,8 +6683,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 10.828
+    "hour_count": 21,
+    "value": 11.543
   },
   {
     "city": "denizli",
@@ -6692,8 +6692,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 8.761
+    "hour_count": 21,
+    "value": 9.386
   },
   {
     "city": "denizli",
@@ -6701,7 +6701,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.0
   },
   {
@@ -6710,8 +6710,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 90.444
+    "hour_count": 21,
+    "value": 89.429
   },
   {
     "city": "denizli",
@@ -6719,8 +6719,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 7.394
+    "hour_count": 21,
+    "value": 7.514
   },
   {
     "city": "denizli",
@@ -6728,7 +6728,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.05
   },
   {
@@ -6737,8 +6737,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 236.562
+    "hour_count": 21,
+    "value": 230.419
   },
   {
     "city": "denizli",
@@ -6746,8 +6746,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 2.972
+    "hour_count": 21,
+    "value": 2.91
   },
   {
     "city": "diyarbakir",
@@ -6935,8 +6935,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 43.778
+    "hour_count": 21,
+    "value": 43.571
   },
   {
     "city": "diyarbakir",
@@ -6944,8 +6944,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 5.839
+    "hour_count": 21,
+    "value": 6.586
   },
   {
     "city": "diyarbakir",
@@ -6953,8 +6953,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 33.256
+    "hour_count": 21,
+    "value": 33.162
   },
   {
     "city": "diyarbakir",
@@ -6962,8 +6962,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 22.072
+    "hour_count": 21,
+    "value": 21.633
   },
   {
     "city": "diyarbakir",
@@ -6971,8 +6971,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 4.2
+    "hour_count": 21,
+    "value": 4.5
   },
   {
     "city": "diyarbakir",
@@ -6980,8 +6980,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 76.0
+    "hour_count": 21,
+    "value": 76.81
   },
   {
     "city": "diyarbakir",
@@ -6989,8 +6989,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 8.517
+    "hour_count": 21,
+    "value": 8.329
   },
   {
     "city": "diyarbakir",
@@ -6998,7 +6998,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.65
   },
   {
@@ -7007,8 +7007,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 86.344
+    "hour_count": 21,
+    "value": 87.548
   },
   {
     "city": "diyarbakir",
@@ -7016,8 +7016,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 9.489
+    "hour_count": 21,
+    "value": 9.576
   },
   {
     "city": "duzce",
@@ -7205,8 +7205,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 48.833
+    "hour_count": 21,
+    "value": 50.286
   },
   {
     "city": "duzce",
@@ -7214,8 +7214,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 12.256
+    "hour_count": 21,
+    "value": 12.081
   },
   {
     "city": "duzce",
@@ -7223,8 +7223,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 38.961
+    "hour_count": 21,
+    "value": 41.057
   },
   {
     "city": "duzce",
@@ -7232,8 +7232,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 36.206
+    "hour_count": 21,
+    "value": 38.033
   },
   {
     "city": "duzce",
@@ -7241,8 +7241,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 5.9
+    "hour_count": 21,
+    "value": 6.1
   },
   {
     "city": "duzce",
@@ -7250,8 +7250,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 95.5
+    "hour_count": 21,
+    "value": 95.524
   },
   {
     "city": "duzce",
@@ -7259,8 +7259,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 7.578
+    "hour_count": 21,
+    "value": 7.495
   },
   {
     "city": "duzce",
@@ -7268,7 +7268,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.15
   },
   {
@@ -7277,8 +7277,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 214.578
+    "hour_count": 21,
+    "value": 223.085
   },
   {
     "city": "duzce",
@@ -7286,8 +7286,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 4.089
+    "hour_count": 21,
+    "value": 4.0
   },
   {
     "city": "edirne",
@@ -7475,8 +7475,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 24.667
+    "hour_count": 21,
+    "value": 26.143
   },
   {
     "city": "edirne",
@@ -7484,8 +7484,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 6.183
+    "hour_count": 21,
+    "value": 6.567
   },
   {
     "city": "edirne",
@@ -7493,8 +7493,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 9.478
+    "hour_count": 21,
+    "value": 10.562
   },
   {
     "city": "edirne",
@@ -7502,8 +7502,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 7.372
+    "hour_count": 21,
+    "value": 8.114
   },
   {
     "city": "edirne",
@@ -7511,7 +7511,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.0
   },
   {
@@ -7520,8 +7520,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 83.222
+    "hour_count": 21,
+    "value": 82.667
   },
   {
     "city": "edirne",
@@ -7529,8 +7529,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 3.961
+    "hour_count": 21,
+    "value": 4.281
   },
   {
     "city": "edirne",
@@ -7538,7 +7538,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.15
   },
   {
@@ -7547,8 +7547,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 318.349
+    "hour_count": 21,
+    "value": 309.823
   },
   {
     "city": "edirne",
@@ -7556,8 +7556,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 4.211
+    "hour_count": 21,
+    "value": 4.095
   },
   {
     "city": "elazig",
@@ -7745,8 +7745,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 40.556
+    "hour_count": 21,
+    "value": 41.048
   },
   {
     "city": "elazig",
@@ -7754,8 +7754,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 3.683
+    "hour_count": 21,
+    "value": 4.471
   },
   {
     "city": "elazig",
@@ -7763,8 +7763,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 23.639
+    "hour_count": 21,
+    "value": 25.095
   },
   {
     "city": "elazig",
@@ -7772,8 +7772,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 16.994
+    "hour_count": 21,
+    "value": 17.69
   },
   {
     "city": "elazig",
@@ -7781,8 +7781,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 3.2
+    "hour_count": 21,
+    "value": 3.3
   },
   {
     "city": "elazig",
@@ -7790,8 +7790,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 79.167
+    "hour_count": 21,
+    "value": 80.095
   },
   {
     "city": "elazig",
@@ -7799,8 +7799,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 6.517
+    "hour_count": 21,
+    "value": 6.371
   },
   {
     "city": "elazig",
@@ -7808,7 +7808,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.3
   },
   {
@@ -7817,8 +7817,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 115.106
+    "hour_count": 21,
+    "value": 112.622
   },
   {
     "city": "elazig",
@@ -7826,8 +7826,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 16.867
+    "hour_count": 21,
+    "value": 15.871
   },
   {
     "city": "erzincan",
@@ -8015,8 +8015,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 42.167
+    "hour_count": 21,
+    "value": 42.81
   },
   {
     "city": "erzincan",
@@ -8024,8 +8024,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 5.189
+    "hour_count": 21,
+    "value": 5.938
   },
   {
     "city": "erzincan",
@@ -8033,8 +8033,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 25.717
+    "hour_count": 21,
+    "value": 27.405
   },
   {
     "city": "erzincan",
@@ -8042,8 +8042,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 18.65
+    "hour_count": 21,
+    "value": 19.843
   },
   {
     "city": "erzincan",
@@ -8051,7 +8051,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.6
   },
   {
@@ -8060,8 +8060,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 77.944
+    "hour_count": 21,
+    "value": 79.095
   },
   {
     "city": "erzincan",
@@ -8069,8 +8069,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 4.8
+    "hour_count": 21,
+    "value": 4.629
   },
   {
     "city": "erzincan",
@@ -8078,7 +8078,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.25
   },
   {
@@ -8087,8 +8087,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 102.212
+    "hour_count": 21,
+    "value": 84.927
   },
   {
     "city": "erzincan",
@@ -8096,8 +8096,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 6.494
+    "hour_count": 21,
+    "value": 6.152
   },
   {
     "city": "erzurum",
@@ -8285,8 +8285,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 41.389
+    "hour_count": 21,
+    "value": 41.619
   },
   {
     "city": "erzurum",
@@ -8294,8 +8294,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 4.233
+    "hour_count": 21,
+    "value": 4.948
   },
   {
     "city": "erzurum",
@@ -8303,8 +8303,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 24.856
+    "hour_count": 21,
+    "value": 25.829
   },
   {
     "city": "erzurum",
@@ -8312,8 +8312,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 17.317
+    "hour_count": 21,
+    "value": 17.814
   },
   {
     "city": "erzurum",
@@ -8321,7 +8321,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.1
   },
   {
@@ -8330,8 +8330,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 74.778
+    "hour_count": 21,
+    "value": 75.714
   },
   {
     "city": "erzurum",
@@ -8339,8 +8339,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": -1.183
+    "hour_count": 21,
+    "value": -1.329
   },
   {
     "city": "erzurum",
@@ -8348,7 +8348,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.95
   },
   {
@@ -8357,8 +8357,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 67.427
+    "hour_count": 21,
+    "value": 76.464
   },
   {
     "city": "erzurum",
@@ -8366,8 +8366,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 8.078
+    "hour_count": 21,
+    "value": 7.667
   },
   {
     "city": "eskisehir",
@@ -8555,8 +8555,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 28.222
+    "hour_count": 21,
+    "value": 29.571
   },
   {
     "city": "eskisehir",
@@ -8564,8 +8564,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 9.194
+    "hour_count": 21,
+    "value": 10.052
   },
   {
     "city": "eskisehir",
@@ -8573,8 +8573,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 10.928
+    "hour_count": 21,
+    "value": 12.219
   },
   {
     "city": "eskisehir",
@@ -8582,8 +8582,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 9.128
+    "hour_count": 21,
+    "value": 9.938
   },
   {
     "city": "eskisehir",
@@ -8591,7 +8591,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.6
   },
   {
@@ -8600,8 +8600,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 87.111
+    "hour_count": 21,
+    "value": 87.238
   },
   {
     "city": "eskisehir",
@@ -8609,8 +8609,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 5.606
+    "hour_count": 21,
+    "value": 5.4
   },
   {
     "city": "eskisehir",
@@ -8618,7 +8618,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.35
   },
   {
@@ -8627,8 +8627,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 316.251
+    "hour_count": 21,
+    "value": 306.436
   },
   {
     "city": "eskisehir",
@@ -8636,8 +8636,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 9.589
+    "hour_count": 21,
+    "value": 9.443
   },
   {
     "city": "gaziantep",
@@ -8825,8 +8825,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 42.056
+    "hour_count": 21,
+    "value": 44.381
   },
   {
     "city": "gaziantep",
@@ -8834,8 +8834,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 10.717
+    "hour_count": 21,
+    "value": 12.662
   },
   {
     "city": "gaziantep",
@@ -8843,8 +8843,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 30.561
+    "hour_count": 21,
+    "value": 36.057
   },
   {
     "city": "gaziantep",
@@ -8852,8 +8852,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 20.117
+    "hour_count": 21,
+    "value": 23.981
   },
   {
     "city": "gaziantep",
@@ -8861,7 +8861,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 3.9
   },
   {
@@ -8870,8 +8870,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 92.667
+    "hour_count": 21,
+    "value": 93.095
   },
   {
     "city": "gaziantep",
@@ -8879,8 +8879,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 7.161
+    "hour_count": 21,
+    "value": 7.086
   },
   {
     "city": "gaziantep",
@@ -8888,7 +8888,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.85
   },
   {
@@ -8897,8 +8897,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 109.209
+    "hour_count": 21,
+    "value": 112.933
   },
   {
     "city": "gaziantep",
@@ -8906,8 +8906,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 10.956
+    "hour_count": 21,
+    "value": 10.052
   },
   {
     "city": "giresun",
@@ -9095,8 +9095,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 41.222
+    "hour_count": 21,
+    "value": 41.619
   },
   {
     "city": "giresun",
@@ -9104,8 +9104,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 3.322
+    "hour_count": 21,
+    "value": 3.662
   },
   {
     "city": "giresun",
@@ -9113,8 +9113,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 27.894
+    "hour_count": 21,
+    "value": 28.971
   },
   {
     "city": "giresun",
@@ -9122,8 +9122,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 17.139
+    "hour_count": 21,
+    "value": 17.867
   },
   {
     "city": "giresun",
@@ -9131,7 +9131,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.0
   },
   {
@@ -9140,8 +9140,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 74.333
+    "hour_count": 21,
+    "value": 74.762
   },
   {
     "city": "giresun",
@@ -9149,8 +9149,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 10.822
+    "hour_count": 21,
+    "value": 10.876
   },
   {
     "city": "giresun",
@@ -9158,7 +9158,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.55
   },
   {
@@ -9167,8 +9167,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 219.688
+    "hour_count": 21,
+    "value": 219.224
   },
   {
     "city": "giresun",
@@ -9176,8 +9176,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 3.433
+    "hour_count": 21,
+    "value": 3.276
   },
   {
     "city": "gumushane",
@@ -9365,8 +9365,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 37.611
+    "hour_count": 21,
+    "value": 37.619
   },
   {
     "city": "gumushane",
@@ -9374,8 +9374,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 1.094
+    "hour_count": 21,
+    "value": 1.262
   },
   {
     "city": "gumushane",
@@ -9383,8 +9383,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 22.006
+    "hour_count": 21,
+    "value": 21.576
   },
   {
     "city": "gumushane",
@@ -9392,8 +9392,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 12.711
+    "hour_count": 21,
+    "value": 12.871
   },
   {
     "city": "gumushane",
@@ -9401,7 +9401,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.5
   },
   {
@@ -9410,8 +9410,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 62.667
+    "hour_count": 21,
+    "value": 63.81
   },
   {
     "city": "gumushane",
@@ -9419,8 +9419,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 6.067
+    "hour_count": 21,
+    "value": 5.814
   },
   {
     "city": "gumushane",
@@ -9428,7 +9428,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.15
   },
   {
@@ -9437,8 +9437,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 128.415
+    "hour_count": 21,
+    "value": 125.939
   },
   {
     "city": "gumushane",
@@ -9446,8 +9446,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 10.672
+    "hour_count": 21,
+    "value": 9.995
   },
   {
     "city": "hakkari",
@@ -9635,8 +9635,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 37.833
+    "hour_count": 21,
+    "value": 37.0
   },
   {
     "city": "hakkari",
@@ -9644,8 +9644,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 1.5
+    "hour_count": 21,
+    "value": 1.729
   },
   {
     "city": "hakkari",
@@ -9653,8 +9653,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 20.828
+    "hour_count": 21,
+    "value": 19.89
   },
   {
     "city": "hakkari",
@@ -9662,8 +9662,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 13.406
+    "hour_count": 21,
+    "value": 12.981
   },
   {
     "city": "hakkari",
@@ -9671,8 +9671,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 11.9
+    "hour_count": 21,
+    "value": 17.0
   },
   {
     "city": "hakkari",
@@ -9680,8 +9680,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 78.389
+    "hour_count": 21,
+    "value": 80.81
   },
   {
     "city": "hakkari",
@@ -9689,8 +9689,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 1.506
+    "hour_count": 21,
+    "value": 1.257
   },
   {
     "city": "hakkari",
@@ -9698,7 +9698,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.5
   },
   {
@@ -9707,8 +9707,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 346.241
+    "hour_count": 21,
+    "value": 355.153
   },
   {
     "city": "hakkari",
@@ -9716,8 +9716,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 3.956
+    "hour_count": 21,
+    "value": 3.962
   },
   {
     "city": "hatay",
@@ -9905,8 +9905,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 37.722
+    "hour_count": 21,
+    "value": 38.619
   },
   {
     "city": "hatay",
@@ -9914,8 +9914,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 3.528
+    "hour_count": 21,
+    "value": 4.214
   },
   {
     "city": "hatay",
@@ -9923,8 +9923,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 18.739
+    "hour_count": 21,
+    "value": 19.924
   },
   {
     "city": "hatay",
@@ -9932,8 +9932,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 14.667
+    "hour_count": 21,
+    "value": 15.7
   },
   {
     "city": "hatay",
@@ -9941,7 +9941,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 6.0
   },
   {
@@ -9950,8 +9950,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 88.167
+    "hour_count": 21,
+    "value": 88.619
   },
   {
     "city": "hatay",
@@ -9959,8 +9959,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 10.417
+    "hour_count": 21,
+    "value": 10.486
   },
   {
     "city": "hatay",
@@ -9968,7 +9968,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.6
   },
   {
@@ -9977,8 +9977,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 57.912
+    "hour_count": 21,
+    "value": 55.56
   },
   {
     "city": "hatay",
@@ -9986,8 +9986,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 6.011
+    "hour_count": 21,
+    "value": 5.767
   },
   {
     "city": "igdir",
@@ -10175,8 +10175,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 44.278
+    "hour_count": 21,
+    "value": 45.048
   },
   {
     "city": "igdir",
@@ -10184,8 +10184,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 6.889
+    "hour_count": 21,
+    "value": 7.805
   },
   {
     "city": "igdir",
@@ -10193,8 +10193,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 29.194
+    "hour_count": 21,
+    "value": 30.838
   },
   {
     "city": "igdir",
@@ -10202,8 +10202,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 22.344
+    "hour_count": 21,
+    "value": 23.714
   },
   {
     "city": "igdir",
@@ -10211,7 +10211,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.0
   },
   {
@@ -10220,8 +10220,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 86.611
+    "hour_count": 21,
+    "value": 87.048
   },
   {
     "city": "igdir",
@@ -10229,8 +10229,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": -2.5
+    "hour_count": 21,
+    "value": -2.214
   },
   {
     "city": "igdir",
@@ -10238,7 +10238,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.1
   },
   {
@@ -10247,8 +10247,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 166.413
+    "hour_count": 21,
+    "value": 175.209
   },
   {
     "city": "igdir",
@@ -10256,8 +10256,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 2.194
+    "hour_count": 21,
+    "value": 2.038
   },
   {
     "city": "isparta",
@@ -10445,8 +10445,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 34.667
+    "hour_count": 21,
+    "value": 35.143
   },
   {
     "city": "isparta",
@@ -10454,8 +10454,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 23.861
+    "hour_count": 21,
+    "value": 23.933
   },
   {
     "city": "isparta",
@@ -10463,8 +10463,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 8.122
+    "hour_count": 21,
+    "value": 9.029
   },
   {
     "city": "isparta",
@@ -10472,8 +10472,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 5.928
+    "hour_count": 21,
+    "value": 6.614
   },
   {
     "city": "isparta",
@@ -10481,7 +10481,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.2
   },
   {
@@ -10490,8 +10490,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 83.833
+    "hour_count": 21,
+    "value": 82.952
   },
   {
     "city": "isparta",
@@ -10499,8 +10499,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 4.372
+    "hour_count": 21,
+    "value": 4.438
   },
   {
     "city": "isparta",
@@ -10508,7 +10508,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.6
   },
   {
@@ -10517,8 +10517,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 314.216
+    "hour_count": 21,
+    "value": 301.086
   },
   {
     "city": "isparta",
@@ -10526,8 +10526,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 4.628
+    "hour_count": 21,
+    "value": 4.738
   },
   {
     "city": "istanbul",
@@ -10787,8 +10787,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 28.833
+    "hour_count": 21,
+    "value": 34.571
   },
   {
     "city": "istanbul",
@@ -10796,8 +10796,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 11.089
+    "hour_count": 21,
+    "value": 16.652
   },
   {
     "city": "istanbul",
@@ -10805,8 +10805,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 14.15
+    "hour_count": 21,
+    "value": 26.162
   },
   {
     "city": "istanbul",
@@ -10814,8 +10814,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 9.694
+    "hour_count": 21,
+    "value": 18.357
   },
   {
     "city": "istanbul",
@@ -10823,7 +10823,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 4.0
   },
   {
@@ -10832,8 +10832,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 85.778
+    "hour_count": 21,
+    "value": 85.476
   },
   {
     "city": "istanbul",
@@ -10841,8 +10841,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 6.678
+    "hour_count": 21,
+    "value": 6.595
   },
   {
     "city": "istanbul",
@@ -10850,7 +10850,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.35
   },
   {
@@ -10859,8 +10859,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 358.499
+    "hour_count": 21,
+    "value": 356.902
   },
   {
     "city": "istanbul",
@@ -10868,8 +10868,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 14.6
+    "hour_count": 21,
+    "value": 13.043
   },
   {
     "city": "izmir",
@@ -11129,8 +11129,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 36.333
+    "hour_count": 21,
+    "value": 37.81
   },
   {
     "city": "izmir",
@@ -11138,8 +11138,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 23.172
+    "hour_count": 21,
+    "value": 25.062
   },
   {
     "city": "izmir",
@@ -11147,8 +11147,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 11.939
+    "hour_count": 21,
+    "value": 14.79
   },
   {
     "city": "izmir",
@@ -11156,8 +11156,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 9.267
+    "hour_count": 21,
+    "value": 11.276
   },
   {
     "city": "izmir",
@@ -11165,7 +11165,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.3
   },
   {
@@ -11174,8 +11174,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 77.333
+    "hour_count": 21,
+    "value": 76.952
   },
   {
     "city": "izmir",
@@ -11183,8 +11183,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 9.8
+    "hour_count": 21,
+    "value": 9.776
   },
   {
     "city": "izmir",
@@ -11192,7 +11192,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.3
   },
   {
@@ -11201,8 +11201,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 7.427
+    "hour_count": 21,
+    "value": 5.933
   },
   {
     "city": "izmir",
@@ -11210,8 +11210,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 3.356
+    "hour_count": 21,
+    "value": 3.305
   },
   {
     "city": "kahramanmaras",
@@ -11399,8 +11399,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 39.278
+    "hour_count": 21,
+    "value": 41.095
   },
   {
     "city": "kahramanmaras",
@@ -11408,8 +11408,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 6.633
+    "hour_count": 21,
+    "value": 7.795
   },
   {
     "city": "kahramanmaras",
@@ -11417,8 +11417,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 25.067
+    "hour_count": 21,
+    "value": 30.61
   },
   {
     "city": "kahramanmaras",
@@ -11426,8 +11426,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 17.0
+    "hour_count": 21,
+    "value": 19.733
   },
   {
     "city": "kahramanmaras",
@@ -11435,8 +11435,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 6.4
+    "hour_count": 21,
+    "value": 6.9
   },
   {
     "city": "kahramanmaras",
@@ -11444,8 +11444,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 81.944
+    "hour_count": 21,
+    "value": 81.667
   },
   {
     "city": "kahramanmaras",
@@ -11453,8 +11453,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 9.711
+    "hour_count": 21,
+    "value": 9.652
   },
   {
     "city": "kahramanmaras",
@@ -11462,7 +11462,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.7
   },
   {
@@ -11471,8 +11471,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 108.212
+    "hour_count": 21,
+    "value": 100.857
   },
   {
     "city": "kahramanmaras",
@@ -11480,8 +11480,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 8.394
+    "hour_count": 21,
+    "value": 7.662
   },
   {
     "city": "karabuk",
@@ -11669,8 +11669,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 53.833
+    "hour_count": 21,
+    "value": 53.714
   },
   {
     "city": "karabuk",
@@ -11678,8 +11678,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 8.022
+    "hour_count": 21,
+    "value": 8.105
   },
   {
     "city": "karabuk",
@@ -11687,8 +11687,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 45.9
+    "hour_count": 21,
+    "value": 45.181
   },
   {
     "city": "karabuk",
@@ -11696,8 +11696,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 39.472
+    "hour_count": 21,
+    "value": 39.224
   },
   {
     "city": "karabuk",
@@ -11705,8 +11705,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 1.9
+    "hour_count": 21,
+    "value": 2.1
   },
   {
     "city": "karabuk",
@@ -11714,8 +11714,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 95.333
+    "hour_count": 21,
+    "value": 94.286
   },
   {
     "city": "karabuk",
@@ -11723,8 +11723,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 7.228
+    "hour_count": 21,
+    "value": 7.31
   },
   {
     "city": "karabuk",
@@ -11732,7 +11732,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.45
   },
   {
@@ -11741,8 +11741,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 142.071
+    "hour_count": 21,
+    "value": 159.521
   },
   {
     "city": "karabuk",
@@ -11750,8 +11750,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 2.589
+    "hour_count": 21,
+    "value": 3.048
   },
   {
     "city": "karaman",
@@ -11939,8 +11939,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 25.222
+    "hour_count": 21,
+    "value": 27.095
   },
   {
     "city": "karaman",
@@ -11948,8 +11948,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 3.272
+    "hour_count": 21,
+    "value": 3.919
   },
   {
     "city": "karaman",
@@ -11957,8 +11957,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 7.111
+    "hour_count": 21,
+    "value": 8.695
   },
   {
     "city": "karaman",
@@ -11966,8 +11966,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 6.017
+    "hour_count": 21,
+    "value": 7.319
   },
   {
     "city": "karaman",
@@ -11975,7 +11975,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.0
   },
   {
@@ -11984,8 +11984,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 86.111
+    "hour_count": 21,
+    "value": 86.619
   },
   {
     "city": "karaman",
@@ -11993,8 +11993,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 4.528
+    "hour_count": 21,
+    "value": 4.443
   },
   {
     "city": "karaman",
@@ -12002,7 +12002,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.45
   },
   {
@@ -12011,8 +12011,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 231.01
+    "hour_count": 21,
+    "value": 207.873
   },
   {
     "city": "karaman",
@@ -12020,8 +12020,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 4.817
+    "hour_count": 21,
+    "value": 4.733
   },
   {
     "city": "kars",
@@ -12209,8 +12209,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 39.333
+    "hour_count": 21,
+    "value": 39.762
   },
   {
     "city": "kars",
@@ -12218,8 +12218,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 9.4
+    "hour_count": 21,
+    "value": 9.719
   },
   {
     "city": "kars",
@@ -12227,8 +12227,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 22.417
+    "hour_count": 21,
+    "value": 22.862
   },
   {
     "city": "kars",
@@ -12236,8 +12236,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 15.111
+    "hour_count": 21,
+    "value": 15.619
   },
   {
     "city": "kars",
@@ -12245,7 +12245,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.6
   },
   {
@@ -12254,8 +12254,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 88.167
+    "hour_count": 21,
+    "value": 89.0
   },
   {
     "city": "kars",
@@ -12263,8 +12263,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": -5.65
+    "hour_count": 21,
+    "value": -5.352
   },
   {
     "city": "kars",
@@ -12272,7 +12272,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 3.2
   },
   {
@@ -12281,8 +12281,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 237.605
+    "hour_count": 21,
+    "value": 5.741
   },
   {
     "city": "kars",
@@ -12290,8 +12290,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 3.272
+    "hour_count": 21,
+    "value": 3.481
   },
   {
     "city": "kastamonu",
@@ -12479,8 +12479,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 42.111
+    "hour_count": 21,
+    "value": 41.667
   },
   {
     "city": "kastamonu",
@@ -12488,8 +12488,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 4.906
+    "hour_count": 21,
+    "value": 4.771
   },
   {
     "city": "kastamonu",
@@ -12497,8 +12497,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 21.167
+    "hour_count": 21,
+    "value": 20.624
   },
   {
     "city": "kastamonu",
@@ -12506,8 +12506,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 18.6
+    "hour_count": 21,
+    "value": 18.014
   },
   {
     "city": "kastamonu",
@@ -12515,8 +12515,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 1.6
+    "hour_count": 21,
+    "value": 2.2
   },
   {
     "city": "kastamonu",
@@ -12524,8 +12524,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 94.722
+    "hour_count": 21,
+    "value": 94.048
   },
   {
     "city": "kastamonu",
@@ -12533,8 +12533,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 5.467
+    "hour_count": 21,
+    "value": 5.538
   },
   {
     "city": "kastamonu",
@@ -12542,7 +12542,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.45
   },
   {
@@ -12551,8 +12551,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 179.542
+    "hour_count": 21,
+    "value": 198.088
   },
   {
     "city": "kastamonu",
@@ -12560,8 +12560,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 2.872
+    "hour_count": 21,
+    "value": 3.295
   },
   {
     "city": "kayseri",
@@ -12749,8 +12749,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 38.167
+    "hour_count": 21,
+    "value": 38.476
   },
   {
     "city": "kayseri",
@@ -12758,8 +12758,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 6.15
+    "hour_count": 21,
+    "value": 7.443
   },
   {
     "city": "kayseri",
@@ -12767,8 +12767,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 21.361
+    "hour_count": 21,
+    "value": 21.919
   },
   {
     "city": "kayseri",
@@ -12776,8 +12776,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 14.378
+    "hour_count": 21,
+    "value": 14.686
   },
   {
     "city": "kayseri",
@@ -12785,8 +12785,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 1.7
+    "hour_count": 21,
+    "value": 2.2
   },
   {
     "city": "kayseri",
@@ -12794,8 +12794,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 64.056
+    "hour_count": 21,
+    "value": 65.952
   },
   {
     "city": "kayseri",
@@ -12803,8 +12803,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 7.156
+    "hour_count": 21,
+    "value": 7.133
   },
   {
     "city": "kayseri",
@@ -12812,7 +12812,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.6
   },
   {
@@ -12821,8 +12821,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 325.645
+    "hour_count": 21,
+    "value": 264.466
   },
   {
     "city": "kayseri",
@@ -12830,8 +12830,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 8.506
+    "hour_count": 21,
+    "value": 7.786
   },
   {
     "city": "kilis",
@@ -13019,8 +13019,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 39.333
+    "hour_count": 21,
+    "value": 39.857
   },
   {
     "city": "kilis",
@@ -13028,8 +13028,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 1.856
+    "hour_count": 21,
+    "value": 2.352
   },
   {
     "city": "kilis",
@@ -13037,8 +13037,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 24.611
+    "hour_count": 21,
+    "value": 24.871
   },
   {
     "city": "kilis",
@@ -13046,8 +13046,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 16.6
+    "hour_count": 21,
+    "value": 17.057
   },
   {
     "city": "kilis",
@@ -13055,8 +13055,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 4.8
+    "hour_count": 21,
+    "value": 5.0
   },
   {
     "city": "kilis",
@@ -13064,8 +13064,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 92.0
+    "hour_count": 21,
+    "value": 92.714
   },
   {
     "city": "kilis",
@@ -13073,8 +13073,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 8.122
+    "hour_count": 21,
+    "value": 8.067
   },
   {
     "city": "kilis",
@@ -13082,7 +13082,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.8
   },
   {
@@ -13091,8 +13091,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 98.113
+    "hour_count": 21,
+    "value": 104.593
   },
   {
     "city": "kilis",
@@ -13100,8 +13100,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 10.894
+    "hour_count": 21,
+    "value": 9.914
   },
   {
     "city": "kirikkale",
@@ -13289,8 +13289,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 45.0
+    "hour_count": 21,
+    "value": 46.857
   },
   {
     "city": "kirikkale",
@@ -13298,8 +13298,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 14.439
+    "hour_count": 21,
+    "value": 18.257
   },
   {
     "city": "kirikkale",
@@ -13307,8 +13307,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 34.861
+    "hour_count": 21,
+    "value": 38.486
   },
   {
     "city": "kirikkale",
@@ -13316,8 +13316,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 23.861
+    "hour_count": 21,
+    "value": 27.243
   },
   {
     "city": "kirikkale",
@@ -13325,7 +13325,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.6
   },
   {
@@ -13334,8 +13334,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 88.333
+    "hour_count": 21,
+    "value": 88.571
   },
   {
     "city": "kirikkale",
@@ -13343,8 +13343,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 6.583
+    "hour_count": 21,
+    "value": 6.619
   },
   {
     "city": "kirikkale",
@@ -13352,7 +13352,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.15
   },
   {
@@ -13361,8 +13361,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 328.082
+    "hour_count": 21,
+    "value": 319.686
   },
   {
     "city": "kirikkale",
@@ -13370,8 +13370,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 2.456
+    "hour_count": 21,
+    "value": 2.367
   },
   {
     "city": "kirklareli",
@@ -13559,8 +13559,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 20.5
+    "hour_count": 21,
+    "value": 22.81
   },
   {
     "city": "kirklareli",
@@ -13568,8 +13568,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 1.35
+    "hour_count": 21,
+    "value": 1.795
   },
   {
     "city": "kirklareli",
@@ -13577,8 +13577,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 7.017
+    "hour_count": 21,
+    "value": 8.676
   },
   {
     "city": "kirklareli",
@@ -13586,8 +13586,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 5.233
+    "hour_count": 21,
+    "value": 6.476
   },
   {
     "city": "kirklareli",
@@ -13595,7 +13595,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.0
   },
   {
@@ -13604,8 +13604,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 78.556
+    "hour_count": 21,
+    "value": 78.952
   },
   {
     "city": "kirklareli",
@@ -13613,8 +13613,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 3.883
+    "hour_count": 21,
+    "value": 4.11
   },
   {
     "city": "kirklareli",
@@ -13622,7 +13622,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.15
   },
   {
@@ -13631,8 +13631,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 340.038
+    "hour_count": 21,
+    "value": 331.817
   },
   {
     "city": "kirklareli",
@@ -13640,8 +13640,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 5.994
+    "hour_count": 21,
+    "value": 5.61
   },
   {
     "city": "kirsehir",
@@ -13829,8 +13829,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 34.222
+    "hour_count": 21,
+    "value": 34.762
   },
   {
     "city": "kirsehir",
@@ -13838,8 +13838,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 2.017
+    "hour_count": 21,
+    "value": 2.495
   },
   {
     "city": "kirsehir",
@@ -13847,8 +13847,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 18.222
+    "hour_count": 21,
+    "value": 18.286
   },
   {
     "city": "kirsehir",
@@ -13856,8 +13856,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 12.261
+    "hour_count": 21,
+    "value": 12.59
   },
   {
     "city": "kirsehir",
@@ -13865,8 +13865,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 1.4
+    "hour_count": 21,
+    "value": 1.7
   },
   {
     "city": "kirsehir",
@@ -13874,8 +13874,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 74.278
+    "hour_count": 21,
+    "value": 76.571
   },
   {
     "city": "kirsehir",
@@ -13883,8 +13883,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 6.244
+    "hour_count": 21,
+    "value": 6.162
   },
   {
     "city": "kirsehir",
@@ -13892,7 +13892,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.5
   },
   {
@@ -13901,8 +13901,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 133.375
+    "hour_count": 21,
+    "value": 190.827
   },
   {
     "city": "kirsehir",
@@ -13910,8 +13910,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 6.239
+    "hour_count": 21,
+    "value": 5.624
   },
   {
     "city": "kocaeli",
@@ -14099,8 +14099,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 40.722
+    "hour_count": 21,
+    "value": 43.857
   },
   {
     "city": "kocaeli",
@@ -14108,8 +14108,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 26.428
+    "hour_count": 21,
+    "value": 28.205
   },
   {
     "city": "kocaeli",
@@ -14117,8 +14117,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 14.594
+    "hour_count": 21,
+    "value": 22.181
   },
   {
     "city": "kocaeli",
@@ -14126,8 +14126,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 10.8
+    "hour_count": 21,
+    "value": 17.262
   },
   {
     "city": "kocaeli",
@@ -14135,7 +14135,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 8.7
   },
   {
@@ -14144,8 +14144,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 86.833
+    "hour_count": 21,
+    "value": 86.571
   },
   {
     "city": "kocaeli",
@@ -14153,8 +14153,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 8.333
+    "hour_count": 21,
+    "value": 8.243
   },
   {
     "city": "kocaeli",
@@ -14162,7 +14162,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.15
   },
   {
@@ -14171,8 +14171,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 257.644
+    "hour_count": 21,
+    "value": 265.011
   },
   {
     "city": "kocaeli",
@@ -14180,8 +14180,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 5.183
+    "hour_count": 21,
+    "value": 4.81
   },
   {
     "city": "konya",
@@ -14369,8 +14369,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 39.222
+    "hour_count": 21,
+    "value": 41.238
   },
   {
     "city": "konya",
@@ -14378,8 +14378,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 25.55
+    "hour_count": 21,
+    "value": 28.776
   },
   {
     "city": "konya",
@@ -14387,8 +14387,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 13.8
+    "hour_count": 21,
+    "value": 16.843
   },
   {
     "city": "konya",
@@ -14396,8 +14396,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 10.556
+    "hour_count": 21,
+    "value": 13.205
   },
   {
     "city": "konya",
@@ -14405,7 +14405,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 3.2
   },
   {
@@ -14414,8 +14414,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 87.167
+    "hour_count": 21,
+    "value": 87.381
   },
   {
     "city": "konya",
@@ -14423,8 +14423,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 3.956
+    "hour_count": 21,
+    "value": 4.033
   },
   {
     "city": "konya",
@@ -14432,7 +14432,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.55
   },
   {
@@ -14441,8 +14441,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 242.794
+    "hour_count": 21,
+    "value": 238.548
   },
   {
     "city": "konya",
@@ -14450,8 +14450,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 4.361
+    "hour_count": 21,
+    "value": 4.162
   },
   {
     "city": "kutahya",
@@ -14639,8 +14639,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 30.0
+    "hour_count": 21,
+    "value": 29.905
   },
   {
     "city": "kutahya",
@@ -14648,8 +14648,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 5.817
+    "hour_count": 21,
+    "value": 6.086
   },
   {
     "city": "kutahya",
@@ -14657,8 +14657,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 11.244
+    "hour_count": 21,
+    "value": 11.367
   },
   {
     "city": "kutahya",
@@ -14666,8 +14666,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 10.039
+    "hour_count": 21,
+    "value": 9.99
   },
   {
     "city": "kutahya",
@@ -14675,7 +14675,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.1
   },
   {
@@ -14684,8 +14684,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 92.944
+    "hour_count": 21,
+    "value": 92.381
   },
   {
     "city": "kutahya",
@@ -14693,8 +14693,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 4.011
+    "hour_count": 21,
+    "value": 3.986
   },
   {
     "city": "kutahya",
@@ -14702,7 +14702,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.35
   },
   {
@@ -14711,8 +14711,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 16.217
+    "hour_count": 21,
+    "value": 20.176
   },
   {
     "city": "kutahya",
@@ -14720,8 +14720,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 3.8
+    "hour_count": 21,
+    "value": 3.895
   },
   {
     "city": "malatya",
@@ -14909,8 +14909,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 43.222
+    "hour_count": 21,
+    "value": 44.333
   },
   {
     "city": "malatya",
@@ -14918,8 +14918,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 9.189
+    "hour_count": 21,
+    "value": 10.333
   },
   {
     "city": "malatya",
@@ -14927,8 +14927,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 27.322
+    "hour_count": 21,
+    "value": 30.067
   },
   {
     "city": "malatya",
@@ -14936,8 +14936,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 20.572
+    "hour_count": 21,
+    "value": 22.571
   },
   {
     "city": "malatya",
@@ -14945,8 +14945,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 4.4
+    "hour_count": 21,
+    "value": 5.0
   },
   {
     "city": "malatya",
@@ -14954,8 +14954,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 86.167
+    "hour_count": 21,
+    "value": 86.524
   },
   {
     "city": "malatya",
@@ -14963,8 +14963,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 4.828
+    "hour_count": 21,
+    "value": 4.981
   },
   {
     "city": "malatya",
@@ -14972,7 +14972,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.2
   },
   {
@@ -14981,8 +14981,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 259.206
+    "hour_count": 21,
+    "value": 246.74
   },
   {
     "city": "malatya",
@@ -14990,8 +14990,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 4.222
+    "hour_count": 21,
+    "value": 4.281
   },
   {
     "city": "manisa",
@@ -15179,8 +15179,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 24.111
+    "hour_count": 21,
+    "value": 25.714
   },
   {
     "city": "manisa",
@@ -15188,8 +15188,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 5.894
+    "hour_count": 21,
+    "value": 6.619
   },
   {
     "city": "manisa",
@@ -15197,8 +15197,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 8.883
+    "hour_count": 21,
+    "value": 9.895
   },
   {
     "city": "manisa",
@@ -15206,8 +15206,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 7.139
+    "hour_count": 21,
+    "value": 8.024
   },
   {
     "city": "manisa",
@@ -15215,7 +15215,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.9
   },
   {
@@ -15224,8 +15224,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 83.611
+    "hour_count": 21,
+    "value": 83.0
   },
   {
     "city": "manisa",
@@ -15233,8 +15233,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 8.022
+    "hour_count": 21,
+    "value": 8.152
   },
   {
     "city": "manisa",
@@ -15242,7 +15242,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.6
   },
   {
@@ -15251,8 +15251,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 182.989
+    "hour_count": 21,
+    "value": 172.457
   },
   {
     "city": "manisa",
@@ -15260,8 +15260,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 3.706
+    "hour_count": 21,
+    "value": 3.486
   },
   {
     "city": "mardin",
@@ -15449,8 +15449,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 43.333
+    "hour_count": 21,
+    "value": 42.333
   },
   {
     "city": "mardin",
@@ -15458,8 +15458,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 4.4
+    "hour_count": 21,
+    "value": 5.395
   },
   {
     "city": "mardin",
@@ -15467,8 +15467,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 44.383
+    "hour_count": 21,
+    "value": 40.781
   },
   {
     "city": "mardin",
@@ -15476,8 +15476,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 21.739
+    "hour_count": 21,
+    "value": 20.505
   },
   {
     "city": "mardin",
@@ -15485,8 +15485,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 4.5
+    "hour_count": 21,
+    "value": 5.0
   },
   {
     "city": "mardin",
@@ -15494,8 +15494,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 82.111
+    "hour_count": 21,
+    "value": 83.952
   },
   {
     "city": "mardin",
@@ -15503,8 +15503,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 7.122
+    "hour_count": 21,
+    "value": 6.852
   },
   {
     "city": "mardin",
@@ -15512,7 +15512,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.45
   },
   {
@@ -15521,8 +15521,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 136.968
+    "hour_count": 21,
+    "value": 140.64
   },
   {
     "city": "mardin",
@@ -15530,8 +15530,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 26.372
+    "hour_count": 21,
+    "value": 23.495
   },
   {
     "city": "mersin",
@@ -15719,8 +15719,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 30.5
+    "hour_count": 21,
+    "value": 31.905
   },
   {
     "city": "mersin",
@@ -15728,8 +15728,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 9.511
+    "hour_count": 21,
+    "value": 11.614
   },
   {
     "city": "mersin",
@@ -15737,8 +15737,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 13.039
+    "hour_count": 21,
+    "value": 14.743
   },
   {
     "city": "mersin",
@@ -15746,8 +15746,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 9.733
+    "hour_count": 21,
+    "value": 10.748
   },
   {
     "city": "mersin",
@@ -15755,7 +15755,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 19.5
   },
   {
@@ -15764,8 +15764,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 69.278
+    "hour_count": 21,
+    "value": 70.238
   },
   {
     "city": "mersin",
@@ -15773,8 +15773,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 12.861
+    "hour_count": 21,
+    "value": 12.667
   },
   {
     "city": "mersin",
@@ -15782,7 +15782,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.25
   },
   {
@@ -15791,8 +15791,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 25.35
+    "hour_count": 21,
+    "value": 20.609
   },
   {
     "city": "mersin",
@@ -15800,8 +15800,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 13.467
+    "hour_count": 21,
+    "value": 12.552
   },
   {
     "city": "mugla",
@@ -15989,8 +15989,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 22.722
+    "hour_count": 21,
+    "value": 23.667
   },
   {
     "city": "mugla",
@@ -15998,8 +15998,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 2.056
+    "hour_count": 21,
+    "value": 2.267
   },
   {
     "city": "mugla",
@@ -16007,8 +16007,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 6.983
+    "hour_count": 21,
+    "value": 8.048
   },
   {
     "city": "mugla",
@@ -16016,8 +16016,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 6.228
+    "hour_count": 21,
+    "value": 6.729
   },
   {
     "city": "mugla",
@@ -16025,7 +16025,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.0
   },
   {
@@ -16034,8 +16034,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 80.722
+    "hour_count": 21,
+    "value": 81.143
   },
   {
     "city": "mugla",
@@ -16043,8 +16043,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 7.633
+    "hour_count": 21,
+    "value": 7.576
   },
   {
     "city": "mugla",
@@ -16052,7 +16052,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.95
   },
   {
@@ -16061,8 +16061,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 321.827
+    "hour_count": 21,
+    "value": 315.946
   },
   {
     "city": "mugla",
@@ -16070,8 +16070,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 6.106
+    "hour_count": 21,
+    "value": 6.248
   },
   {
     "city": "mus",
@@ -16259,8 +16259,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 41.833
+    "hour_count": 21,
+    "value": 42.095
   },
   {
     "city": "mus",
@@ -16268,8 +16268,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 3.378
+    "hour_count": 21,
+    "value": 3.719
   },
   {
     "city": "mus",
@@ -16277,8 +16277,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 26.733
+    "hour_count": 21,
+    "value": 26.319
   },
   {
     "city": "mus",
@@ -16286,8 +16286,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 18.078
+    "hour_count": 21,
+    "value": 18.519
   },
   {
     "city": "mus",
@@ -16295,8 +16295,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 4.8
+    "hour_count": 21,
+    "value": 5.2
   },
   {
     "city": "mus",
@@ -16304,8 +16304,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 84.889
+    "hour_count": 21,
+    "value": 86.476
   },
   {
     "city": "mus",
@@ -16313,8 +16313,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 1.422
+    "hour_count": 21,
+    "value": 1.3
   },
   {
     "city": "mus",
@@ -16322,7 +16322,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.9
   },
   {
@@ -16331,8 +16331,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 21.245
+    "hour_count": 21,
+    "value": 28.64
   },
   {
     "city": "mus",
@@ -16340,8 +16340,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 4.039
+    "hour_count": 21,
+    "value": 3.686
   },
   {
     "city": "nevsehir",
@@ -16529,8 +16529,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 34.0
+    "hour_count": 21,
+    "value": 33.762
   },
   {
     "city": "nevsehir",
@@ -16538,8 +16538,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 1.511
+    "hour_count": 21,
+    "value": 1.838
   },
   {
     "city": "nevsehir",
@@ -16547,8 +16547,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 14.144
+    "hour_count": 21,
+    "value": 14.29
   },
   {
     "city": "nevsehir",
@@ -16556,8 +16556,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 10.072
+    "hour_count": 21,
+    "value": 10.229
   },
   {
     "city": "nevsehir",
@@ -16565,8 +16565,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 1.4
+    "hour_count": 21,
+    "value": 2.9
   },
   {
     "city": "nevsehir",
@@ -16574,8 +16574,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 70.222
+    "hour_count": 21,
+    "value": 72.333
   },
   {
     "city": "nevsehir",
@@ -16583,8 +16583,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 5.606
+    "hour_count": 21,
+    "value": 5.433
   },
   {
     "city": "nevsehir",
@@ -16592,7 +16592,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.55
   },
   {
@@ -16601,8 +16601,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 169.291
+    "hour_count": 21,
+    "value": 188.704
   },
   {
     "city": "nevsehir",
@@ -16610,8 +16610,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 10.944
+    "hour_count": 21,
+    "value": 10.357
   },
   {
     "city": "nigde",
@@ -16799,8 +16799,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 29.778
+    "hour_count": 21,
+    "value": 30.524
   },
   {
     "city": "nigde",
@@ -16808,8 +16808,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 6.706
+    "hour_count": 21,
+    "value": 7.405
   },
   {
     "city": "nigde",
@@ -16817,8 +16817,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 12.9
+    "hour_count": 21,
+    "value": 13.438
   },
   {
     "city": "nigde",
@@ -16826,8 +16826,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 9.572
+    "hour_count": 21,
+    "value": 10.0
   },
   {
     "city": "nigde",
@@ -16835,7 +16835,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.3
   },
   {
@@ -16844,8 +16844,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 77.778
+    "hour_count": 21,
+    "value": 79.905
   },
   {
     "city": "nigde",
@@ -16853,8 +16853,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 3.039
+    "hour_count": 21,
+    "value": 2.824
   },
   {
     "city": "nigde",
@@ -16862,7 +16862,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.5
   },
   {
@@ -16871,8 +16871,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 175.795
+    "hour_count": 21,
+    "value": 185.777
   },
   {
     "city": "nigde",
@@ -16880,8 +16880,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 5.722
+    "hour_count": 21,
+    "value": 5.929
   },
   {
     "city": "ordu",
@@ -17069,8 +17069,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 41.889
+    "hour_count": 21,
+    "value": 43.095
   },
   {
     "city": "ordu",
@@ -17078,8 +17078,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 3.978
+    "hour_count": 21,
+    "value": 4.748
   },
   {
     "city": "ordu",
@@ -17087,8 +17087,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 30.717
+    "hour_count": 21,
+    "value": 33.162
   },
   {
     "city": "ordu",
@@ -17096,8 +17096,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 18.3
+    "hour_count": 21,
+    "value": 20.338
   },
   {
     "city": "ordu",
@@ -17105,7 +17105,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.1
   },
   {
@@ -17114,8 +17114,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 88.111
+    "hour_count": 21,
+    "value": 87.667
   },
   {
     "city": "ordu",
@@ -17123,8 +17123,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 9.722
+    "hour_count": 21,
+    "value": 9.9
   },
   {
     "city": "ordu",
@@ -17132,7 +17132,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.9
   },
   {
@@ -17141,8 +17141,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 201.657
+    "hour_count": 21,
+    "value": 223.016
   },
   {
     "city": "ordu",
@@ -17150,8 +17150,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 3.411
+    "hour_count": 21,
+    "value": 3.243
   },
   {
     "city": "osmaniye",
@@ -17339,8 +17339,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 40.667
+    "hour_count": 21,
+    "value": 41.81
   },
   {
     "city": "osmaniye",
@@ -17348,8 +17348,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 5.8
+    "hour_count": 21,
+    "value": 6.79
   },
   {
     "city": "osmaniye",
@@ -17357,8 +17357,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 22.422
+    "hour_count": 21,
+    "value": 25.329
   },
   {
     "city": "osmaniye",
@@ -17366,8 +17366,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 17.172
+    "hour_count": 21,
+    "value": 19.057
   },
   {
     "city": "osmaniye",
@@ -17375,7 +17375,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 4.6
   },
   {
@@ -17384,8 +17384,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 84.611
+    "hour_count": 21,
+    "value": 85.667
   },
   {
     "city": "osmaniye",
@@ -17393,8 +17393,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 10.733
+    "hour_count": 21,
+    "value": 10.743
   },
   {
     "city": "osmaniye",
@@ -17402,7 +17402,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.5
   },
   {
@@ -17411,8 +17411,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 252.173
+    "hour_count": 21,
+    "value": 208.117
   },
   {
     "city": "osmaniye",
@@ -17420,8 +17420,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 3.261
+    "hour_count": 21,
+    "value": 3.062
   },
   {
     "city": "rize",
@@ -17609,8 +17609,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 39.5
+    "hour_count": 21,
+    "value": 40.19
   },
   {
     "city": "rize",
@@ -17618,8 +17618,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 2.844
+    "hour_count": 21,
+    "value": 3.271
   },
   {
     "city": "rize",
@@ -17627,8 +17627,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 27.089
+    "hour_count": 21,
+    "value": 29.076
   },
   {
     "city": "rize",
@@ -17636,8 +17636,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 15.461
+    "hour_count": 21,
+    "value": 16.519
   },
   {
     "city": "rize",
@@ -17645,7 +17645,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.1
   },
   {
@@ -17654,8 +17654,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 67.5
+    "hour_count": 21,
+    "value": 69.476
   },
   {
     "city": "rize",
@@ -17663,8 +17663,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 12.428
+    "hour_count": 21,
+    "value": 12.338
   },
   {
     "city": "rize",
@@ -17672,7 +17672,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.9
   },
   {
@@ -17681,8 +17681,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 136.093
+    "hour_count": 21,
+    "value": 149.641
   },
   {
     "city": "rize",
@@ -17690,8 +17690,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 4.717
+    "hour_count": 21,
+    "value": 4.824
   },
   {
     "city": "sakarya",
@@ -17879,8 +17879,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 29.611
+    "hour_count": 21,
+    "value": 34.381
   },
   {
     "city": "sakarya",
@@ -17888,8 +17888,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 8.006
+    "hour_count": 21,
+    "value": 9.543
   },
   {
     "city": "sakarya",
@@ -17897,8 +17897,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 13.333
+    "hour_count": 21,
+    "value": 19.7
   },
   {
     "city": "sakarya",
@@ -17906,8 +17906,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 11.061
+    "hour_count": 21,
+    "value": 17.519
   },
   {
     "city": "sakarya",
@@ -17915,8 +17915,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 14.8
+    "hour_count": 21,
+    "value": 15.0
   },
   {
     "city": "sakarya",
@@ -17924,8 +17924,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 90.611
+    "hour_count": 21,
+    "value": 90.667
   },
   {
     "city": "sakarya",
@@ -17933,8 +17933,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 8.067
+    "hour_count": 21,
+    "value": 7.876
   },
   {
     "city": "sakarya",
@@ -17942,7 +17942,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.15
   },
   {
@@ -17951,8 +17951,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 298.824
+    "hour_count": 21,
+    "value": 306.546
   },
   {
     "city": "sakarya",
@@ -17960,8 +17960,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 10.067
+    "hour_count": 21,
+    "value": 9.405
   },
   {
     "city": "samsun",
@@ -18149,8 +18149,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 43.611
+    "hour_count": 21,
+    "value": 44.238
   },
   {
     "city": "samsun",
@@ -18158,8 +18158,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 7.517
+    "hour_count": 21,
+    "value": 8.69
   },
   {
     "city": "samsun",
@@ -18167,8 +18167,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 29.761
+    "hour_count": 21,
+    "value": 30.99
   },
   {
     "city": "samsun",
@@ -18176,8 +18176,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 21.011
+    "hour_count": 21,
+    "value": 22.19
   },
   {
     "city": "samsun",
@@ -18185,8 +18185,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 0.0
+    "hour_count": 21,
+    "value": 0.2
   },
   {
     "city": "samsun",
@@ -18194,8 +18194,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 76.167
+    "hour_count": 21,
+    "value": 78.238
   },
   {
     "city": "samsun",
@@ -18203,8 +18203,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 11.017
+    "hour_count": 21,
+    "value": 10.933
   },
   {
     "city": "samsun",
@@ -18212,7 +18212,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.95
   },
   {
@@ -18221,8 +18221,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 199.264
+    "hour_count": 21,
+    "value": 206.59
   },
   {
     "city": "samsun",
@@ -18230,8 +18230,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 5.533
+    "hour_count": 21,
+    "value": 5.348
   },
   {
     "city": "sanliurfa",
@@ -18419,8 +18419,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 47.444
+    "hour_count": 21,
+    "value": 49.333
   },
   {
     "city": "sanliurfa",
@@ -18428,8 +18428,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 5.089
+    "hour_count": 21,
+    "value": 6.752
   },
   {
     "city": "sanliurfa",
@@ -18437,8 +18437,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 47.344
+    "hour_count": 21,
+    "value": 50.79
   },
   {
     "city": "sanliurfa",
@@ -18446,8 +18446,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 28.061
+    "hour_count": 21,
+    "value": 31.457
   },
   {
     "city": "sanliurfa",
@@ -18455,8 +18455,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 4.1
+    "hour_count": 21,
+    "value": 5.1
   },
   {
     "city": "sanliurfa",
@@ -18464,8 +18464,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 82.111
+    "hour_count": 21,
+    "value": 83.333
   },
   {
     "city": "sanliurfa",
@@ -18473,8 +18473,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 10.072
+    "hour_count": 21,
+    "value": 9.924
   },
   {
     "city": "sanliurfa",
@@ -18482,7 +18482,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.75
   },
   {
@@ -18491,8 +18491,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 114.573
+    "hour_count": 21,
+    "value": 117.429
   },
   {
     "city": "sanliurfa",
@@ -18500,8 +18500,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 14.067
+    "hour_count": 21,
+    "value": 12.448
   },
   {
     "city": "siirt",
@@ -18689,8 +18689,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 39.444
+    "hour_count": 21,
+    "value": 40.0
   },
   {
     "city": "siirt",
@@ -18698,8 +18698,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 3.683
+    "hour_count": 21,
+    "value": 4.71
   },
   {
     "city": "siirt",
@@ -18707,8 +18707,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 24.061
+    "hour_count": 21,
+    "value": 24.69
   },
   {
     "city": "siirt",
@@ -18716,8 +18716,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 16.45
+    "hour_count": 21,
+    "value": 17.071
   },
   {
     "city": "siirt",
@@ -18725,7 +18725,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 7.3
   },
   {
@@ -18734,8 +18734,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 70.0
+    "hour_count": 21,
+    "value": 72.619
   },
   {
     "city": "siirt",
@@ -18743,8 +18743,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 6.806
+    "hour_count": 21,
+    "value": 6.605
   },
   {
     "city": "siirt",
@@ -18752,7 +18752,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.9
   },
   {
@@ -18761,8 +18761,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 56.615
+    "hour_count": 21,
+    "value": 51.614
   },
   {
     "city": "siirt",
@@ -18770,8 +18770,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 5.3
+    "hour_count": 21,
+    "value": 4.819
   },
   {
     "city": "sinop",
@@ -18959,8 +18959,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 34.722
+    "hour_count": 21,
+    "value": 35.095
   },
   {
     "city": "sinop",
@@ -18968,8 +18968,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 1.689
+    "hour_count": 21,
+    "value": 2.071
   },
   {
     "city": "sinop",
@@ -18977,8 +18977,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 20.383
+    "hour_count": 21,
+    "value": 19.733
   },
   {
     "city": "sinop",
@@ -18986,8 +18986,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 12.522
+    "hour_count": 21,
+    "value": 12.681
   },
   {
     "city": "sinop",
@@ -18995,7 +18995,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.0
   },
   {
@@ -19004,8 +19004,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 91.222
+    "hour_count": 21,
+    "value": 91.381
   },
   {
     "city": "sinop",
@@ -19013,8 +19013,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 9.883
+    "hour_count": 21,
+    "value": 9.886
   },
   {
     "city": "sinop",
@@ -19022,7 +19022,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.4
   },
   {
@@ -19031,8 +19031,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 230.08
+    "hour_count": 21,
+    "value": 253.336
   },
   {
     "city": "sinop",
@@ -19040,8 +19040,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 15.006
+    "hour_count": 21,
+    "value": 14.957
   },
   {
     "city": "sirnak",
@@ -19229,8 +19229,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 39.167
+    "hour_count": 21,
+    "value": 38.429
   },
   {
     "city": "sirnak",
@@ -19238,8 +19238,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 1.628
+    "hour_count": 21,
+    "value": 1.862
   },
   {
     "city": "sirnak",
@@ -19247,8 +19247,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 21.233
+    "hour_count": 21,
+    "value": 20.319
   },
   {
     "city": "sirnak",
@@ -19256,8 +19256,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 13.767
+    "hour_count": 21,
+    "value": 13.243
   },
   {
     "city": "sirnak",
@@ -19265,8 +19265,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 30.9
+    "hour_count": 21,
+    "value": 33.0
   },
   {
     "city": "sirnak",
@@ -19274,8 +19274,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 75.667
+    "hour_count": 21,
+    "value": 78.381
   },
   {
     "city": "sirnak",
@@ -19283,8 +19283,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 3.572
+    "hour_count": 21,
+    "value": 3.224
   },
   {
     "city": "sirnak",
@@ -19292,7 +19292,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.85
   },
   {
@@ -19301,8 +19301,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 96.912
+    "hour_count": 21,
+    "value": 95.229
   },
   {
     "city": "sirnak",
@@ -19310,8 +19310,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 12.822
+    "hour_count": 21,
+    "value": 11.581
   },
   {
     "city": "sivas",
@@ -19499,8 +19499,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 36.722
+    "hour_count": 21,
+    "value": 37.667
   },
   {
     "city": "sivas",
@@ -19508,8 +19508,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 4.239
+    "hour_count": 21,
+    "value": 5.076
   },
   {
     "city": "sivas",
@@ -19517,8 +19517,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 19.589
+    "hour_count": 21,
+    "value": 21.024
   },
   {
     "city": "sivas",
@@ -19526,8 +19526,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 13.228
+    "hour_count": 21,
+    "value": 14.271
   },
   {
     "city": "sivas",
@@ -19535,8 +19535,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 1.5
+    "hour_count": 21,
+    "value": 1.6
   },
   {
     "city": "sivas",
@@ -19544,8 +19544,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 88.444
+    "hour_count": 21,
+    "value": 88.429
   },
   {
     "city": "sivas",
@@ -19553,8 +19553,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 1.772
+    "hour_count": 21,
+    "value": 1.748
   },
   {
     "city": "sivas",
@@ -19562,7 +19562,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.1
   },
   {
@@ -19571,8 +19571,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 44.916
+    "hour_count": 21,
+    "value": 41.667
   },
   {
     "city": "sivas",
@@ -19580,8 +19580,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 5.261
+    "hour_count": 21,
+    "value": 4.762
   },
   {
     "city": "tekirdag",
@@ -19769,8 +19769,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 19.722
+    "hour_count": 21,
+    "value": 20.381
   },
   {
     "city": "tekirdag",
@@ -19778,8 +19778,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 2.5
+    "hour_count": 21,
+    "value": 3.043
   },
   {
     "city": "tekirdag",
@@ -19787,8 +19787,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 7.328
+    "hour_count": 21,
+    "value": 7.595
   },
   {
     "city": "tekirdag",
@@ -19796,8 +19796,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 4.983
+    "hour_count": 21,
+    "value": 5.286
   },
   {
     "city": "tekirdag",
@@ -19805,7 +19805,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.4
   },
   {
@@ -19814,8 +19814,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 83.167
+    "hour_count": 21,
+    "value": 82.762
   },
   {
     "city": "tekirdag",
@@ -19823,8 +19823,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 5.178
+    "hour_count": 21,
+    "value": 5.343
   },
   {
     "city": "tekirdag",
@@ -19832,7 +19832,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.3
   },
   {
@@ -19841,8 +19841,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 307.32
+    "hour_count": 21,
+    "value": 297.115
   },
   {
     "city": "tekirdag",
@@ -19850,8 +19850,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 8.828
+    "hour_count": 21,
+    "value": 8.543
   },
   {
     "city": "tokat",
@@ -20039,8 +20039,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 38.667
+    "hour_count": 21,
+    "value": 39.048
   },
   {
     "city": "tokat",
@@ -20048,8 +20048,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 2.45
+    "hour_count": 21,
+    "value": 3.133
   },
   {
     "city": "tokat",
@@ -20057,8 +20057,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 20.272
+    "hour_count": 21,
+    "value": 21.105
   },
   {
     "city": "tokat",
@@ -20066,8 +20066,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 13.967
+    "hour_count": 21,
+    "value": 14.51
   },
   {
     "city": "tokat",
@@ -20075,8 +20075,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 0.8
+    "hour_count": 21,
+    "value": 1.0
   },
   {
     "city": "tokat",
@@ -20084,8 +20084,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 61.056
+    "hour_count": 21,
+    "value": 64.095
   },
   {
     "city": "tokat",
@@ -20093,8 +20093,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 10.306
+    "hour_count": 21,
+    "value": 10.052
   },
   {
     "city": "tokat",
@@ -20102,7 +20102,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.1
   },
   {
@@ -20111,8 +20111,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 18.374
+    "hour_count": 21,
+    "value": 359.635
   },
   {
     "city": "tokat",
@@ -20120,8 +20120,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 7.389
+    "hour_count": 21,
+    "value": 6.8
   },
   {
     "city": "trabzon",
@@ -20309,8 +20309,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 41.444
+    "hour_count": 21,
+    "value": 41.857
   },
   {
     "city": "trabzon",
@@ -20318,8 +20318,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 5.933
+    "hour_count": 21,
+    "value": 6.362
   },
   {
     "city": "trabzon",
@@ -20327,8 +20327,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 27.733
+    "hour_count": 21,
+    "value": 28.695
   },
   {
     "city": "trabzon",
@@ -20336,8 +20336,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 17.456
+    "hour_count": 21,
+    "value": 18.224
   },
   {
     "city": "trabzon",
@@ -20345,7 +20345,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.0
   },
   {
@@ -20354,8 +20354,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 61.889
+    "hour_count": 21,
+    "value": 63.714
   },
   {
     "city": "trabzon",
@@ -20363,8 +20363,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 13.278
+    "hour_count": 21,
+    "value": 13.043
   },
   {
     "city": "trabzon",
@@ -20372,7 +20372,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 1.05
   },
   {
@@ -20381,8 +20381,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 172.07
+    "hour_count": 21,
+    "value": 179.314
   },
   {
     "city": "trabzon",
@@ -20390,8 +20390,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 6.8
+    "hour_count": 21,
+    "value": 6.538
   },
   {
     "city": "tunceli",
@@ -20579,8 +20579,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 36.222
+    "hour_count": 21,
+    "value": 35.571
   },
   {
     "city": "tunceli",
@@ -20588,8 +20588,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 1.594
+    "hour_count": 21,
+    "value": 1.924
   },
   {
     "city": "tunceli",
@@ -20597,8 +20597,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 17.85
+    "hour_count": 21,
+    "value": 17.305
   },
   {
     "city": "tunceli",
@@ -20606,8 +20606,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 11.867
+    "hour_count": 21,
+    "value": 11.695
   },
   {
     "city": "tunceli",
@@ -20615,7 +20615,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 7.5
   },
   {
@@ -20624,8 +20624,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 74.222
+    "hour_count": 21,
+    "value": 74.81
   },
   {
     "city": "tunceli",
@@ -20633,8 +20633,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 6.722
+    "hour_count": 21,
+    "value": 6.714
   },
   {
     "city": "tunceli",
@@ -20642,7 +20642,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.45
   },
   {
@@ -20651,8 +20651,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 48.24
+    "hour_count": 21,
+    "value": 51.839
   },
   {
     "city": "tunceli",
@@ -20660,8 +20660,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 8.411
+    "hour_count": 21,
+    "value": 7.719
   },
   {
     "city": "usak",
@@ -20849,8 +20849,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 23.611
+    "hour_count": 21,
+    "value": 24.714
   },
   {
     "city": "usak",
@@ -20858,8 +20858,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 4.439
+    "hour_count": 21,
+    "value": 4.771
   },
   {
     "city": "usak",
@@ -20867,8 +20867,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 9.083
+    "hour_count": 21,
+    "value": 9.705
   },
   {
     "city": "usak",
@@ -20876,8 +20876,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 6.878
+    "hour_count": 21,
+    "value": 7.41
   },
   {
     "city": "usak",
@@ -20885,7 +20885,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.1
   },
   {
@@ -20894,8 +20894,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 89.389
+    "hour_count": 21,
+    "value": 89.619
   },
   {
     "city": "usak",
@@ -20903,8 +20903,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 5.05
+    "hour_count": 21,
+    "value": 5.0
   },
   {
     "city": "usak",
@@ -20912,7 +20912,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.5
   },
   {
@@ -20921,8 +20921,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 301.662
+    "hour_count": 21,
+    "value": 293.675
   },
   {
     "city": "usak",
@@ -20930,8 +20930,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 4.844
+    "hour_count": 21,
+    "value": 5.057
   },
   {
     "city": "van",
@@ -21119,8 +21119,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 40.778
+    "hour_count": 21,
+    "value": 41.476
   },
   {
     "city": "van",
@@ -21128,8 +21128,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 3.439
+    "hour_count": 21,
+    "value": 4.476
   },
   {
     "city": "van",
@@ -21137,8 +21137,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 26.228
+    "hour_count": 21,
+    "value": 27.186
   },
   {
     "city": "van",
@@ -21146,8 +21146,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 16.794
+    "hour_count": 21,
+    "value": 17.986
   },
   {
     "city": "van",
@@ -21155,8 +21155,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 0.6
+    "hour_count": 21,
+    "value": 0.8
   },
   {
     "city": "van",
@@ -21164,8 +21164,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 71.333
+    "hour_count": 21,
+    "value": 73.952
   },
   {
     "city": "van",
@@ -21173,8 +21173,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 0.944
+    "hour_count": 21,
+    "value": 0.871
   },
   {
     "city": "van",
@@ -21182,7 +21182,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.55
   },
   {
@@ -21191,8 +21191,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 76.934
+    "hour_count": 21,
+    "value": 73.029
   },
   {
     "city": "van",
@@ -21200,8 +21200,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 4.622
+    "hour_count": 21,
+    "value": 4.524
   },
   {
     "city": "yalova",
@@ -21389,8 +21389,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 24.611
+    "hour_count": 21,
+    "value": 26.81
   },
   {
     "city": "yalova",
@@ -21398,8 +21398,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 6.744
+    "hour_count": 21,
+    "value": 7.667
   },
   {
     "city": "yalova",
@@ -21407,8 +21407,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 9.356
+    "hour_count": 21,
+    "value": 11.148
   },
   {
     "city": "yalova",
@@ -21416,8 +21416,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 7.306
+    "hour_count": 21,
+    "value": 8.61
   },
   {
     "city": "yalova",
@@ -21425,7 +21425,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 12.3
   },
   {
@@ -21434,8 +21434,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 92.278
+    "hour_count": 21,
+    "value": 91.857
   },
   {
     "city": "yalova",
@@ -21443,8 +21443,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 7.306
+    "hour_count": 21,
+    "value": 7.214
   },
   {
     "city": "yalova",
@@ -21452,7 +21452,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.2
   },
   {
@@ -21461,8 +21461,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 338.562
+    "hour_count": 21,
+    "value": 341.995
   },
   {
     "city": "yalova",
@@ -21470,8 +21470,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 9.239
+    "hour_count": 21,
+    "value": 8.481
   },
   {
     "city": "yozgat",
@@ -21659,8 +21659,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 36.667
+    "hour_count": 21,
+    "value": 36.524
   },
   {
     "city": "yozgat",
@@ -21668,8 +21668,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 1.7
+    "hour_count": 21,
+    "value": 1.838
   },
   {
     "city": "yozgat",
@@ -21677,8 +21677,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 18.756
+    "hour_count": 21,
+    "value": 18.457
   },
   {
     "city": "yozgat",
@@ -21686,8 +21686,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 12.906
+    "hour_count": 21,
+    "value": 12.905
   },
   {
     "city": "yozgat",
@@ -21695,7 +21695,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 3.2
   },
   {
@@ -21704,8 +21704,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 72.556
+    "hour_count": 21,
+    "value": 74.81
   },
   {
     "city": "yozgat",
@@ -21713,8 +21713,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 4.894
+    "hour_count": 21,
+    "value": 4.738
   },
   {
     "city": "yozgat",
@@ -21722,7 +21722,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 2.2
   },
   {
@@ -21731,8 +21731,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 132.507
+    "hour_count": 21,
+    "value": 160.109
   },
   {
     "city": "yozgat",
@@ -21740,8 +21740,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 7.317
+    "hour_count": 21,
+    "value": 6.819
   },
   {
     "city": "zonguldak",
@@ -21929,8 +21929,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 18,
-    "value": 39.167
+    "hour_count": 21,
+    "value": 36.571
   },
   {
     "city": "zonguldak",
@@ -21938,8 +21938,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 5.178
+    "hour_count": 21,
+    "value": 4.614
   },
   {
     "city": "zonguldak",
@@ -21947,8 +21947,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 23.839
+    "hour_count": 21,
+    "value": 21.552
   },
   {
     "city": "zonguldak",
@@ -21956,8 +21956,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 18,
-    "value": 19.144
+    "hour_count": 21,
+    "value": 17.21
   },
   {
     "city": "zonguldak",
@@ -21965,8 +21965,8 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 18,
-    "value": 8.7
+    "hour_count": 21,
+    "value": 12.7
   },
   {
     "city": "zonguldak",
@@ -21974,8 +21974,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 18,
-    "value": 92.667
+    "hour_count": 21,
+    "value": 93.19
   },
   {
     "city": "zonguldak",
@@ -21983,8 +21983,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 18,
-    "value": 8.05
+    "hour_count": 21,
+    "value": 7.914
   },
   {
     "city": "zonguldak",
@@ -21992,7 +21992,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 18,
+    "hour_count": 21,
     "value": 0.3
   },
   {
@@ -22001,8 +22001,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 18,
-    "value": 209.369
+    "hour_count": 21,
+    "value": 220.205
   },
   {
     "city": "zonguldak",
@@ -22010,7 +22010,7 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 18,
-    "value": 7.178
+    "hour_count": 21,
+    "value": 7.852
   }
 ]

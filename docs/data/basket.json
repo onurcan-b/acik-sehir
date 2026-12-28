@@ -1,18 +1,16 @@
 {
   "source": "https://github.com/onurcan-b/acik-sepet/blob/main/data/v0.4/index.csv",
   "baseline_date": "2026-09-05",
-  "checked_at": "2026-12-28T14:08:02.299Z",
-  "ok": true,
   "rows": [
     {
       "date": "2026-09-05",
-      "index": 100,
-      "coverage": 1
+      "index": 100.0,
+      "coverage": 1.0
     },
     {
       "date": "2026-09-06",
-      "index": 100,
-      "coverage": 1
+      "index": 100.0,
+      "coverage": 1.0
     },
     {
       "date": "2026-09-07",
@@ -576,8 +574,10 @@
     },
     {
       "date": "2026-12-28",
-      "index": 103.9333,
+      "index": 104.0658,
       "coverage": 0.89
     }
-  ]
+  ],
+  "ok": true,
+  "checked_at": "2026-12-28T17:44:44.950456+00:00"
 }

@@ -1523,8 +1523,831 @@
     "name": "OpenStreetMap / Geofabrik · Haritalanmış tesisler",
     "source": "https://download.geofabrik.de/europe/turkey/",
     "cadence": "weekly",
-    "rows": {},
-    "ok": false,
-    "error": "İlk derleme bekleniyor"
+    "rows": {
+      "adana": {
+        "osm_bus_stops": 522,
+        "osm_bus_stops_per_100k": 22.8586,
+        "osm_rail_stops": 31,
+        "osm_rail_stops_per_100k": 1.3575,
+        "osm_bicycle_parking": 2,
+        "osm_bicycle_parking_per_100k": 0.0876,
+        "osm_park_nodes": 20,
+        "osm_park_nodes_per_100k": 0.8758
+      },
+      "adiyaman": {
+        "osm_bus_stops": 16,
+        "osm_bus_stops_per_100k": 2.5897,
+        "osm_rail_stops": 6,
+        "osm_rail_stops_per_100k": 0.9712,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 1,
+        "osm_park_nodes_per_100k": 0.1619
+      },
+      "afyonkarahisar": {
+        "osm_bus_stops": 10,
+        "osm_bus_stops_per_100k": 1.3301,
+        "osm_rail_stops": 26,
+        "osm_rail_stops_per_100k": 3.4583,
+        "osm_bicycle_parking": 1,
+        "osm_bicycle_parking_per_100k": 0.133,
+        "osm_park_nodes": 5,
+        "osm_park_nodes_per_100k": 0.6651
+      },
+      "agri": {
+        "osm_bus_stops": 6,
+        "osm_bus_stops_per_100k": 1.2208,
+        "osm_rail_stops": 0,
+        "osm_rail_stops_per_100k": 0.0,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 1,
+        "osm_park_nodes_per_100k": 0.2035
+      },
+      "amasya": {
+        "osm_bus_stops": 26,
+        "osm_bus_stops_per_100k": 7.597,
+        "osm_rail_stops": 18,
+        "osm_rail_stops_per_100k": 5.2594,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 7,
+        "osm_park_nodes_per_100k": 2.0453
+      },
+      "antalya": {
+        "osm_bus_stops": 4691,
+        "osm_bus_stops_per_100k": 168.8821,
+        "osm_rail_stops": 129,
+        "osm_rail_stops_per_100k": 4.6442,
+        "osm_bicycle_parking": 48,
+        "osm_bicycle_parking_per_100k": 1.7281,
+        "osm_park_nodes": 23,
+        "osm_park_nodes_per_100k": 0.828
+      },
+      "artvin": {
+        "osm_bus_stops": 18,
+        "osm_bus_stops_per_100k": 10.7443,
+        "osm_rail_stops": 0,
+        "osm_rail_stops_per_100k": 0.0,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 3,
+        "osm_park_nodes_per_100k": 1.7907
+      },
+      "aydin": {
+        "osm_bus_stops": 146,
+        "osm_bus_stops_per_100k": 12.4562,
+        "osm_rail_stops": 40,
+        "osm_rail_stops_per_100k": 3.4127,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 28,
+        "osm_park_nodes_per_100k": 2.3889
+      },
+      "balikesir": {
+        "osm_bus_stops": 513,
+        "osm_bus_stops_per_100k": 39.9372,
+        "osm_rail_stops": 31,
+        "osm_rail_stops_per_100k": 2.4134,
+        "osm_bicycle_parking": 4,
+        "osm_bicycle_parking_per_100k": 0.3114,
+        "osm_park_nodes": 13,
+        "osm_park_nodes_per_100k": 1.0121
+      },
+      "ankara": {
+        "osm_bus_stops": 7022,
+        "osm_bus_stops_per_100k": 118.8091,
+        "osm_rail_stops": 108,
+        "osm_rail_stops_per_100k": 1.8273,
+        "osm_bicycle_parking": 49,
+        "osm_bicycle_parking_per_100k": 0.8291,
+        "osm_park_nodes": 49,
+        "osm_park_nodes_per_100k": 0.8291
+      },
+      "aksaray": {
+        "osm_bus_stops": 38,
+        "osm_bus_stops_per_100k": 8.6141,
+        "osm_rail_stops": 0,
+        "osm_rail_stops_per_100k": 0.0,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 0,
+        "osm_park_nodes_per_100k": 0.0
+      },
+      "ardahan": {
+        "osm_bus_stops": 5,
+        "osm_bus_stops_per_100k": 5.5315,
+        "osm_rail_stops": 1,
+        "osm_rail_stops_per_100k": 1.1063,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 0,
+        "osm_park_nodes_per_100k": 0.0
+      },
+      "bartin": {
+        "osm_bus_stops": 98,
+        "osm_bus_stops_per_100k": 47.4202,
+        "osm_rail_stops": 0,
+        "osm_rail_stops_per_100k": 0.0,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 3,
+        "osm_park_nodes_per_100k": 1.4516
+      },
+      "batman": {
+        "osm_bus_stops": 555,
+        "osm_bus_stops_per_100k": 83.7577,
+        "osm_rail_stops": 5,
+        "osm_rail_stops_per_100k": 0.7546,
+        "osm_bicycle_parking": 5,
+        "osm_bicycle_parking_per_100k": 0.7546,
+        "osm_park_nodes": 0,
+        "osm_park_nodes_per_100k": 0.0
+      },
+      "bayburt": {
+        "osm_bus_stops": 0,
+        "osm_bus_stops_per_100k": 0.0,
+        "osm_rail_stops": 0,
+        "osm_rail_stops_per_100k": 0.0,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 0,
+        "osm_park_nodes_per_100k": 0.0
+      },
+      "bilecik": {
+        "osm_bus_stops": 1,
+        "osm_bus_stops_per_100k": 0.4367,
+        "osm_rail_stops": 51,
+        "osm_rail_stops_per_100k": 22.2712,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 0,
+        "osm_park_nodes_per_100k": 0.0
+      },
+      "bingol": {
+        "osm_bus_stops": 1,
+        "osm_bus_stops_per_100k": 0.3542,
+        "osm_rail_stops": 9,
+        "osm_rail_stops_per_100k": 3.1881,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 0,
+        "osm_park_nodes_per_100k": 0.0
+      },
+      "bitlis": {
+        "osm_bus_stops": 9,
+        "osm_bus_stops_per_100k": 2.4971,
+        "osm_rail_stops": 4,
+        "osm_rail_stops_per_100k": 1.1098,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 0,
+        "osm_park_nodes_per_100k": 0.0
+      },
+      "bolu": {
+        "osm_bus_stops": 20,
+        "osm_bus_stops_per_100k": 6.113,
+        "osm_rail_stops": 0,
+        "osm_rail_stops_per_100k": 0.0,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 2,
+        "osm_park_nodes_per_100k": 0.6113
+      },
+      "burdur": {
+        "osm_bus_stops": 24,
+        "osm_bus_stops_per_100k": 8.6572,
+        "osm_rail_stops": 1,
+        "osm_rail_stops_per_100k": 0.3607,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 2,
+        "osm_park_nodes_per_100k": 0.7214
+      },
+      "bursa": {
+        "osm_bus_stops": 680,
+        "osm_bus_stops_per_100k": 20.8396,
+        "osm_rail_stops": 100,
+        "osm_rail_stops_per_100k": 3.0647,
+        "osm_bicycle_parking": 7,
+        "osm_bicycle_parking_per_100k": 0.2145,
+        "osm_park_nodes": 11,
+        "osm_park_nodes_per_100k": 0.3371
+      },
+      "canakkale": {
+        "osm_bus_stops": 55,
+        "osm_bus_stops_per_100k": 9.5823,
+        "osm_rail_stops": 0,
+        "osm_rail_stops_per_100k": 0.0,
+        "osm_bicycle_parking": 2,
+        "osm_bicycle_parking_per_100k": 0.3484,
+        "osm_park_nodes": 3,
+        "osm_park_nodes_per_100k": 0.5227
+      },
+      "cankiri": {
+        "osm_bus_stops": 13,
+        "osm_bus_stops_per_100k": 6.4822,
+        "osm_rail_stops": 15,
+        "osm_rail_stops_per_100k": 7.4795,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 1,
+        "osm_park_nodes_per_100k": 0.4986
+      },
+      "corum": {
+        "osm_bus_stops": 16,
+        "osm_bus_stops_per_100k": 3.0794,
+        "osm_rail_stops": 3,
+        "osm_rail_stops_per_100k": 0.5774,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 3,
+        "osm_park_nodes_per_100k": 0.5774
+      },
+      "denizli": {
+        "osm_bus_stops": 160,
+        "osm_bus_stops_per_100k": 15.0805,
+        "osm_rail_stops": 11,
+        "osm_rail_stops_per_100k": 1.0368,
+        "osm_bicycle_parking": 4,
+        "osm_bicycle_parking_per_100k": 0.377,
+        "osm_park_nodes": 9,
+        "osm_park_nodes_per_100k": 0.8483
+      },
+      "diyarbakir": {
+        "osm_bus_stops": 83,
+        "osm_bus_stops_per_100k": 4.4808,
+        "osm_rail_stops": 18,
+        "osm_rail_stops_per_100k": 0.9717,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 2,
+        "osm_park_nodes_per_100k": 0.108
+      },
+      "duzce": {
+        "osm_bus_stops": 104,
+        "osm_bus_stops_per_100k": 25.0227,
+        "osm_rail_stops": 0,
+        "osm_rail_stops_per_100k": 0.0,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 21,
+        "osm_park_nodes_per_100k": 5.0527
+      },
+      "edirne": {
+        "osm_bus_stops": 445,
+        "osm_bus_stops_per_100k": 105.3409,
+        "osm_rail_stops": 10,
+        "osm_rail_stops_per_100k": 2.3672,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 4,
+        "osm_park_nodes_per_100k": 0.9469
+      },
+      "elazig": {
+        "osm_bus_stops": 87,
+        "osm_bus_stops_per_100k": 14.3641,
+        "osm_rail_stops": 23,
+        "osm_rail_stops_per_100k": 3.7974,
+        "osm_bicycle_parking": 1,
+        "osm_bicycle_parking_per_100k": 0.1651,
+        "osm_park_nodes": 0,
+        "osm_park_nodes_per_100k": 0.0
+      },
+      "erzincan": {
+        "osm_bus_stops": 2,
+        "osm_bus_stops_per_100k": 0.8346,
+        "osm_rail_stops": 23,
+        "osm_rail_stops_per_100k": 9.5983,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 3,
+        "osm_park_nodes_per_100k": 1.252
+      },
+      "erzurum": {
+        "osm_bus_stops": 95,
+        "osm_bus_stops_per_100k": 12.8922,
+        "osm_rail_stops": 14,
+        "osm_rail_stops_per_100k": 1.8999,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 3,
+        "osm_park_nodes_per_100k": 0.4071
+      },
+      "eskisehir": {
+        "osm_bus_stops": 128,
+        "osm_bus_stops_per_100k": 13.7938,
+        "osm_rail_stops": 158,
+        "osm_rail_stops_per_100k": 17.0267,
+        "osm_bicycle_parking": 9,
+        "osm_bicycle_parking_per_100k": 0.9699,
+        "osm_park_nodes": 5,
+        "osm_park_nodes_per_100k": 0.5388
+      },
+      "gaziantep": {
+        "osm_bus_stops": 20,
+        "osm_bus_stops_per_100k": 0.8999,
+        "osm_rail_stops": 87,
+        "osm_rail_stops_per_100k": 3.9147,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 6,
+        "osm_park_nodes_per_100k": 0.27
+      },
+      "giresun": {
+        "osm_bus_stops": 109,
+        "osm_bus_stops_per_100k": 23.9521,
+        "osm_rail_stops": 0,
+        "osm_rail_stops_per_100k": 0.0,
+        "osm_bicycle_parking": 1,
+        "osm_bicycle_parking_per_100k": 0.2197,
+        "osm_park_nodes": 1,
+        "osm_park_nodes_per_100k": 0.2197
+      },
+      "gumushane": {
+        "osm_bus_stops": 1,
+        "osm_bus_stops_per_100k": 0.7204,
+        "osm_rail_stops": 0,
+        "osm_rail_stops_per_100k": 0.0,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 0,
+        "osm_park_nodes_per_100k": 0.0
+      },
+      "hakkari": {
+        "osm_bus_stops": 8,
+        "osm_bus_stops_per_100k": 2.8604,
+        "osm_rail_stops": 0,
+        "osm_rail_stops_per_100k": 0.0,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 0,
+        "osm_park_nodes_per_100k": 0.0
+      },
+      "hatay": {
+        "osm_bus_stops": 35,
+        "osm_bus_stops_per_100k": 2.2187,
+        "osm_rail_stops": 9,
+        "osm_rail_stops_per_100k": 0.5705,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 10,
+        "osm_park_nodes_per_100k": 0.6339
+      },
+      "igdir": {
+        "osm_bus_stops": 3,
+        "osm_bus_stops_per_100k": 1.4629,
+        "osm_rail_stops": 0,
+        "osm_rail_stops_per_100k": 0.0,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 0,
+        "osm_park_nodes_per_100k": 0.0
+      },
+      "isparta": {
+        "osm_bus_stops": 269,
+        "osm_bus_stops_per_100k": 60.4083,
+        "osm_rail_stops": 5,
+        "osm_rail_stops_per_100k": 1.1228,
+        "osm_bicycle_parking": 1,
+        "osm_bicycle_parking_per_100k": 0.2246,
+        "osm_park_nodes": 1,
+        "osm_park_nodes_per_100k": 0.2246
+      },
+      "istanbul": {
+        "osm_bus_stops": 14859,
+        "osm_bus_stops_per_100k": 94.3186,
+        "osm_rail_stops": 397,
+        "osm_rail_stops_per_100k": 2.52,
+        "osm_bicycle_parking": 144,
+        "osm_bicycle_parking_per_100k": 0.9141,
+        "osm_park_nodes": 145,
+        "osm_park_nodes_per_100k": 0.9204
+      },
+      "izmir": {
+        "osm_bus_stops": 3718,
+        "osm_bus_stops_per_100k": 82.5455,
+        "osm_rail_stops": 210,
+        "osm_rail_stops_per_100k": 4.6623,
+        "osm_bicycle_parking": 32,
+        "osm_bicycle_parking_per_100k": 0.7105,
+        "osm_park_nodes": 30,
+        "osm_park_nodes_per_100k": 0.666
+      },
+      "kahramanmaras": {
+        "osm_bus_stops": 70,
+        "osm_bus_stops_per_100k": 6.1067,
+        "osm_rail_stops": 11,
+        "osm_rail_stops_per_100k": 0.9596,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 2,
+        "osm_park_nodes_per_100k": 0.1745
+      },
+      "karabuk": {
+        "osm_bus_stops": 25,
+        "osm_bus_stops_per_100k": 10.0155,
+        "osm_rail_stops": 16,
+        "osm_rail_stops_per_100k": 6.4099,
+        "osm_bicycle_parking": 1,
+        "osm_bicycle_parking_per_100k": 0.4006,
+        "osm_park_nodes": 1,
+        "osm_park_nodes_per_100k": 0.4006
+      },
+      "karaman": {
+        "osm_bus_stops": 5,
+        "osm_bus_stops_per_100k": 1.9058,
+        "osm_rail_stops": 5,
+        "osm_rail_stops_per_100k": 1.9058,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 0,
+        "osm_park_nodes_per_100k": 0.0
+      },
+      "kars": {
+        "osm_bus_stops": 4,
+        "osm_bus_stops_per_100k": 1.487,
+        "osm_rail_stops": 21,
+        "osm_rail_stops_per_100k": 7.807,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 1,
+        "osm_park_nodes_per_100k": 0.3718
+      },
+      "kastamonu": {
+        "osm_bus_stops": 99,
+        "osm_bus_stops_per_100k": 26.0572,
+        "osm_rail_stops": 0,
+        "osm_rail_stops_per_100k": 0.0,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 3,
+        "osm_park_nodes_per_100k": 0.7896
+      },
+      "kayseri": {
+        "osm_bus_stops": 2825,
+        "osm_bus_stops_per_100k": 193.627,
+        "osm_rail_stops": 174,
+        "osm_rail_stops_per_100k": 11.9261,
+        "osm_bicycle_parking": 3,
+        "osm_bicycle_parking_per_100k": 0.2056,
+        "osm_park_nodes": 11,
+        "osm_park_nodes_per_100k": 0.7539
+      },
+      "kilis": {
+        "osm_bus_stops": 0,
+        "osm_bus_stops_per_100k": 0.0,
+        "osm_rail_stops": 1,
+        "osm_rail_stops_per_100k": 0.6355,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 1,
+        "osm_park_nodes_per_100k": 0.6355
+      },
+      "kirikkale": {
+        "osm_bus_stops": 5,
+        "osm_bus_stops_per_100k": 1.7678,
+        "osm_rail_stops": 11,
+        "osm_rail_stops_per_100k": 3.8893,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 3,
+        "osm_park_nodes_per_100k": 1.0607
+      },
+      "kirklareli": {
+        "osm_bus_stops": 187,
+        "osm_bus_stops_per_100k": 49.263,
+        "osm_rail_stops": 12,
+        "osm_rail_stops_per_100k": 3.1613,
+        "osm_bicycle_parking": 16,
+        "osm_bicycle_parking_per_100k": 4.215,
+        "osm_park_nodes": 7,
+        "osm_park_nodes_per_100k": 1.8441
+      },
+      "kirsehir": {
+        "osm_bus_stops": 1,
+        "osm_bus_stops_per_100k": 0.4119,
+        "osm_rail_stops": 1,
+        "osm_rail_stops_per_100k": 0.4119,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 8,
+        "osm_park_nodes_per_100k": 3.2952
+      },
+      "kocaeli": {
+        "osm_bus_stops": 2404,
+        "osm_bus_stops_per_100k": 111.236,
+        "osm_rail_stops": 75,
+        "osm_rail_stops_per_100k": 3.4703,
+        "osm_bicycle_parking": 4,
+        "osm_bicycle_parking_per_100k": 0.1851,
+        "osm_park_nodes": 14,
+        "osm_park_nodes_per_100k": 0.6478
+      },
+      "konya": {
+        "osm_bus_stops": 876,
+        "osm_bus_stops_per_100k": 37.3814,
+        "osm_rail_stops": 93,
+        "osm_rail_stops_per_100k": 3.9686,
+        "osm_bicycle_parking": 46,
+        "osm_bicycle_parking_per_100k": 1.963,
+        "osm_park_nodes": 13,
+        "osm_park_nodes_per_100k": 0.5547
+      },
+      "kutahya": {
+        "osm_bus_stops": 35,
+        "osm_bus_stops_per_100k": 6.1352,
+        "osm_rail_stops": 26,
+        "osm_rail_stops_per_100k": 4.5576,
+        "osm_bicycle_parking": 1,
+        "osm_bicycle_parking_per_100k": 0.1753,
+        "osm_park_nodes": 3,
+        "osm_park_nodes_per_100k": 0.5259
+      },
+      "malatya": {
+        "osm_bus_stops": 175,
+        "osm_bus_stops_per_100k": 23.1526,
+        "osm_rail_stops": 23,
+        "osm_rail_stops_per_100k": 3.0429,
+        "osm_bicycle_parking": 2,
+        "osm_bicycle_parking_per_100k": 0.2646,
+        "osm_park_nodes": 3,
+        "osm_park_nodes_per_100k": 0.3969
+      },
+      "manisa": {
+        "osm_bus_stops": 748,
+        "osm_bus_stops_per_100k": 50.6173,
+        "osm_rail_stops": 40,
+        "osm_rail_stops_per_100k": 2.7068,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 6,
+        "osm_park_nodes_per_100k": 0.406
+      },
+      "mardin": {
+        "osm_bus_stops": 22,
+        "osm_bus_stops_per_100k": 2.4348,
+        "osm_rail_stops": 3,
+        "osm_rail_stops_per_100k": 0.332,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 3,
+        "osm_park_nodes_per_100k": 0.332
+      },
+      "mersin": {
+        "osm_bus_stops": 397,
+        "osm_bus_stops_per_100k": 20.2921,
+        "osm_rail_stops": 8,
+        "osm_rail_stops_per_100k": 0.4089,
+        "osm_bicycle_parking": 58,
+        "osm_bicycle_parking_per_100k": 2.9646,
+        "osm_park_nodes": 23,
+        "osm_park_nodes_per_100k": 1.1756
+      },
+      "mugla": {
+        "osm_bus_stops": 867,
+        "osm_bus_stops_per_100k": 78.8507,
+        "osm_rail_stops": 0,
+        "osm_rail_stops_per_100k": 0.0,
+        "osm_bicycle_parking": 5,
+        "osm_bicycle_parking_per_100k": 0.4547,
+        "osm_park_nodes": 13,
+        "osm_park_nodes_per_100k": 1.1823
+      },
+      "mus": {
+        "osm_bus_stops": 14,
+        "osm_bus_stops_per_100k": 3.5978,
+        "osm_rail_stops": 7,
+        "osm_rail_stops_per_100k": 1.7989,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 1,
+        "osm_park_nodes_per_100k": 0.257
+      },
+      "nevsehir": {
+        "osm_bus_stops": 105,
+        "osm_bus_stops_per_100k": 32.7971,
+        "osm_rail_stops": 4,
+        "osm_rail_stops_per_100k": 1.2494,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 1,
+        "osm_park_nodes_per_100k": 0.3124
+      },
+      "nigde": {
+        "osm_bus_stops": 0,
+        "osm_bus_stops_per_100k": 0.0,
+        "osm_rail_stops": 12,
+        "osm_rail_stops_per_100k": 3.2043,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 1,
+        "osm_park_nodes_per_100k": 0.267
+      },
+      "ordu": {
+        "osm_bus_stops": 37,
+        "osm_bus_stops_per_100k": 4.8172,
+        "osm_rail_stops": 0,
+        "osm_rail_stops_per_100k": 0.0,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 9,
+        "osm_park_nodes_per_100k": 1.1717
+      },
+      "osmaniye": {
+        "osm_bus_stops": 1,
+        "osm_bus_stops_per_100k": 0.1773,
+        "osm_rail_stops": 8,
+        "osm_rail_stops_per_100k": 1.4181,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 1,
+        "osm_park_nodes_per_100k": 0.1773
+      },
+      "rize": {
+        "osm_bus_stops": 153,
+        "osm_bus_stops_per_100k": 44.099,
+        "osm_rail_stops": 0,
+        "osm_rail_stops_per_100k": 0.0,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 0,
+        "osm_park_nodes_per_100k": 0.0
+      },
+      "sakarya": {
+        "osm_bus_stops": 138,
+        "osm_bus_stops_per_100k": 12.2809,
+        "osm_rail_stops": 16,
+        "osm_rail_stops_per_100k": 1.4239,
+        "osm_bicycle_parking": 26,
+        "osm_bicycle_parking_per_100k": 2.3138,
+        "osm_park_nodes": 3,
+        "osm_park_nodes_per_100k": 0.267
+      },
+      "samsun": {
+        "osm_bus_stops": 113,
+        "osm_bus_stops_per_100k": 8.1155,
+        "osm_rail_stops": 100,
+        "osm_rail_stops_per_100k": 7.1818,
+        "osm_bicycle_parking": 11,
+        "osm_bicycle_parking_per_100k": 0.79,
+        "osm_park_nodes": 8,
+        "osm_park_nodes_per_100k": 0.5745
+      },
+      "siirt": {
+        "osm_bus_stops": 2,
+        "osm_bus_stops_per_100k": 0.6017,
+        "osm_rail_stops": 5,
+        "osm_rail_stops_per_100k": 1.5044,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 0,
+        "osm_park_nodes_per_100k": 0.0
+      },
+      "sinop": {
+        "osm_bus_stops": 15,
+        "osm_bus_stops_per_100k": 6.6416,
+        "osm_rail_stops": 0,
+        "osm_rail_stops_per_100k": 0.0,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 6,
+        "osm_park_nodes_per_100k": 2.6567
+      },
+      "sivas": {
+        "osm_bus_stops": 719,
+        "osm_bus_stops_per_100k": 113.8738,
+        "osm_rail_stops": 62,
+        "osm_rail_stops_per_100k": 9.8194,
+        "osm_bicycle_parking": 1,
+        "osm_bicycle_parking_per_100k": 0.1584,
+        "osm_park_nodes": 2,
+        "osm_park_nodes_per_100k": 0.3168
+      },
+      "tekirdag": {
+        "osm_bus_stops": 682,
+        "osm_bus_stops_per_100k": 56.4364,
+        "osm_rail_stops": 11,
+        "osm_rail_stops_per_100k": 0.9103,
+        "osm_bicycle_parking": 22,
+        "osm_bicycle_parking_per_100k": 1.8205,
+        "osm_park_nodes": 10,
+        "osm_park_nodes_per_100k": 0.8275
+      },
+      "tokat": {
+        "osm_bus_stops": 27,
+        "osm_bus_stops_per_100k": 4.3964,
+        "osm_rail_stops": 12,
+        "osm_rail_stops_per_100k": 1.9539,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 6,
+        "osm_park_nodes_per_100k": 0.977
+      },
+      "trabzon": {
+        "osm_bus_stops": 173,
+        "osm_bus_stops_per_100k": 21.0124,
+        "osm_rail_stops": 0,
+        "osm_rail_stops_per_100k": 0.0,
+        "osm_bicycle_parking": 4,
+        "osm_bicycle_parking_per_100k": 0.4858,
+        "osm_park_nodes": 7,
+        "osm_park_nodes_per_100k": 0.8502
+      },
+      "tunceli": {
+        "osm_bus_stops": 4,
+        "osm_bus_stops_per_100k": 4.7013,
+        "osm_rail_stops": 0,
+        "osm_rail_stops_per_100k": 0.0,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 0,
+        "osm_park_nodes_per_100k": 0.0
+      },
+      "usak": {
+        "osm_bus_stops": 85,
+        "osm_bus_stops_per_100k": 22.7027,
+        "osm_rail_stops": 13,
+        "osm_rail_stops_per_100k": 3.4722,
+        "osm_bicycle_parking": 1,
+        "osm_bicycle_parking_per_100k": 0.2671,
+        "osm_park_nodes": 1,
+        "osm_park_nodes_per_100k": 0.2671
+      },
+      "van": {
+        "osm_bus_stops": 50,
+        "osm_bus_stops_per_100k": 4.4964,
+        "osm_rail_stops": 9,
+        "osm_rail_stops_per_100k": 0.8093,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 8,
+        "osm_park_nodes_per_100k": 0.7194
+      },
+      "yalova": {
+        "osm_bus_stops": 340,
+        "osm_bus_stops_per_100k": 109.102,
+        "osm_rail_stops": 0,
+        "osm_rail_stops_per_100k": 0.0,
+        "osm_bicycle_parking": 1,
+        "osm_bicycle_parking_per_100k": 0.3209,
+        "osm_park_nodes": 3,
+        "osm_park_nodes_per_100k": 0.9627
+      },
+      "yozgat": {
+        "osm_bus_stops": 40,
+        "osm_bus_stops_per_100k": 9.6804,
+        "osm_rail_stops": 13,
+        "osm_rail_stops_per_100k": 3.1461,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 1,
+        "osm_park_nodes_per_100k": 0.242
+      },
+      "zonguldak": {
+        "osm_bus_stops": 179,
+        "osm_bus_stops_per_100k": 30.5877,
+        "osm_rail_stops": 29,
+        "osm_rail_stops_per_100k": 4.9555,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 4,
+        "osm_park_nodes_per_100k": 0.6835
+      },
+      "sirnak": {
+        "osm_bus_stops": 1,
+        "osm_bus_stops_per_100k": 0.1743,
+        "osm_rail_stops": 0,
+        "osm_rail_stops_per_100k": 0.0,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 2,
+        "osm_park_nodes_per_100k": 0.3486
+      },
+      "sanliurfa": {
+        "osm_bus_stops": 37,
+        "osm_bus_stops_per_100k": 1.633,
+        "osm_rail_stops": 0,
+        "osm_rail_stops_per_100k": 0.0,
+        "osm_bicycle_parking": 0,
+        "osm_bicycle_parking_per_100k": 0.0,
+        "osm_park_nodes": 2,
+        "osm_park_nodes_per_100k": 0.0883
+      },
+      "tr": {
+        "osm_bus_stops": 46271,
+        "osm_bus_stops_per_100k": 53.7459,
+        "osm_rail_stops": 2364,
+        "osm_rail_stops_per_100k": 2.7459,
+        "osm_bicycle_parking": 512,
+        "osm_bicycle_parking_per_100k": 0.5947,
+        "osm_park_nodes": 606,
+        "osm_park_nodes_per_100k": 0.7039
+      }
+    },
+    "ok": true,
+    "checked_at": "2026-12-28T17:44:49.699354+00:00",
+    "period": "2026-12-27",
+    "fetched_at": "2026-12-28T17:44:49.699354+00:00"
   }
 }
