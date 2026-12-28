@@ -1,92 +1,447 @@
 {
   "cities": {
-    "istanbul": [
-      41.01,
-      28.98
+    "adana": [
+      37.00167,
+      35.32889
     ],
-    "izmir": [
-      38.42,
-      27.14
+    "adiyaman": [
+      37.76441,
+      38.27629
+    ],
+    "afyonkarahisar": [
+      38.75778,
+      30.53861
+    ],
+    "agri": [
+      39.71861,
+      43.05083
+    ],
+    "amasya": [
+      40.6524,
+      35.8288
     ],
     "ankara": [
-      39.93,
-      32.86
+      39.9199,
+      32.8543
     ],
     "antalya": [
-      36.89,
-      30.71
+      36.90812,
+      30.69556
     ],
-    "adana": [
-      37,
-      35.32
+    "artvin": [
+      41.18333,
+      41.81806
     ],
-    "samsun": [
-      41.29,
-      36.33
+    "aydin": [
+      37.8481,
+      27.8453
     ],
-    "trabzon": [
-      41,
-      39.72
+    "balikesir": [
+      39.6472,
+      27.8881
+    ],
+    "bilecik": [
+      40.14306,
+      29.97917
+    ],
+    "bingol": [
+      38.88611,
+      40.50167
+    ],
+    "bitlis": [
+      38.4,
+      42.10833
+    ],
+    "bolu": [
+      40.67917,
+      31.55833
+    ],
+    "burdur": [
+      37.7203,
+      30.2908
+    ],
+    "bursa": [
+      40.1972,
+      29.0622
+    ],
+    "canakkale": [
+      40.1555,
+      26.4127
+    ],
+    "cankiri": [
+      40.5986,
+      33.6192
+    ],
+    "corum": [
+      40.5522,
+      34.9539
+    ],
+    "denizli": [
+      37.84,
+      29.07
     ],
     "diyarbakir": [
-      37.91,
-      40.23
+      37.9136,
+      40.2172
+    ],
+    "edirne": [
+      41.6769,
+      26.5556
+    ],
+    "elazig": [
+      38.675,
+      39.222
+    ],
+    "erzincan": [
+      39.747,
+      39.491
     ],
     "erzurum": [
-      39.9,
-      41.27
+      39.9086,
+      41.2769
+    ],
+    "eskisehir": [
+      39.7714,
+      30.5183
+    ],
+    "gaziantep": [
+      37.0594,
+      37.3825
+    ],
+    "giresun": [
+      40.917,
+      38.3874
+    ],
+    "gumushane": [
+      40.45972,
+      39.47778
+    ],
+    "hakkari": [
+      37.57444,
+      43.74083
+    ],
+    "hatay": [
+      36.2025,
+      36.1606
+    ],
+    "isparta": [
+      37.76472,
+      30.55667
+    ],
+    "mersin": [
+      36.8,
+      34.6333
+    ],
+    "istanbul": [
+      41.0136,
+      28.955
+    ],
+    "izmir": [
+      38.4244,
+      27.1322
+    ],
+    "kars": [
+      40.6078,
+      43.0958
+    ],
+    "kastamonu": [
+      41.3887,
+      33.7827
+    ],
+    "kayseri": [
+      38.7205,
+      35.4826
+    ],
+    "kirklareli": [
+      41.7333,
+      27.2167
+    ],
+    "kirsehir": [
+      39.1425,
+      34.1709
+    ],
+    "kocaeli": [
+      40.765278,
+      29.940833
+    ],
+    "konya": [
+      37.87444,
+      32.49306
+    ],
+    "kutahya": [
+      39.4242,
+      29.9833
+    ],
+    "malatya": [
+      38.3502,
+      38.3167
+    ],
+    "manisa": [
+      38.6144,
+      27.4292
+    ],
+    "kahramanmaras": [
+      37.5753,
+      36.9228
+    ],
+    "mardin": [
+      37.31306,
+      40.735
+    ],
+    "mugla": [
+      37.217,
+      28.367
+    ],
+    "mus": [
+      38.7333,
+      41.4911
+    ],
+    "nevsehir": [
+      38.625,
+      34.7122
+    ],
+    "nigde": [
+      37.91583,
+      34.69361
+    ],
+    "ordu": [
+      40.983,
+      37.883
+    ],
+    "rize": [
+      41.02472,
+      40.52222
+    ],
+    "sakarya": [
+      40.783,
+      30.4
+    ],
+    "samsun": [
+      41.2903,
+      36.3336
+    ],
+    "siirt": [
+      37.925,
+      41.9458
+    ],
+    "sinop": [
+      42.02667,
+      35.15111
+    ],
+    "sivas": [
+      39.75056,
+      37.015
+    ],
+    "tekirdag": [
+      40.9778,
+      27.5183
+    ],
+    "tokat": [
+      40.3223,
+      36.5582
+    ],
+    "trabzon": [
+      41.005,
+      39.7225
+    ],
+    "tunceli": [
+      39.1064,
+      39.5472
+    ],
+    "sanliurfa": [
+      37.15833,
+      38.79167
+    ],
+    "usak": [
+      38.67778,
+      29.40417
     ],
     "van": [
-      38.49,
+      38.49417,
       43.38
+    ],
+    "yozgat": [
+      39.82083,
+      34.80833
+    ],
+    "zonguldak": [
+      41.45639,
+      31.79861
+    ],
+    "aksaray": [
+      38.37417,
+      34.02889
+    ],
+    "bayburt": [
+      40.2597,
+      40.2278
+    ],
+    "karaman": [
+      37.1819,
+      33.2181
+    ],
+    "kirikkale": [
+      39.84,
+      33.50528
+    ],
+    "batman": [
+      37.887,
+      41.132
+    ],
+    "sirnak": [
+      37.52,
+      42.459
+    ],
+    "bartin": [
+      41.63444,
+      32.3375
+    ],
+    "ardahan": [
+      41.11111,
+      42.70222
+    ],
+    "igdir": [
+      39.92083,
+      44.04444
+    ],
+    "yalova": [
+      40.65502,
+      29.27693
+    ],
+    "karabuk": [
+      41.20488,
+      32.62768
+    ],
+    "kilis": [
+      36.717,
+      37.117
+    ],
+    "osmaniye": [
+      37.075,
+      36.25
+    ],
+    "duzce": [
+      40.8417,
+      31.1583
     ]
   },
   "names": {
-    "istanbul": "İstanbul",
-    "izmir": "İzmir",
+    "adana": "Adana",
+    "adiyaman": "Adıyaman",
+    "afyonkarahisar": "Afyonkarahisar",
+    "agri": "Ağrı",
+    "amasya": "Amasya",
     "ankara": "Ankara",
     "antalya": "Antalya",
-    "adana": "Adana",
-    "samsun": "Samsun",
-    "trabzon": "Trabzon",
+    "artvin": "Artvin",
+    "aydin": "Aydın",
+    "balikesir": "Balıkesir",
+    "bilecik": "Bilecik",
+    "bingol": "Bingöl",
+    "bitlis": "Bitlis",
+    "bolu": "Bolu",
+    "burdur": "Burdur",
+    "bursa": "Bursa",
+    "canakkale": "Çanakkale",
+    "cankiri": "Çankırı",
+    "corum": "Çorum",
+    "denizli": "Denizli",
     "diyarbakir": "Diyarbakır",
+    "edirne": "Edirne",
+    "elazig": "Elazığ",
+    "erzincan": "Erzincan",
     "erzurum": "Erzurum",
-    "van": "Van"
+    "eskisehir": "Eskişehir",
+    "gaziantep": "Gaziantep",
+    "giresun": "Giresun",
+    "gumushane": "Gümüşhane",
+    "hakkari": "Hakkari",
+    "hatay": "Hatay",
+    "isparta": "Isparta",
+    "mersin": "Mersin",
+    "istanbul": "İstanbul",
+    "izmir": "İzmir",
+    "kars": "Kars",
+    "kastamonu": "Kastamonu",
+    "kayseri": "Kayseri",
+    "kirklareli": "Kırklareli",
+    "kirsehir": "Kırşehir",
+    "kocaeli": "Kocaeli",
+    "konya": "Konya",
+    "kutahya": "Kütahya",
+    "malatya": "Malatya",
+    "manisa": "Manisa",
+    "kahramanmaras": "Kahramanmaraş",
+    "mardin": "Mardin",
+    "mugla": "Muğla",
+    "mus": "Muş",
+    "nevsehir": "Nevşehir",
+    "nigde": "Niğde",
+    "ordu": "Ordu",
+    "rize": "Rize",
+    "sakarya": "Sakarya",
+    "samsun": "Samsun",
+    "siirt": "Siirt",
+    "sinop": "Sinop",
+    "sivas": "Sivas",
+    "tekirdag": "Tekirdağ",
+    "tokat": "Tokat",
+    "trabzon": "Trabzon",
+    "tunceli": "Tunceli",
+    "sanliurfa": "Şanlıurfa",
+    "usak": "Uşak",
+    "van": "Van",
+    "yozgat": "Yozgat",
+    "zonguldak": "Zonguldak",
+    "aksaray": "Aksaray",
+    "bayburt": "Bayburt",
+    "karaman": "Karaman",
+    "kirikkale": "Kırıkkale",
+    "batman": "Batman",
+    "sirnak": "Şırnak",
+    "bartin": "Bartın",
+    "ardahan": "Ardahan",
+    "igdir": "Iğdır",
+    "yalova": "Yalova",
+    "karabuk": "Karabük",
+    "kilis": "Kilis",
+    "osmaniye": "Osmaniye",
+    "duzce": "Düzce"
   },
   "airports": {
     "LTAC": {
       "temp": 5,
-      "time": 1798419000,
+      "time": 1798420800,
       "lat": 40.128,
       "lon": 32.995
     },
     "LTAI": {
       "temp": 10,
-      "time": 1798419000,
+      "time": 1798420800,
       "lat": 36.9,
       "lon": 30.798
     },
     "LTBJ": {
       "temp": 8,
-      "time": 1798419000,
+      "time": 1798420800,
       "lat": 38.285,
       "lon": 27.155
     },
     "LTCC": {
       "temp": 8,
-      "time": 1798419000,
+      "time": 1798420800,
       "lat": 37.894,
       "lon": 40.201
     },
     "LTCE": {
-      "temp": -5,
-      "time": 1798419000,
+      "temp": -2,
+      "time": 1798420800,
       "lat": 39.956,
       "lon": 41.17
     },
     "LTCG": {
-      "temp": 12,
-      "time": 1798419000,
+      "temp": 15,
+      "time": 1798420800,
       "lat": 40.995,
       "lon": 39.782
     },
@@ -98,7 +453,7 @@
     },
     "LTDB": {
       "temp": 10,
-      "time": 1798419000,
+      "time": 1798420800,
       "lat": 36.8939,
       "lon": 35.07
     },
@@ -110,7 +465,7 @@
     },
     "LTFM": {
       "temp": 6,
-      "time": 1798419000,
+      "time": 1798420800,
       "lat": 41.262,
       "lon": 28.74
     }
@@ -146,7 +501,7 @@
     ]
   ],
   "errors": [],
-  "time": "2026-12-28T01:09:29.299932+00:00",
+  "time": "2026-12-28T01:28:32.405388+00:00",
   "stations": {
     "istanbul": "LTFM",
     "izmir": "LTBJ",
@@ -167,7 +522,13 @@
       "lon": 35.32889,
       "population": 2283609,
       "density": 165,
-      "year": 2025
+      "year": 2025,
+      "area": 13844,
+      "region": "Mediterranean",
+      "gdp_per_capita": 350981,
+      "gdp_year": 2024,
+      "median_age": 34.2,
+      "districts": 15
     },
     "adiyaman": {
       "id": "adiyaman",
@@ -176,7 +537,13 @@
       "lon": 38.27629,
       "population": 617821,
       "density": 84,
-      "year": 2025
+      "year": 2025,
+      "area": 7337,
+      "region": "Southeastern Anatolia",
+      "gdp_per_capita": 327509,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 9
     },
     "afyonkarahisar": {
       "id": "afyonkarahisar",
@@ -185,7 +552,13 @@
       "lon": 30.53861,
       "population": 751808,
       "density": 54,
-      "year": 2025
+      "year": 2025,
+      "area": 14016,
+      "region": "Aegean",
+      "gdp_per_capita": 336256,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 18
     },
     "agri": {
       "id": "agri",
@@ -194,7 +567,13 @@
       "lon": 43.05083,
       "population": 491489,
       "density": 44,
-      "year": 2025
+      "year": 2025,
+      "area": 11099,
+      "region": "Eastern Anatolia",
+      "gdp_per_capita": 194660,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 8
     },
     "amasya": {
       "id": "amasya",
@@ -203,7 +582,13 @@
       "lon": 35.8288,
       "population": 342242,
       "density": 61,
-      "year": 2025
+      "year": 2025,
+      "area": 5628,
+      "region": "Black Sea",
+      "gdp_per_capita": 346376,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 7
     },
     "ankara": {
       "id": "ankara",
@@ -212,7 +597,13 @@
       "lon": 32.8543,
       "population": 5910320,
       "density": 231,
-      "year": 2025
+      "year": 2025,
+      "area": 25632,
+      "region": "Central Anatolia",
+      "gdp_per_capita": 788859,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 25
     },
     "antalya": {
       "id": "antalya",
@@ -221,7 +612,13 @@
       "lon": 30.69556,
       "population": 2777677,
       "density": 138,
-      "year": 2025
+      "year": 2025,
+      "area": 20177,
+      "region": "Mediterranean",
+      "gdp_per_capita": 561429,
+      "gdp_year": 2024,
+      "median_age": 36.8,
+      "districts": 19
     },
     "artvin": {
       "id": "artvin",
@@ -230,7 +627,13 @@
       "lon": 41.81806,
       "population": 167531,
       "density": 23,
-      "year": 2025
+      "year": 2025,
+      "area": 7393,
+      "region": "Black Sea",
+      "gdp_per_capita": 390108,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 9
     },
     "aydin": {
       "id": "aydin",
@@ -239,7 +642,13 @@
       "lon": 27.8453,
       "population": 1172107,
       "density": 144,
-      "year": 2025
+      "year": 2025,
+      "area": 8116,
+      "region": "Aegean",
+      "gdp_per_capita": 387277,
+      "gdp_year": 2024,
+      "median_age": 40,
+      "districts": 17
     },
     "balikesir": {
       "id": "balikesir",
@@ -248,7 +657,13 @@
       "lon": 27.8881,
       "population": 1284517,
       "density": 88,
-      "year": 2025
+      "year": 2025,
+      "area": 14583,
+      "region": "Marmara",
+      "gdp_per_capita": 459714,
+      "gdp_year": 2024,
+      "median_age": 43,
+      "districts": 20
     },
     "bilecik": {
       "id": "bilecik",
@@ -257,7 +672,13 @@
       "lon": 29.97917,
       "population": 228995,
       "density": 55,
-      "year": 2025
+      "year": 2025,
+      "area": 4179,
+      "region": "Marmara",
+      "gdp_per_capita": 527473,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 8
     },
     "bingol": {
       "id": "bingol",
@@ -266,7 +687,13 @@
       "lon": 40.50167,
       "population": 282299,
       "density": 35,
-      "year": 2025
+      "year": 2025,
+      "area": 8004,
+      "region": "Eastern Anatolia",
+      "gdp_per_capita": 276713,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 8
     },
     "bitlis": {
       "id": "bitlis",
@@ -275,7 +702,13 @@
       "lon": 42.10833,
       "population": 360423,
       "density": 43,
-      "year": 2025
+      "year": 2025,
+      "area": 8294,
+      "region": "Eastern Anatolia",
+      "gdp_per_capita": 231869,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 7
     },
     "bolu": {
       "id": "bolu",
@@ -284,7 +717,13 @@
       "lon": 31.55833,
       "population": 327173,
       "density": 39,
-      "year": 2025
+      "year": 2025,
+      "area": 8313,
+      "region": "Black Sea",
+      "gdp_per_capita": 548317,
+      "gdp_year": 2024,
+      "median_age": 38.8,
+      "districts": 9
     },
     "burdur": {
       "id": "burdur",
@@ -293,7 +732,13 @@
       "lon": 30.2908,
       "population": 277226,
       "density": 39,
-      "year": 2025
+      "year": 2025,
+      "area": 7175,
+      "region": "Mediterranean",
+      "gdp_per_capita": 392276,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 11
     },
     "bursa": {
       "id": "bursa",
@@ -302,7 +747,13 @@
       "lon": 29.0622,
       "population": 3263011,
       "density": 302,
-      "year": 2025
+      "year": 2025,
+      "area": 10813,
+      "region": "Marmara",
+      "gdp_per_capita": 492876,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 17
     },
     "canakkale": {
       "id": "canakkale",
@@ -311,7 +762,13 @@
       "lon": 26.4127,
       "population": 573976,
       "density": 58,
-      "year": 2025
+      "year": 2025,
+      "area": 9933,
+      "region": "Marmara",
+      "gdp_per_capita": 482680,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 12
     },
     "cankiri": {
       "id": "cankiri",
@@ -320,7 +777,13 @@
       "lon": 33.6192,
       "population": 200549,
       "density": 26,
-      "year": 2025
+      "year": 2025,
+      "area": 7542,
+      "region": "Central Anatolia",
+      "gdp_per_capita": 430386,
+      "gdp_year": 2024,
+      "median_age": 40.3,
+      "districts": 12
     },
     "corum": {
       "id": "corum",
@@ -329,7 +792,13 @@
       "lon": 34.9539,
       "population": 519590,
       "density": 42,
-      "year": 2025
+      "year": 2025,
+      "area": 12428,
+      "region": "Black Sea",
+      "gdp_per_capita": 328605,
+      "gdp_year": 2024,
+      "median_age": 41.3,
+      "districts": 14
     },
     "denizli": {
       "id": "denizli",
@@ -338,7 +807,13 @@
       "lon": 29.07,
       "population": 1060975,
       "density": 87,
-      "year": 2025
+      "year": 2025,
+      "area": 12134,
+      "region": "Aegean",
+      "gdp_per_capita": 411046,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 19
     },
     "diyarbakir": {
       "id": "diyarbakir",
@@ -347,7 +822,13 @@
       "lon": 40.2172,
       "population": 1852356,
       "density": 122,
-      "year": 2025
+      "year": 2025,
+      "area": 15168,
+      "region": "Southeastern Anatolia",
+      "gdp_per_capita": 245024,
+      "gdp_year": 2024,
+      "median_age": 26.7,
+      "districts": 17
     },
     "edirne": {
       "id": "edirne",
@@ -356,7 +837,13 @@
       "lon": 26.5556,
       "population": 422438,
       "density": 69,
-      "year": 2025
+      "year": 2025,
+      "area": 6145,
+      "region": "Marmara",
+      "gdp_per_capita": 417266,
+      "gdp_year": 2024,
+      "median_age": 41.8,
+      "districts": 9
     },
     "elazig": {
       "id": "elazig",
@@ -365,7 +852,13 @@
       "lon": 39.222,
       "population": 605678,
       "density": 65,
-      "year": 2025
+      "year": 2025,
+      "area": 9383,
+      "region": "Eastern Anatolia",
+      "gdp_per_capita": 349939,
+      "gdp_year": 2024,
+      "median_age": 35.7,
+      "districts": 11
     },
     "erzincan": {
       "id": "erzincan",
@@ -374,7 +867,13 @@
       "lon": 39.491,
       "population": 239625,
       "density": 20,
-      "year": 2025
+      "year": 2025,
+      "area": 11815,
+      "region": "Eastern Anatolia",
+      "gdp_per_capita": 394311,
+      "gdp_year": 2024,
+      "median_age": 36.1,
+      "districts": 9
     },
     "erzurum": {
       "id": "erzurum",
@@ -383,7 +882,13 @@
       "lon": 41.2769,
       "population": 736877,
       "density": 29,
-      "year": 2025
+      "year": 2025,
+      "area": 25006,
+      "region": "Eastern Anatolia",
+      "gdp_per_capita": 321146,
+      "gdp_year": 2024,
+      "median_age": 31.5,
+      "districts": 20
     },
     "eskisehir": {
       "id": "eskisehir",
@@ -392,7 +897,13 @@
       "lon": 30.5183,
       "population": 927956,
       "density": 66,
-      "year": 2025
+      "year": 2025,
+      "area": 13960,
+      "region": "Central Anatolia",
+      "gdp_per_capita": 530834,
+      "gdp_year": 2024,
+      "median_age": 38.6,
+      "districts": 14
     },
     "gaziantep": {
       "id": "gaziantep",
@@ -401,7 +912,13 @@
       "lon": 37.3825,
       "population": 2222415,
       "density": 327,
-      "year": 2025
+      "year": 2025,
+      "area": 6803,
+      "region": "Southeastern Anatolia",
+      "gdp_per_capita": 318204,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 9
     },
     "giresun": {
       "id": "giresun",
@@ -410,7 +927,13 @@
       "lon": 38.3874,
       "population": 455074,
       "density": 65,
-      "year": 2025
+      "year": 2025,
+      "area": 6972,
+      "region": "Black Sea",
+      "gdp_per_capita": 307828,
+      "gdp_year": 2024,
+      "median_age": 43.5,
+      "districts": 16
     },
     "gumushane": {
       "id": "gumushane",
@@ -419,7 +942,13 @@
       "lon": 39.47778,
       "population": 138807,
       "density": 21,
-      "year": 2025
+      "year": 2025,
+      "area": 6668,
+      "region": "Black Sea",
+      "gdp_per_capita": 287458,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 6
     },
     "hakkari": {
       "id": "hakkari",
@@ -428,7 +957,13 @@
       "lon": 43.74083,
       "population": 279681,
       "density": 39,
-      "year": 2025
+      "year": 2025,
+      "area": 7095,
+      "region": "Eastern Anatolia",
+      "gdp_per_capita": 304752,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 5
     },
     "hatay": {
       "id": "hatay",
@@ -437,7 +972,13 @@
       "lon": 36.1606,
       "population": 1577531,
       "density": 286,
-      "year": 2025
+      "year": 2025,
+      "area": 5524,
+      "region": "Mediterranean",
+      "gdp_per_capita": 346978,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 15
     },
     "isparta": {
       "id": "isparta",
@@ -446,7 +987,13 @@
       "lon": 30.55667,
       "population": 445303,
       "density": 50,
-      "year": 2025
+      "year": 2025,
+      "area": 8946,
+      "region": "Mediterranean",
+      "gdp_per_capita": 388226,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 13
     },
     "mersin": {
       "id": "mersin",
@@ -455,7 +1002,13 @@
       "lon": 34.6333,
       "population": 1956428,
       "density": 122,
-      "year": 2025
+      "year": 2025,
+      "area": 16010,
+      "region": "Mediterranean",
+      "gdp_per_capita": 444761,
+      "gdp_year": 2024,
+      "median_age": 35.9,
+      "districts": 13
     },
     "istanbul": {
       "id": "istanbul",
@@ -464,7 +1017,13 @@
       "lon": 28.955,
       "population": 15754053,
       "density": 2885,
-      "year": 2025
+      "year": 2025,
+      "area": 5461,
+      "region": "Marmara",
+      "gdp_per_capita": 802669,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 39
     },
     "izmir": {
       "id": "izmir",
@@ -473,7 +1032,13 @@
       "lon": 27.1322,
       "population": 4504185,
       "density": 376,
-      "year": 2025
+      "year": 2025,
+      "area": 11891,
+      "region": "Aegean",
+      "gdp_per_capita": 556376,
+      "gdp_year": 2024,
+      "median_age": 39.5,
+      "districts": 30
     },
     "kars": {
       "id": "kars",
@@ -482,7 +1047,13 @@
       "lon": 43.0958,
       "population": 268991,
       "density": 26,
-      "year": 2025
+      "year": 2025,
+      "area": 10193,
+      "region": "Eastern Anatolia",
+      "gdp_per_capita": 302089,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 8
     },
     "kastamonu": {
       "id": "kastamonu",
@@ -491,7 +1062,13 @@
       "lon": 33.7827,
       "population": 379934,
       "density": 29,
-      "year": 2025
+      "year": 2025,
+      "area": 13064,
+      "region": "Black Sea",
+      "gdp_per_capita": 395056,
+      "gdp_year": 2024,
+      "median_age": 43.3,
+      "districts": 20
     },
     "kayseri": {
       "id": "kayseri",
@@ -500,7 +1077,13 @@
       "lon": 35.4826,
       "population": 1458991,
       "density": 86,
-      "year": 2025
+      "year": 2025,
+      "area": 16969,
+      "region": "Central Anatolia",
+      "gdp_per_capita": 403635,
+      "gdp_year": 2024,
+      "median_age": 34.4,
+      "districts": 16
     },
     "kirklareli": {
       "id": "kirklareli",
@@ -509,7 +1092,13 @@
       "lon": 27.2167,
       "population": 379595,
       "density": 59,
-      "year": 2025
+      "year": 2025,
+      "area": 6459,
+      "region": "Marmara",
+      "gdp_per_capita": 531388,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 8
     },
     "kirsehir": {
       "id": "kirsehir",
@@ -518,7 +1107,13 @@
       "lon": 34.1709,
       "population": 242777,
       "density": 37,
-      "year": 2025
+      "year": 2025,
+      "area": 6584,
+      "region": "Central Anatolia",
+      "gdp_per_capita": 347041,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 7
     },
     "kocaeli": {
       "id": "kocaeli",
@@ -527,7 +1122,13 @@
       "lon": 29.940833,
       "population": 2161171,
       "density": 636,
-      "year": 2025
+      "year": 2025,
+      "area": 3397,
+      "region": "Marmara",
+      "gdp_per_capita": 788873,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 12
     },
     "konya": {
       "id": "konya",
@@ -536,7 +1137,13 @@
       "lon": 32.49306,
       "population": 2343409,
       "density": 57,
-      "year": 2025
+      "year": 2025,
+      "area": 40838,
+      "region": "Central Anatolia",
+      "gdp_per_capita": 388841,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 31
     },
     "kutahya": {
       "id": "kutahya",
@@ -545,7 +1152,13 @@
       "lon": 29.9833,
       "population": 570478,
       "density": 49,
-      "year": 2025
+      "year": 2025,
+      "area": 11634,
+      "region": "Aegean",
+      "gdp_per_capita": 406533,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 13
     },
     "malatya": {
       "id": "malatya",
@@ -554,7 +1167,13 @@
       "lon": 38.3167,
       "population": 755854,
       "density": 62,
-      "year": 2025
+      "year": 2025,
+      "area": 12259,
+      "region": "Eastern Anatolia",
+      "gdp_per_capita": 365880,
+      "gdp_year": 2024,
+      "median_age": 35.1,
+      "districts": 13
     },
     "manisa": {
       "id": "manisa",
@@ -563,7 +1182,13 @@
       "lon": 27.4292,
       "population": 1477756,
       "density": 111,
-      "year": 2025
+      "year": 2025,
+      "area": 13339,
+      "region": "Aegean",
+      "gdp_per_capita": 454705,
+      "gdp_year": 2024,
+      "median_age": 38.27,
+      "districts": 17
     },
     "kahramanmaras": {
       "id": "kahramanmaras",
@@ -572,7 +1197,13 @@
       "lon": 36.9228,
       "population": 1146278,
       "density": 81,
-      "year": 2025
+      "year": 2025,
+      "area": 14520,
+      "region": "Mediterranean",
+      "gdp_per_capita": 342387,
+      "gdp_year": 2024,
+      "median_age": 31.9,
+      "districts": 11
     },
     "mardin": {
       "id": "mardin",
@@ -581,7 +1212,13 @@
       "lon": 40.735,
       "population": 903576,
       "density": 103,
-      "year": 2025
+      "year": 2025,
+      "area": 8779,
+      "region": "Southeastern Anatolia",
+      "gdp_per_capita": 247416,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 10
     },
     "mugla": {
       "id": "mugla",
@@ -590,7 +1227,13 @@
       "lon": 28.367,
       "population": 1099547,
       "density": 87,
-      "year": 2025
+      "year": 2025,
+      "area": 12655,
+      "region": "Aegean",
+      "gdp_per_capita": 526553,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 13
     },
     "mus": {
       "id": "mus",
@@ -599,7 +1242,13 @@
       "lon": 41.4911,
       "population": 389127,
       "density": 47,
-      "year": 2025
+      "year": 2025,
+      "area": 8196,
+      "region": "Eastern Anatolia",
+      "gdp_per_capita": 230300,
+      "gdp_year": 2024,
+      "median_age": 25.3,
+      "districts": 6
     },
     "nevsehir": {
       "id": "nevsehir",
@@ -608,7 +1257,13 @@
       "lon": 34.7122,
       "population": 320150,
       "density": 58,
-      "year": 2025
+      "year": 2025,
+      "area": 5486,
+      "region": "Central Anatolia",
+      "gdp_per_capita": 365241,
+      "gdp_year": 2024,
+      "median_age": 36.6,
+      "districts": 8
     },
     "nigde": {
       "id": "nigde",
@@ -617,7 +1272,13 @@
       "lon": 34.69361,
       "population": 374492,
       "density": 52,
-      "year": 2025
+      "year": 2025,
+      "area": 7234,
+      "region": "Central Anatolia",
+      "gdp_per_capita": 362804,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 6
     },
     "ordu": {
       "id": "ordu",
@@ -626,7 +1287,13 @@
       "lon": 37.883,
       "population": 768087,
       "density": 131,
-      "year": 2025
+      "year": 2025,
+      "area": 5914,
+      "region": "Black Sea",
+      "gdp_per_capita": 293783,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 19
     },
     "rize": {
       "id": "rize",
@@ -635,7 +1302,13 @@
       "lon": 40.52222,
       "population": 346947,
       "density": 90,
-      "year": 2025
+      "year": 2025,
+      "area": 3835,
+      "region": "Black Sea",
+      "gdp_per_capita": 355740,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 12
     },
     "sakarya": {
       "id": "sakarya",
@@ -644,7 +1317,13 @@
       "lon": 30.4,
       "population": 1123693,
       "density": 233,
-      "year": 2025
+      "year": 2025,
+      "area": 4824,
+      "region": "Marmara",
+      "gdp_per_capita": 479426,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 16
     },
     "samsun": {
       "id": "samsun",
@@ -653,7 +1332,13 @@
       "lon": 36.3336,
       "population": 1392403,
       "density": 143,
-      "year": 2025
+      "year": 2025,
+      "area": 9725,
+      "region": "Black Sea",
+      "gdp_per_capita": 369415,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 17
     },
     "siirt": {
       "id": "siirt",
@@ -662,7 +1347,13 @@
       "lon": 41.9458,
       "population": 332369,
       "density": 58,
-      "year": 2025
+      "year": 2025,
+      "area": 5718,
+      "region": "Southeastern Anatolia",
+      "gdp_per_capita": 261810,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 7
     },
     "sinop": {
       "id": "sinop",
@@ -671,7 +1362,13 @@
       "lon": 35.15111,
       "population": 225848,
       "density": 39,
-      "year": 2025
+      "year": 2025,
+      "area": 5717,
+      "region": "Black Sea",
+      "gdp_per_capita": 321023,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 9
     },
     "sivas": {
       "id": "sivas",
@@ -680,7 +1377,13 @@
       "lon": 37.015,
       "population": 631401,
       "density": 22,
-      "year": 2025
+      "year": 2025,
+      "area": 28164,
+      "region": "Central Anatolia",
+      "gdp_per_capita": 351134,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 17
     },
     "tekirdag": {
       "id": "tekirdag",
@@ -689,7 +1392,13 @@
       "lon": 27.5183,
       "population": 1208441,
       "density": 195,
-      "year": 2025
+      "year": 2025,
+      "area": 6190,
+      "region": "Marmara",
+      "gdp_per_capita": 604226,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 11
     },
     "tokat": {
       "id": "tokat",
@@ -698,7 +1407,13 @@
       "lon": 36.5582,
       "population": 614141,
       "density": 61,
-      "year": 2025
+      "year": 2025,
+      "area": 10042,
+      "region": "Black Sea",
+      "gdp_per_capita": 264527,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 12
     },
     "trabzon": {
       "id": "trabzon",
@@ -707,7 +1422,13 @@
       "lon": 39.7225,
       "population": 823323,
       "density": 178,
-      "year": 2025
+      "year": 2025,
+      "area": 4628,
+      "region": "Black Sea",
+      "gdp_per_capita": 345969,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 18
     },
     "tunceli": {
       "id": "tunceli",
@@ -716,7 +1437,13 @@
       "lon": 39.5472,
       "population": 85083,
       "density": 11,
-      "year": 2025
+      "year": 2025,
+      "area": 7582,
+      "region": "Eastern Anatolia",
+      "gdp_per_capita": 478675,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 8
     },
     "sanliurfa": {
       "id": "sanliurfa",
@@ -725,7 +1452,13 @@
       "lon": 38.79167,
       "population": 2265800,
       "density": 118,
-      "year": 2025
+      "year": 2025,
+      "area": 19242,
+      "region": "Southeastern Anatolia",
+      "gdp_per_capita": 188144,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 13
     },
     "usak": {
       "id": "usak",
@@ -734,7 +1467,13 @@
       "lon": 29.40417,
       "population": 374405,
       "density": 67,
-      "year": 2025
+      "year": 2025,
+      "area": 5555,
+      "region": "Aegean",
+      "gdp_per_capita": 397680,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 6
     },
     "van": {
       "id": "van",
@@ -743,7 +1482,13 @@
       "lon": 43.38,
       "population": 1112013,
       "density": 53,
-      "year": 2025
+      "year": 2025,
+      "area": 20921,
+      "region": "Eastern Anatolia",
+      "gdp_per_capita": 203049,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 13
     },
     "yozgat": {
       "id": "yozgat",
@@ -752,7 +1497,13 @@
       "lon": 34.80833,
       "population": 413208,
       "density": 30,
-      "year": 2025
+      "year": 2025,
+      "area": 13690,
+      "region": "Central Anatolia",
+      "gdp_per_capita": 303087,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 14
     },
     "zonguldak": {
       "id": "zonguldak",
@@ -761,7 +1512,13 @@
       "lon": 31.79861,
       "population": 585203,
       "density": 175,
-      "year": 2025
+      "year": 2025,
+      "area": 3342,
+      "region": "Black Sea",
+      "gdp_per_capita": 364851,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 8
     },
     "aksaray": {
       "id": "aksaray",
@@ -770,7 +1527,13 @@
       "lon": 34.02889,
       "population": 441136,
       "density": 58,
-      "year": 2025
+      "year": 2025,
+      "area": 7659,
+      "region": "Central Anatolia",
+      "gdp_per_capita": 404383,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 8
     },
     "bayburt": {
       "id": "bayburt",
@@ -779,7 +1542,13 @@
       "lon": 40.2278,
       "population": 82836,
       "density": 22,
-      "year": 2025
+      "year": 2025,
+      "area": 3746,
+      "region": "Black Sea",
+      "gdp_per_capita": 331432,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 3
     },
     "karaman": {
       "id": "karaman",
@@ -788,7 +1557,13 @@
       "lon": 33.2181,
       "population": 262355,
       "density": 30,
-      "year": 2025
+      "year": 2025,
+      "area": 8678,
+      "region": "Central Anatolia",
+      "gdp_per_capita": 471850,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 6
     },
     "kirikkale": {
       "id": "kirikkale",
@@ -797,7 +1572,13 @@
       "lon": 33.50528,
       "population": 282830,
       "density": 59,
-      "year": 2025
+      "year": 2025,
+      "area": 4791,
+      "region": "Central Anatolia",
+      "gdp_per_capita": 436061,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 9
     },
     "batman": {
       "id": "batman",
@@ -806,7 +1587,13 @@
       "lon": 41.132,
       "population": 662626,
       "density": 148,
-      "year": 2025
+      "year": 2025,
+      "area": 4477,
+      "region": "Southeastern Anatolia",
+      "gdp_per_capita": 236422,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 6
     },
     "sirnak": {
       "id": "sirnak",
@@ -815,7 +1602,13 @@
       "lon": 42.459,
       "population": 573666,
       "density": 81,
-      "year": 2025
+      "year": 2025,
+      "area": 7078,
+      "region": "Southeastern Anatolia",
+      "gdp_per_capita": 306150,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 7
     },
     "bartin": {
       "id": "bartin",
@@ -824,7 +1617,13 @@
       "lon": 32.3375,
       "population": 206663,
       "density": 89,
-      "year": 2025
+      "year": 2025,
+      "area": 2330,
+      "region": "Black Sea",
+      "gdp_per_capita": 318484,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 4
     },
     "ardahan": {
       "id": "ardahan",
@@ -833,7 +1632,13 @@
       "lon": 42.70222,
       "population": 90392,
       "density": 18,
-      "year": 2025
+      "year": 2025,
+      "area": 4934,
+      "region": "Eastern Anatolia",
+      "gdp_per_capita": 385104,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 6
     },
     "igdir": {
       "id": "igdir",
@@ -842,7 +1647,13 @@
       "lon": 44.04444,
       "population": 205071,
       "density": 56,
-      "year": 2025
+      "year": 2025,
+      "area": 3664,
+      "region": "Eastern Anatolia",
+      "gdp_per_capita": 264690,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 4
     },
     "yalova": {
       "id": "yalova",
@@ -851,7 +1662,13 @@
       "lon": 29.27693,
       "population": 311635,
       "density": 390,
-      "year": 2025
+      "year": 2025,
+      "area": 798,
+      "region": "Marmara",
+      "gdp_per_capita": 501231,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 6
     },
     "karabuk": {
       "id": "karabuk",
@@ -860,7 +1677,13 @@
       "lon": 32.62768,
       "population": 249614,
       "density": 60,
-      "year": 2025
+      "year": 2025,
+      "area": 4142,
+      "region": "Black Sea",
+      "gdp_per_capita": 369785,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 6
     },
     "kilis": {
       "id": "kilis",
@@ -869,7 +1692,13 @@
       "lon": 37.117,
       "population": 157363,
       "density": 111,
-      "year": 2025
+      "year": 2025,
+      "area": 1412,
+      "region": "Southeastern Anatolia",
+      "gdp_per_capita": 253567,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 4
     },
     "osmaniye": {
       "id": "osmaniye",
@@ -878,7 +1707,13 @@
       "lon": 36.25,
       "population": 564123,
       "density": 170,
-      "year": 2025
+      "year": 2025,
+      "area": 3320,
+      "region": "Mediterranean",
+      "gdp_per_capita": 316158,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 7
     },
     "duzce": {
       "id": "duzce",
@@ -887,7 +1722,7407 @@
       "lon": 31.1583,
       "population": 415622,
       "density": 167,
-      "year": 2025
+      "year": 2025,
+      "area": 2492,
+      "region": "Black Sea",
+      "gdp_per_capita": 450404,
+      "gdp_year": 2024,
+      "median_age": null,
+      "districts": 8
+    }
+  },
+  "civic": {
+    "afad": {
+      "source": "AFAD",
+      "url": "https://servisnet.afad.gov.tr/apigateway/deprem/apiv2/event/filter",
+      "checked_at": "2026-12-28T01:28:33.323354+00:00",
+      "ok": true,
+      "data": [
+        [
+          26.6995,
+          35.12483,
+          3.3,
+          1798419880000,
+          6.25
+        ],
+        [
+          43.64117,
+          39.14867,
+          1.1,
+          1798419771000,
+          6.65
+        ],
+        [
+          43.72017,
+          38.94067,
+          1.2,
+          1798419676000,
+          12.57
+        ],
+        [
+          43.71067,
+          39.04333,
+          1.0,
+          1798419221000,
+          7.0
+        ],
+        [
+          43.701,
+          38.938,
+          1.9,
+          1798418374000,
+          17.14
+        ],
+        [
+          26.84367,
+          35.49433,
+          2.6,
+          1798418070000,
+          5.21
+        ],
+        [
+          26.42017,
+          35.52867,
+          4.5,
+          1798417748000,
+          6.14
+        ],
+        [
+          26.557,
+          35.59233,
+          2.7,
+          1798417036000,
+          14.34
+        ],
+        [
+          26.57767,
+          35.44017,
+          2.8,
+          1798416460000,
+          6.45
+        ],
+        [
+          28.14,
+          39.23783,
+          1.4,
+          1798415967000,
+          7.0
+        ],
+        [
+          26.42283,
+          35.36367,
+          2.8,
+          1798415933000,
+          7.28
+        ],
+        [
+          28.1505,
+          39.23083,
+          2.2,
+          1798415601000,
+          7.0
+        ],
+        [
+          35.61067,
+          37.564,
+          1.4,
+          1798415261000,
+          7.01
+        ],
+        [
+          26.4025,
+          35.43317,
+          2.9,
+          1798412517000,
+          6.38
+        ],
+        [
+          27.46017,
+          37.8345,
+          2.4,
+          1798411760000,
+          7.0
+        ],
+        [
+          37.801,
+          38.80633,
+          1.5,
+          1798411321000,
+          7.86
+        ],
+        [
+          26.3345,
+          35.33033,
+          4.8,
+          1798410633000,
+          6.48
+        ],
+        [
+          43.70117,
+          38.939,
+          2.1,
+          1798410554000,
+          8.47
+        ],
+        [
+          36.465,
+          36.6125,
+          1.9,
+          1798410510000,
+          7.07
+        ],
+        [
+          43.6875,
+          38.95417,
+          1.2,
+          1798409535000,
+          7.03
+        ],
+        [
+          26.32983,
+          35.47117,
+          5.0,
+          1798409045000,
+          6.76
+        ],
+        [
+          43.69967,
+          38.98483,
+          1.0,
+          1798408832000,
+          6.92
+        ],
+        [
+          43.69517,
+          38.94767,
+          1.1,
+          1798408255000,
+          6.99
+        ],
+        [
+          43.719,
+          38.95467,
+          1.1,
+          1798406946000,
+          7.0
+        ],
+        [
+          43.70117,
+          39.01233,
+          0.7,
+          1798406125000,
+          6.73
+        ],
+        [
+          26.90567,
+          35.44417,
+          4.8,
+          1798405605000,
+          7.0
+        ],
+        [
+          43.73333,
+          38.95733,
+          1.4,
+          1798401050000,
+          10.59
+        ],
+        [
+          31.4225,
+          38.55567,
+          1.4,
+          1798400651000,
+          8.89
+        ],
+        [
+          28.163,
+          39.211,
+          1.1,
+          1798398487000,
+          4.09
+        ],
+        [
+          38.91967,
+          40.06133,
+          1.1,
+          1798396892000,
+          7.04
+        ],
+        [
+          31.67317,
+          40.82,
+          1.1,
+          1798394986000,
+          10.53
+        ],
+        [
+          27.28717,
+          38.24767,
+          1.2,
+          1798393197000,
+          6.46
+        ],
+        [
+          31.84283,
+          40.1265,
+          1.9,
+          1798391861000,
+          7.06
+        ],
+        [
+          43.76967,
+          38.87,
+          1.5,
+          1798391852000,
+          7.52
+        ],
+        [
+          31.69583,
+          40.821,
+          1.2,
+          1798388614000,
+          12.75
+        ],
+        [
+          42.339,
+          39.27133,
+          1.4,
+          1798388442000,
+          7.01
+        ],
+        [
+          43.70817,
+          39.023,
+          1.3,
+          1798387102000,
+          8.45
+        ],
+        [
+          43.62733,
+          38.92583,
+          1.3,
+          1798386397000,
+          14.47
+        ],
+        [
+          27.63567,
+          39.86667,
+          1.7,
+          1798386222000,
+          7.19
+        ],
+        [
+          27.8425,
+          39.1675,
+          1.6,
+          1798385315000,
+          7.34
+        ],
+        [
+          43.70733,
+          38.95017,
+          1.7,
+          1798384770000,
+          7.8
+        ],
+        [
+          43.73517,
+          38.96567,
+          1.5,
+          1798384247000,
+          7.0
+        ],
+        [
+          43.712,
+          38.99017,
+          1.2,
+          1798383883000,
+          6.94
+        ],
+        [
+          43.748,
+          38.98567,
+          1.8,
+          1798383653000,
+          7.0
+        ],
+        [
+          38.40233,
+          38.077,
+          1.5,
+          1798382782000,
+          7.01
+        ],
+        [
+          28.81817,
+          37.98367,
+          1.4,
+          1798382182000,
+          9.55
+        ],
+        [
+          43.71233,
+          38.96083,
+          2.3,
+          1798375919000,
+          13.37
+        ],
+        [
+          41.90933,
+          40.7455,
+          1.6,
+          1798374068000,
+          7.0
+        ],
+        [
+          33.54733,
+          38.846,
+          1.9,
+          1798373777000,
+          6.95
+        ],
+        [
+          37.80567,
+          38.266,
+          1.9,
+          1798372514000,
+          12.75
+        ],
+        [
+          37.07867,
+          38.07567,
+          2.1,
+          1798372085000,
+          14.02
+        ],
+        [
+          38.6185,
+          38.14633,
+          0.9,
+          1798370483000,
+          7.0
+        ],
+        [
+          43.73917,
+          39.0305,
+          2.2,
+          1798368197000,
+          9.97
+        ],
+        [
+          43.7055,
+          38.95783,
+          2.3,
+          1798366862000,
+          12.27
+        ],
+        [
+          30.11683,
+          38.08433,
+          1.4,
+          1798365455000,
+          6.88
+        ],
+        [
+          26.5615,
+          35.63767,
+          2.7,
+          1798365084000,
+          8.14
+        ],
+        [
+          26.93717,
+          38.1365,
+          1.8,
+          1798362927000,
+          12.49
+        ],
+        [
+          33.68033,
+          37.8675,
+          3.0,
+          1798362725000,
+          5.93
+        ],
+        [
+          43.70517,
+          38.93167,
+          1.6,
+          1798362267000,
+          6.91
+        ],
+        [
+          33.64717,
+          37.85117,
+          2.2,
+          1798362090000,
+          7.04
+        ],
+        [
+          33.662,
+          37.881,
+          2.2,
+          1798361671000,
+          6.92
+        ],
+        [
+          33.64067,
+          37.8205,
+          2.2,
+          1798359323000,
+          7.1
+        ],
+        [
+          33.652,
+          37.90817,
+          1.6,
+          1798359306000,
+          5.47
+        ],
+        [
+          33.62617,
+          37.90783,
+          1.6,
+          1798359057000,
+          7.02
+        ],
+        [
+          43.75433,
+          38.988,
+          1.4,
+          1798358427000,
+          7.0
+        ],
+        [
+          29.28367,
+          37.92233,
+          1.3,
+          1798358365000,
+          7.0
+        ],
+        [
+          26.97833,
+          35.6005,
+          2.4,
+          1798358115000,
+          5.48
+        ],
+        [
+          27.14783,
+          35.84317,
+          2.4,
+          1798357711000,
+          7.64
+        ],
+        [
+          36.2795,
+          38.2375,
+          1.9,
+          1798356641000,
+          6.96
+        ],
+        [
+          26.802,
+          35.70133,
+          3.1,
+          1798354814000,
+          20.02
+        ],
+        [
+          37.49533,
+          37.71067,
+          2.2,
+          1798354300000,
+          8.43
+        ],
+        [
+          43.6905,
+          38.94183,
+          1.5,
+          1798353966000,
+          6.99
+        ],
+        [
+          43.73017,
+          38.99683,
+          1.2,
+          1798352566000,
+          7.0
+        ],
+        [
+          38.539,
+          37.28517,
+          3.0,
+          1798351263000,
+          7.0
+        ],
+        [
+          27.01167,
+          35.60133,
+          2.6,
+          1798351051000,
+          14.35
+        ],
+        [
+          43.68467,
+          38.92217,
+          2.5,
+          1798350090000,
+          7.01
+        ],
+        [
+          33.28967,
+          39.11483,
+          0.9,
+          1798348919000,
+          6.97
+        ],
+        [
+          33.296,
+          39.122,
+          1.6,
+          1798348640000,
+          7.16
+        ],
+        [
+          26.70617,
+          35.52067,
+          3.0,
+          1798348591000,
+          7.72
+        ],
+        [
+          38.48633,
+          38.113,
+          0.9,
+          1798345952000,
+          6.99
+        ],
+        [
+          35.36683,
+          37.76367,
+          0.8,
+          1798345623000,
+          7.01
+        ],
+        [
+          30.9055,
+          38.22383,
+          1.3,
+          1798345607000,
+          9.95
+        ],
+        [
+          29.789,
+          37.8205,
+          1.2,
+          1798344974000,
+          6.96
+        ],
+        [
+          43.7335,
+          38.99367,
+          1.1,
+          1798344909000,
+          7.0
+        ],
+        [
+          38.052,
+          37.9585,
+          1.0,
+          1798344677000,
+          7.33
+        ],
+        [
+          28.20717,
+          39.19067,
+          1.4,
+          1798344053000,
+          5.36
+        ],
+        [
+          35.66167,
+          40.07183,
+          1.2,
+          1798343938000,
+          14.53
+        ],
+        [
+          37.92033,
+          37.94133,
+          1.4,
+          1798343477000,
+          5.46
+        ],
+        [
+          43.6905,
+          38.94967,
+          1.3,
+          1798342636000,
+          19.25
+        ],
+        [
+          43.67183,
+          38.96417,
+          1.1,
+          1798341877000,
+          7.03
+        ],
+        [
+          44.75483,
+          38.70517,
+          1.5,
+          1798340553000,
+          7.04
+        ],
+        [
+          27.85067,
+          38.307,
+          1.5,
+          1798340054000,
+          6.99
+        ],
+        [
+          37.03467,
+          37.3085,
+          1.3,
+          1798339941000,
+          6.23
+        ],
+        [
+          28.61967,
+          37.96267,
+          1.2,
+          1798338054000,
+          7.41
+        ],
+        [
+          38.77633,
+          38.28367,
+          3.1,
+          1798336864000,
+          10.06
+        ],
+        [
+          43.70867,
+          38.94283,
+          2.2,
+          1798336746000,
+          9.68
+        ],
+        [
+          27.36617,
+          37.86967,
+          1.4,
+          1798336645000,
+          7.0
+        ],
+        [
+          43.72567,
+          38.93117,
+          0.8,
+          1798336007000,
+          7.29
+        ],
+        [
+          37.55483,
+          38.0245,
+          1.8,
+          1798335966000,
+          10.5
+        ],
+        [
+          28.05267,
+          37.17883,
+          1.1,
+          1798335838000,
+          7.0
+        ],
+        [
+          38.70867,
+          38.417,
+          0.8,
+          1798335085000,
+          7.62
+        ],
+        [
+          43.70617,
+          38.9235,
+          1.6,
+          1798334780000,
+          15.56
+        ],
+        [
+          43.71933,
+          38.977,
+          0.9,
+          1798334163000,
+          7.73
+        ],
+        [
+          25.7865,
+          38.50833,
+          2.0,
+          1798333832000,
+          7.76
+        ],
+        [
+          38.711,
+          38.21017,
+          0.8,
+          1798333613000,
+          8.14
+        ],
+        [
+          43.776,
+          38.962,
+          0.9,
+          1798333478000,
+          7.0
+        ],
+        [
+          26.86817,
+          37.86767,
+          2.1,
+          1798333066000,
+          4.53
+        ],
+        [
+          36.17067,
+          37.867,
+          2.4,
+          1798330640000,
+          10.6
+        ],
+        [
+          37.82267,
+          38.10617,
+          1.6,
+          1798330185000,
+          10.44
+        ],
+        [
+          43.929,
+          41.02567,
+          2.1,
+          1798328584000,
+          7.06
+        ],
+        [
+          29.7235,
+          39.015,
+          1.5,
+          1798328567000,
+          6.95
+        ],
+        [
+          43.88217,
+          41.00467,
+          1.9,
+          1798328457000,
+          6.9
+        ],
+        [
+          43.68983,
+          38.97817,
+          1.3,
+          1798328390000,
+          6.88
+        ],
+        [
+          38.60517,
+          38.19117,
+          1.5,
+          1798326287000,
+          7.05
+        ],
+        [
+          27.38517,
+          40.76517,
+          1.6,
+          1798325086000,
+          10.21
+        ],
+        [
+          36.55133,
+          37.77517,
+          1.5,
+          1798325046000,
+          7.0
+        ],
+        [
+          36.658,
+          37.84133,
+          1.7,
+          1798324944000,
+          7.0
+        ],
+        [
+          31.89117,
+          38.61933,
+          2.6,
+          1798323884000,
+          7.04
+        ],
+        [
+          38.11433,
+          38.214,
+          1.4,
+          1798323393000,
+          7.0
+        ],
+        [
+          36.63067,
+          37.81917,
+          1.5,
+          1798323160000,
+          7.23
+        ],
+        [
+          33.289,
+          39.12083,
+          1.3,
+          1798323158000,
+          7.01
+        ],
+        [
+          36.62683,
+          37.818,
+          1.7,
+          1798322524000,
+          7.08
+        ],
+        [
+          34.6485,
+          40.8525,
+          2.1,
+          1798322039000,
+          6.93
+        ],
+        [
+          37.5895,
+          38.1035,
+          1.1,
+          1798320450000,
+          7.0
+        ],
+        [
+          39.51733,
+          38.5645,
+          1.9,
+          1798319714000,
+          7.15
+        ],
+        [
+          43.741,
+          38.90483,
+          1.8,
+          1798319455000,
+          7.35
+        ],
+        [
+          43.69517,
+          38.93567,
+          1.7,
+          1798319368000,
+          7.12
+        ],
+        [
+          43.69267,
+          39.00567,
+          0.8,
+          1798318676000,
+          14.51
+        ],
+        [
+          43.6765,
+          38.96083,
+          0.8,
+          1798318487000,
+          7.41
+        ],
+        [
+          29.24633,
+          37.8735,
+          1.6,
+          1798318292000,
+          8.1
+        ],
+        [
+          43.67883,
+          38.9275,
+          1.2,
+          1798317953000,
+          14.41
+        ],
+        [
+          43.71967,
+          39.04117,
+          1.2,
+          1798317704000,
+          13.52
+        ],
+        [
+          43.71733,
+          39.02867,
+          1.5,
+          1798317648000,
+          8.67
+        ],
+        [
+          38.24517,
+          38.32533,
+          1.8,
+          1798317402000,
+          5.69
+        ],
+        [
+          43.72733,
+          38.95517,
+          1.1,
+          1798317362000,
+          7.41
+        ],
+        [
+          36.57533,
+          36.89683,
+          1.4,
+          1798316922000,
+          7.0
+        ],
+        [
+          28.94283,
+          39.27883,
+          1.0,
+          1798316755000,
+          7.0
+        ],
+        [
+          28.964,
+          39.2585,
+          0.7,
+          1798316729000,
+          7.0
+        ],
+        [
+          43.72917,
+          39.014,
+          1.0,
+          1798316638000,
+          7.0
+        ],
+        [
+          43.696,
+          38.972,
+          1.6,
+          1798316467000,
+          14.49
+        ],
+        [
+          28.98233,
+          39.247,
+          1.6,
+          1798315985000,
+          9.94
+        ],
+        [
+          36.09133,
+          37.68633,
+          1.1,
+          1798315365000,
+          7.05
+        ],
+        [
+          38.62533,
+          40.00167,
+          1.6,
+          1798315162000,
+          7.13
+        ],
+        [
+          26.37983,
+          39.689,
+          1.8,
+          1798314862000,
+          8.8
+        ],
+        [
+          43.70283,
+          38.9775,
+          2.6,
+          1798314697000,
+          12.43
+        ],
+        [
+          43.69267,
+          38.95667,
+          1.2,
+          1798314531000,
+          18.28
+        ],
+        [
+          28.15,
+          39.224,
+          1.5,
+          1798314447000,
+          6.05
+        ],
+        [
+          27.84267,
+          39.21567,
+          1.7,
+          1798313508000,
+          7.0
+        ],
+        [
+          43.69117,
+          38.98267,
+          1.4,
+          1798312867000,
+          12.39
+        ],
+        [
+          31.68167,
+          40.80433,
+          2.1,
+          1798312447000,
+          12.27
+        ],
+        [
+          43.70383,
+          39.02433,
+          0.9,
+          1798312239000,
+          7.0
+        ],
+        [
+          27.88617,
+          39.17567,
+          1.4,
+          1798312031000,
+          6.91
+        ],
+        [
+          27.829,
+          39.21617,
+          1.4,
+          1798311285000,
+          6.97
+        ],
+        [
+          39.11333,
+          38.3755,
+          1.0,
+          1798310881000,
+          10.98
+        ],
+        [
+          30.55383,
+          37.4205,
+          1.4,
+          1798310363000,
+          10.18
+        ],
+        [
+          38.441,
+          38.09233,
+          0.9,
+          1798310006000,
+          7.02
+        ],
+        [
+          31.47167,
+          36.01767,
+          2.6,
+          1798309722000,
+          42.61
+        ],
+        [
+          43.751,
+          38.9665,
+          1.3,
+          1798309649000,
+          10.78
+        ],
+        [
+          34.41083,
+          41.17067,
+          1.6,
+          1798309498000,
+          5.68
+        ],
+        [
+          34.423,
+          41.16983,
+          1.9,
+          1798309471000,
+          10.05
+        ],
+        [
+          39.33333,
+          38.437,
+          0.9,
+          1798309111000,
+          7.0
+        ],
+        [
+          39.34983,
+          38.4525,
+          0.8,
+          1798309089000,
+          7.07
+        ],
+        [
+          43.7245,
+          39.02017,
+          1.1,
+          1798309007000,
+          7.0
+        ],
+        [
+          27.83,
+          39.21967,
+          1.7,
+          1798307542000,
+          7.01
+        ],
+        [
+          38.48367,
+          38.107,
+          1.8,
+          1798307033000,
+          7.2
+        ],
+        [
+          43.737,
+          38.97217,
+          2.4,
+          1798303571000,
+          9.46
+        ],
+        [
+          43.6935,
+          38.918,
+          1.2,
+          1798298708000,
+          7.22
+        ],
+        [
+          26.375,
+          39.6905,
+          1.7,
+          1798298576000,
+          7.0
+        ],
+        [
+          29.08933,
+          37.979,
+          1.7,
+          1798298554000,
+          10.56
+        ],
+        [
+          43.7005,
+          38.9105,
+          1.3,
+          1798297866000,
+          14.21
+        ],
+        [
+          41.395,
+          40.41483,
+          1.4,
+          1798297568000,
+          6.98
+        ],
+        [
+          43.70717,
+          38.8455,
+          1.5,
+          1798297024000,
+          6.9
+        ],
+        [
+          28.1435,
+          39.258,
+          1.6,
+          1798296893000,
+          10.58
+        ],
+        [
+          43.7395,
+          38.99817,
+          1.9,
+          1798294360000,
+          7.22
+        ],
+        [
+          28.1295,
+          39.492,
+          1.1,
+          1798292626000,
+          6.99
+        ],
+        [
+          43.69433,
+          38.91633,
+          1.3,
+          1798291564000,
+          7.0
+        ],
+        [
+          43.659,
+          38.98733,
+          1.3,
+          1798291113000,
+          9.35
+        ],
+        [
+          43.70967,
+          38.96117,
+          1.5,
+          1798290981000,
+          7.0
+        ],
+        [
+          43.695,
+          38.91767,
+          1.6,
+          1798290614000,
+          7.0
+        ],
+        [
+          43.6815,
+          39.0595,
+          1.4,
+          1798288256000,
+          7.0
+        ],
+        [
+          28.1545,
+          39.1675,
+          1.3,
+          1798284993000,
+          6.21
+        ],
+        [
+          43.686,
+          38.94483,
+          1.5,
+          1798281604000,
+          8.31
+        ],
+        [
+          27.452,
+          36.252,
+          1.9,
+          1798280854000,
+          8.27
+        ],
+        [
+          27.53533,
+          36.17617,
+          2.3,
+          1798280429000,
+          8.09
+        ],
+        [
+          36.97067,
+          37.233,
+          1.5,
+          1798279051000,
+          6.43
+        ],
+        [
+          31.47917,
+          37.54767,
+          2.0,
+          1798279008000,
+          7.08
+        ],
+        [
+          30.13383,
+          39.87167,
+          1.1,
+          1798277753000,
+          7.0
+        ],
+        [
+          40.6755,
+          39.37967,
+          1.9,
+          1798277194000,
+          7.04
+        ],
+        [
+          43.707,
+          38.95117,
+          1.4,
+          1798277156000,
+          6.95
+        ],
+        [
+          43.74083,
+          38.98667,
+          1.3,
+          1798276606000,
+          6.94
+        ],
+        [
+          38.261,
+          37.81483,
+          1.4,
+          1798275873000,
+          7.0
+        ],
+        [
+          37.81833,
+          38.146,
+          1.4,
+          1798275035000,
+          22.04
+        ],
+        [
+          28.129,
+          39.23483,
+          1.2,
+          1798274547000,
+          6.06
+        ],
+        [
+          43.7605,
+          38.976,
+          1.7,
+          1798273874000,
+          7.02
+        ],
+        [
+          28.504,
+          38.53467,
+          1.1,
+          1798273681000,
+          5.01
+        ],
+        [
+          43.72217,
+          38.96767,
+          2.0,
+          1798273203000,
+          12.93
+        ],
+        [
+          43.6845,
+          38.94483,
+          2.0,
+          1798271517000,
+          17.3
+        ],
+        [
+          43.71933,
+          38.9635,
+          2.7,
+          1798270830000,
+          15.53
+        ],
+        [
+          30.56383,
+          37.74783,
+          1.7,
+          1798270234000,
+          7.04
+        ],
+        [
+          38.685,
+          38.20867,
+          1.0,
+          1798269596000,
+          7.5
+        ],
+        [
+          29.0465,
+          40.72617,
+          1.8,
+          1798268855000,
+          6.99
+        ],
+        [
+          43.68633,
+          38.915,
+          1.5,
+          1798268783000,
+          7.0
+        ],
+        [
+          31.87983,
+          40.13467,
+          1.6,
+          1798267039000,
+          6.07
+        ],
+        [
+          31.66633,
+          40.83,
+          1.2,
+          1798265535000,
+          13.29
+        ],
+        [
+          43.73083,
+          38.93667,
+          1.2,
+          1798264911000,
+          7.0
+        ],
+        [
+          39.74933,
+          38.72783,
+          1.2,
+          1798264247000,
+          7.45
+        ],
+        [
+          33.83117,
+          39.54017,
+          1.0,
+          1798263227000,
+          13.0
+        ],
+        [
+          29.81333,
+          37.33667,
+          1.3,
+          1798260002000,
+          6.98
+        ],
+        [
+          43.71183,
+          38.976,
+          1.1,
+          1798256575000,
+          7.0
+        ],
+        [
+          43.70783,
+          38.9555,
+          1.5,
+          1798256483000,
+          16.45
+        ],
+        [
+          43.71933,
+          39.022,
+          1.2,
+          1798256122000,
+          7.0
+        ],
+        [
+          26.88617,
+          36.4035,
+          2.7,
+          1798255413000,
+          25.25
+        ],
+        [
+          28.05217,
+          35.82033,
+          2.1,
+          1798255022000,
+          7.0
+        ],
+        [
+          42.64217,
+          36.99867,
+          2.0,
+          1798255006000,
+          7.0
+        ],
+        [
+          25.941,
+          37.97483,
+          1.8,
+          1798253810000,
+          4.9
+        ],
+        [
+          27.809,
+          39.21317,
+          2.2,
+          1798253066000,
+          7.0
+        ],
+        [
+          43.71633,
+          38.93067,
+          2.0,
+          1798252799000,
+          16.09
+        ],
+        [
+          25.82317,
+          40.33933,
+          2.7,
+          1798252706000,
+          22.56
+        ],
+        [
+          27.86967,
+          37.166,
+          1.0,
+          1798252403000,
+          7.01
+        ],
+        [
+          37.9755,
+          38.45283,
+          1.6,
+          1798252389000,
+          6.95
+        ],
+        [
+          38.95767,
+          38.515,
+          1.3,
+          1798252379000,
+          22.16
+        ],
+        [
+          43.68833,
+          38.9915,
+          1.5,
+          1798251701000,
+          14.96
+        ],
+        [
+          40.35067,
+          39.19667,
+          1.1,
+          1798251658000,
+          13.05
+        ],
+        [
+          32.763,
+          40.65467,
+          1.5,
+          1798251499000,
+          7.0
+        ],
+        [
+          43.70483,
+          38.94167,
+          2.0,
+          1798251153000,
+          9.69
+        ],
+        [
+          28.942,
+          39.27567,
+          1.2,
+          1798249290000,
+          9.76
+        ],
+        [
+          43.685,
+          39.00583,
+          1.0,
+          1798249083000,
+          6.07
+        ],
+        [
+          43.534,
+          39.19517,
+          1.0,
+          1798248980000,
+          7.0
+        ],
+        [
+          43.69917,
+          39.0365,
+          0.9,
+          1798248906000,
+          7.0
+        ],
+        [
+          43.68433,
+          38.99433,
+          2.0,
+          1798247131000,
+          13.8
+        ],
+        [
+          43.73217,
+          38.97667,
+          1.3,
+          1798243857000,
+          7.0
+        ],
+        [
+          36.61883,
+          37.80633,
+          1.1,
+          1798242873000,
+          7.0
+        ],
+        [
+          43.75183,
+          38.96567,
+          1.5,
+          1798242685000,
+          7.69
+        ],
+        [
+          38.59417,
+          38.2585,
+          1.1,
+          1798241948000,
+          7.0
+        ],
+        [
+          44.16917,
+          39.06283,
+          1.8,
+          1798241690000,
+          6.82
+        ],
+        [
+          38.60167,
+          38.19,
+          2.3,
+          1798241575000,
+          7.0
+        ],
+        [
+          43.6615,
+          39.06817,
+          1.2,
+          1798241311000,
+          6.07
+        ],
+        [
+          43.70333,
+          38.98233,
+          1.7,
+          1798240575000,
+          7.1
+        ],
+        [
+          43.68817,
+          39.00367,
+          1.3,
+          1798240440000,
+          7.08
+        ],
+        [
+          26.4405,
+          38.853,
+          1.0,
+          1798240199000,
+          7.0
+        ],
+        [
+          35.42633,
+          36.43717,
+          2.1,
+          1798239786000,
+          7.29
+        ],
+        [
+          38.865,
+          38.32717,
+          1.1,
+          1798238794000,
+          7.0
+        ],
+        [
+          43.73767,
+          38.97467,
+          1.7,
+          1798238592000,
+          7.0
+        ],
+        [
+          43.71333,
+          38.98033,
+          2.6,
+          1798238486000,
+          12.09
+        ],
+        [
+          26.45617,
+          37.828,
+          1.5,
+          1798237905000,
+          7.09
+        ],
+        [
+          34.68483,
+          40.40717,
+          1.1,
+          1798237324000,
+          6.99
+        ],
+        [
+          38.78317,
+          38.2815,
+          1.2,
+          1798237135000,
+          7.0
+        ],
+        [
+          36.71317,
+          37.85633,
+          1.4,
+          1798236804000,
+          6.7
+        ],
+        [
+          43.72533,
+          38.97633,
+          1.7,
+          1798236635000,
+          7.13
+        ],
+        [
+          43.29983,
+          38.86017,
+          0.8,
+          1798236103000,
+          7.0
+        ],
+        [
+          43.71067,
+          38.99383,
+          0.9,
+          1798235507000,
+          7.0
+        ],
+        [
+          37.8765,
+          38.1475,
+          1.4,
+          1798235474000,
+          7.0
+        ],
+        [
+          28.00067,
+          39.20683,
+          0.9,
+          1798234657000,
+          7.0
+        ],
+        [
+          43.67367,
+          38.93467,
+          1.4,
+          1798233452000,
+          7.08
+        ],
+        [
+          28.149,
+          39.2055,
+          1.0,
+          1798232662000,
+          6.33
+        ],
+        [
+          31.6195,
+          40.82033,
+          2.3,
+          1798232373000,
+          10.33
+        ],
+        [
+          37.8335,
+          38.20383,
+          1.4,
+          1798230110000,
+          20.94
+        ],
+        [
+          36.2565,
+          37.87067,
+          1.6,
+          1798229387000,
+          7.28
+        ],
+        [
+          41.5375,
+          39.849,
+          1.5,
+          1798229097000,
+          7.0
+        ],
+        [
+          33.268,
+          39.02933,
+          1.5,
+          1798227958000,
+          6.96
+        ],
+        [
+          27.54267,
+          38.025,
+          1.0,
+          1798227366000,
+          7.0
+        ],
+        [
+          34.23683,
+          37.34033,
+          1.8,
+          1798227309000,
+          13.33
+        ],
+        [
+          29.20083,
+          37.88633,
+          1.1,
+          1798224404000,
+          7.0
+        ],
+        [
+          43.7025,
+          38.95483,
+          1.1,
+          1798222339000,
+          18.2
+        ],
+        [
+          27.92567,
+          38.669,
+          1.0,
+          1798218624000,
+          7.0
+        ],
+        [
+          43.72717,
+          38.98483,
+          1.5,
+          1798217283000,
+          7.0
+        ],
+        [
+          26.3475,
+          39.70283,
+          2.0,
+          1798215233000,
+          7.0
+        ],
+        [
+          31.788,
+          40.16217,
+          1.9,
+          1798213695000,
+          7.12
+        ],
+        [
+          28.10783,
+          39.26067,
+          1.1,
+          1798210743000,
+          5.03
+        ],
+        [
+          39.35883,
+          38.468,
+          1.0,
+          1798210062000,
+          5.16
+        ],
+        [
+          28.22433,
+          39.16233,
+          1.2,
+          1798209174000,
+          6.86
+        ],
+        [
+          36.09467,
+          37.6885,
+          2.3,
+          1798208503000,
+          6.99
+        ],
+        [
+          29.46233,
+          36.23967,
+          1.6,
+          1798207833000,
+          31.21
+        ],
+        [
+          41.74,
+          39.85717,
+          1.7,
+          1798207215000,
+          6.99
+        ],
+        [
+          38.6265,
+          38.21383,
+          2.9,
+          1798206312000,
+          7.07
+        ],
+        [
+          29.32583,
+          40.45567,
+          1.7,
+          1798203550000,
+          7.0
+        ],
+        [
+          39.36533,
+          38.473,
+          0.9,
+          1798202974000,
+          6.89
+        ],
+        [
+          43.726,
+          38.82733,
+          1.2,
+          1798202899000,
+          7.0
+        ],
+        [
+          43.72217,
+          38.99933,
+          2.7,
+          1798201860000,
+          8.72
+        ],
+        [
+          29.12633,
+          38.4775,
+          0.9,
+          1798201771000,
+          7.0
+        ],
+        [
+          28.03533,
+          39.55333,
+          1.2,
+          1798200187000,
+          7.0
+        ],
+        [
+          39.25617,
+          40.39017,
+          1.2,
+          1798200187000,
+          7.01
+        ],
+        [
+          43.74417,
+          38.949,
+          2.2,
+          1798199072000,
+          7.0
+        ],
+        [
+          32.38467,
+          35.68083,
+          1.9,
+          1798196609000,
+          7.0
+        ],
+        [
+          42.06617,
+          40.8995,
+          1.1,
+          1798196571000,
+          7.0
+        ],
+        [
+          29.02333,
+          36.99867,
+          1.1,
+          1798196283000,
+          7.0
+        ],
+        [
+          43.70867,
+          38.94233,
+          1.3,
+          1798195687000,
+          7.0
+        ],
+        [
+          43.75133,
+          38.90517,
+          1.0,
+          1798195307000,
+          7.0
+        ],
+        [
+          43.759,
+          38.8905,
+          0.9,
+          1798195005000,
+          7.0
+        ],
+        [
+          27.53067,
+          39.09333,
+          1.2,
+          1798194726000,
+          7.0
+        ],
+        [
+          38.2885,
+          37.6915,
+          1.2,
+          1798194194000,
+          11.53
+        ],
+        [
+          43.71167,
+          38.98067,
+          1.5,
+          1798193577000,
+          7.0
+        ],
+        [
+          30.941,
+          38.7795,
+          0.9,
+          1798193313000,
+          9.95
+        ],
+        [
+          28.18883,
+          39.17883,
+          1.7,
+          1798192366000,
+          6.76
+        ],
+        [
+          38.12067,
+          38.3615,
+          1.1,
+          1798192219000,
+          7.0
+        ],
+        [
+          29.27617,
+          39.2235,
+          1.4,
+          1798191664000,
+          7.0
+        ],
+        [
+          43.67,
+          39.031,
+          2.2,
+          1798191203000,
+          14.36
+        ],
+        [
+          41.43633,
+          38.74283,
+          1.5,
+          1798191035000,
+          6.41
+        ],
+        [
+          27.59383,
+          39.01283,
+          1.4,
+          1798190812000,
+          6.99
+        ],
+        [
+          27.58683,
+          39.01483,
+          2.4,
+          1798190719000,
+          6.99
+        ],
+        [
+          28.1755,
+          39.1665,
+          1.0,
+          1798190625000,
+          10.39
+        ],
+        [
+          37.061,
+          37.33617,
+          1.3,
+          1798190377000,
+          6.13
+        ],
+        [
+          29.23133,
+          37.62167,
+          1.1,
+          1798188777000,
+          7.0
+        ],
+        [
+          31.69633,
+          40.85017,
+          1.1,
+          1798188729000,
+          7.2
+        ],
+        [
+          38.89783,
+          38.3025,
+          2.0,
+          1798188582000,
+          7.0
+        ],
+        [
+          38.43683,
+          38.10083,
+          1.1,
+          1798186712000,
+          7.0
+        ],
+        [
+          33.452,
+          39.802,
+          0.9,
+          1798186285000,
+          7.0
+        ],
+        [
+          34.3685,
+          40.8635,
+          1.4,
+          1798185010000,
+          6.99
+        ],
+        [
+          34.68217,
+          38.72717,
+          1.1,
+          1798184943000,
+          7.0
+        ],
+        [
+          36.75017,
+          40.64083,
+          2.1,
+          1798184726000,
+          13.6
+        ],
+        [
+          43.67667,
+          38.84233,
+          1.4,
+          1798184618000,
+          6.31
+        ],
+        [
+          26.57767,
+          38.80617,
+          1.3,
+          1798184204000,
+          7.0
+        ],
+        [
+          38.9025,
+          38.38667,
+          1.6,
+          1798183896000,
+          7.0
+        ],
+        [
+          29.93133,
+          36.58233,
+          1.6,
+          1798183240000,
+          53.31
+        ],
+        [
+          43.77983,
+          38.986,
+          2.5,
+          1798182978000,
+          7.26
+        ],
+        [
+          43.66833,
+          39.0565,
+          2.1,
+          1798182916000,
+          7.02
+        ],
+        [
+          32.8235,
+          38.049,
+          1.1,
+          1798180066000,
+          7.01
+        ],
+        [
+          37.455,
+          38.8695,
+          1.3,
+          1798179980000,
+          7.0
+        ],
+        [
+          39.0615,
+          37.523,
+          1.7,
+          1798179647000,
+          3.27
+        ],
+        [
+          43.71333,
+          38.99583,
+          1.4,
+          1798178500000,
+          7.17
+        ],
+        [
+          30.401,
+          35.7825,
+          2.1,
+          1798177524000,
+          11.49
+        ],
+        [
+          43.73883,
+          38.894,
+          1.2,
+          1798175244000,
+          7.03
+        ],
+        [
+          27.87917,
+          39.389,
+          1.9,
+          1798173578000,
+          7.0
+        ],
+        [
+          43.71967,
+          38.94583,
+          2.2,
+          1798170584000,
+          7.01
+        ],
+        [
+          30.6155,
+          38.38483,
+          2.1,
+          1798170239000,
+          7.03
+        ],
+        [
+          29.14717,
+          40.21183,
+          1.5,
+          1798165466000,
+          7.25
+        ],
+        [
+          43.71367,
+          38.9115,
+          2.1,
+          1798165168000,
+          9.43
+        ],
+        [
+          43.70017,
+          38.96283,
+          1.8,
+          1798164705000,
+          7.0
+        ],
+        [
+          43.6735,
+          38.9115,
+          1.3,
+          1798162659000,
+          7.04
+        ],
+        [
+          42.02,
+          39.83067,
+          1.1,
+          1798161819000,
+          7.67
+        ],
+        [
+          27.30167,
+          36.93367,
+          1.5,
+          1798161177000,
+          10.12
+        ],
+        [
+          43.73317,
+          38.98567,
+          1.0,
+          1798161059000,
+          7.0
+        ],
+        [
+          41.80417,
+          39.82683,
+          1.4,
+          1798160635000,
+          15.47
+        ],
+        [
+          43.741,
+          38.92083,
+          0.8,
+          1798160493000,
+          7.0
+        ],
+        [
+          39.29283,
+          38.48117,
+          0.8,
+          1798158169000,
+          13.94
+        ],
+        [
+          28.94533,
+          39.24983,
+          1.4,
+          1798157599000,
+          6.95
+        ],
+        [
+          43.729,
+          38.95683,
+          1.5,
+          1798157273000,
+          7.0
+        ],
+        [
+          43.6985,
+          38.99383,
+          0.9,
+          1798157118000,
+          7.03
+        ],
+        [
+          33.873,
+          38.39067,
+          1.1,
+          1798157110000,
+          5.05
+        ],
+        [
+          31.916,
+          38.57483,
+          1.0,
+          1798156740000,
+          7.0
+        ],
+        [
+          30.32883,
+          36.18733,
+          2.2,
+          1798156734000,
+          24.96
+        ],
+        [
+          34.41133,
+          40.846,
+          1.2,
+          1798156573000,
+          7.01
+        ],
+        [
+          43.6685,
+          38.9205,
+          0.8,
+          1798156557000,
+          6.85
+        ],
+        [
+          43.68617,
+          38.94167,
+          1.3,
+          1798155973000,
+          13.68
+        ],
+        [
+          42.78417,
+          36.73233,
+          1.2,
+          1798155933000,
+          7.42
+        ],
+        [
+          28.0445,
+          39.25683,
+          1.0,
+          1798154922000,
+          9.37
+        ],
+        [
+          43.7065,
+          38.93317,
+          1.6,
+          1798154792000,
+          13.72
+        ],
+        [
+          36.1605,
+          37.83117,
+          1.0,
+          1798154732000,
+          7.0
+        ],
+        [
+          34.15033,
+          36.74633,
+          1.8,
+          1798154665000,
+          7.0
+        ],
+        [
+          39.34117,
+          38.4735,
+          1.2,
+          1798154654000,
+          7.0
+        ],
+        [
+          34.32967,
+          40.0655,
+          0.8,
+          1798154610000,
+          7.01
+        ],
+        [
+          28.02067,
+          39.24933,
+          1.4,
+          1798154344000,
+          8.09
+        ],
+        [
+          43.68683,
+          38.9315,
+          1.1,
+          1798153071000,
+          16.7
+        ],
+        [
+          43.67833,
+          38.966,
+          1.1,
+          1798152715000,
+          13.75
+        ],
+        [
+          38.54883,
+          38.21467,
+          0.7,
+          1798152518000,
+          7.0
+        ],
+        [
+          43.69867,
+          38.99617,
+          0.9,
+          1798152512000,
+          15.13
+        ],
+        [
+          37.80833,
+          38.1455,
+          1.8,
+          1798151664000,
+          11.31
+        ],
+        [
+          36.8945,
+          37.3295,
+          1.5,
+          1798151256000,
+          11.73
+        ],
+        [
+          39.20967,
+          38.39817,
+          0.9,
+          1798150583000,
+          7.0
+        ],
+        [
+          37.83917,
+          38.34467,
+          0.9,
+          1798150343000,
+          13.35
+        ],
+        [
+          43.728,
+          38.90033,
+          0.8,
+          1798150260000,
+          6.99
+        ],
+        [
+          41.45067,
+          39.63033,
+          1.3,
+          1798150156000,
+          9.05
+        ],
+        [
+          43.69417,
+          38.9715,
+          1.6,
+          1798149890000,
+          12.17
+        ],
+        [
+          31.66467,
+          40.82583,
+          1.1,
+          1798149410000,
+          10.13
+        ],
+        [
+          27.34483,
+          36.31283,
+          2.5,
+          1798149071000,
+          6.68
+        ],
+        [
+          31.66717,
+          40.83667,
+          1.8,
+          1798147631000,
+          8.67
+        ],
+        [
+          43.68367,
+          38.94767,
+          1.5,
+          1798147119000,
+          18.66
+        ],
+        [
+          43.704,
+          38.90133,
+          0.8,
+          1798146477000,
+          7.0
+        ],
+        [
+          37.07567,
+          37.34317,
+          3.0,
+          1798146114000,
+          9.41
+        ],
+        [
+          43.699,
+          38.93467,
+          2.4,
+          1798145984000,
+          16.25
+        ],
+        [
+          28.164,
+          39.19067,
+          2.5,
+          1798144193000,
+          10.49
+        ],
+        [
+          38.54567,
+          38.15117,
+          1.4,
+          1798144098000,
+          7.0
+        ],
+        [
+          38.553,
+          38.15283,
+          1.2,
+          1798144075000,
+          7.0
+        ],
+        [
+          31.69717,
+          40.842,
+          1.1,
+          1798144055000,
+          9.25
+        ],
+        [
+          39.70733,
+          40.012,
+          1.5,
+          1798142912000,
+          6.99
+        ],
+        [
+          38.70417,
+          38.2065,
+          2.3,
+          1798141315000,
+          11.85
+        ],
+        [
+          30.87383,
+          39.868,
+          2.2,
+          1798140728000,
+          6.98
+        ],
+        [
+          29.03933,
+          39.13217,
+          1.3,
+          1798139580000,
+          13.41
+        ],
+        [
+          39.066,
+          38.4475,
+          2.0,
+          1798137921000,
+          11.51
+        ],
+        [
+          28.18067,
+          39.2185,
+          1.2,
+          1798137415000,
+          10.44
+        ],
+        [
+          37.93717,
+          38.789,
+          1.3,
+          1798137038000,
+          6.68
+        ],
+        [
+          43.69483,
+          38.98817,
+          1.8,
+          1798135852000,
+          7.32
+        ],
+        [
+          43.74033,
+          38.91917,
+          1.2,
+          1798134438000,
+          12.17
+        ],
+        [
+          43.71983,
+          38.989,
+          2.0,
+          1798133769000,
+          7.0
+        ],
+        [
+          43.73067,
+          38.94767,
+          1.7,
+          1798133593000,
+          7.28
+        ],
+        [
+          28.6655,
+          40.07667,
+          1.7,
+          1798133492000,
+          7.0
+        ],
+        [
+          43.67767,
+          38.92333,
+          1.3,
+          1798132798000,
+          12.21
+        ],
+        [
+          43.67967,
+          38.9715,
+          1.7,
+          1798132393000,
+          11.13
+        ],
+        [
+          43.70033,
+          39.00033,
+          1.0,
+          1798131478000,
+          6.95
+        ],
+        [
+          37.927,
+          38.175,
+          1.4,
+          1798130119000,
+          9.17
+        ],
+        [
+          43.72817,
+          38.915,
+          1.2,
+          1798129066000,
+          7.0
+        ],
+        [
+          28.35383,
+          35.97317,
+          2.2,
+          1798129052000,
+          21.91
+        ],
+        [
+          43.51783,
+          39.2125,
+          1.2,
+          1798129041000,
+          7.0
+        ],
+        [
+          43.73717,
+          38.96083,
+          1.1,
+          1798128805000,
+          10.11
+        ],
+        [
+          43.72317,
+          38.90467,
+          0.9,
+          1798128450000,
+          7.0
+        ],
+        [
+          43.724,
+          39.00367,
+          0.9,
+          1798127382000,
+          7.0
+        ],
+        [
+          43.7185,
+          38.95917,
+          1.6,
+          1798127025000,
+          9.17
+        ],
+        [
+          40.67617,
+          39.92567,
+          0.8,
+          1798126014000,
+          6.96
+        ],
+        [
+          43.65967,
+          39.08633,
+          1.2,
+          1798125827000,
+          7.0
+        ],
+        [
+          43.7055,
+          38.993,
+          1.6,
+          1798125259000,
+          12.22
+        ],
+        [
+          31.97117,
+          38.76617,
+          1.6,
+          1798125198000,
+          7.04
+        ],
+        [
+          43.36933,
+          39.0355,
+          1.4,
+          1798123444000,
+          7.0
+        ],
+        [
+          38.2445,
+          38.46167,
+          1.4,
+          1798123096000,
+          6.98
+        ],
+        [
+          43.74267,
+          38.94233,
+          1.6,
+          1798122480000,
+          4.07
+        ],
+        [
+          39.50483,
+          38.54933,
+          1.3,
+          1798121320000,
+          7.0
+        ],
+        [
+          43.6785,
+          38.96433,
+          1.6,
+          1798120932000,
+          6.74
+        ],
+        [
+          43.6765,
+          38.98867,
+          1.5,
+          1798120905000,
+          14.88
+        ],
+        [
+          43.69067,
+          38.98183,
+          1.8,
+          1798119752000,
+          9.16
+        ],
+        [
+          28.15483,
+          40.80867,
+          1.2,
+          1798119540000,
+          7.0
+        ],
+        [
+          43.70783,
+          38.97033,
+          2.0,
+          1798118898000,
+          7.13
+        ],
+        [
+          38.06017,
+          37.93067,
+          1.0,
+          1798118581000,
+          7.04
+        ],
+        [
+          43.693,
+          39.01867,
+          1.4,
+          1798118429000,
+          6.58
+        ],
+        [
+          27.68317,
+          40.55417,
+          1.3,
+          1798118356000,
+          7.69
+        ],
+        [
+          43.683,
+          38.9325,
+          2.3,
+          1798117552000,
+          15.79
+        ],
+        [
+          33.4535,
+          39.7895,
+          0.7,
+          1798117542000,
+          7.0
+        ],
+        [
+          43.659,
+          39.02583,
+          1.8,
+          1798116965000,
+          16.17
+        ],
+        [
+          43.69783,
+          38.99917,
+          2.0,
+          1798116721000,
+          6.9
+        ],
+        [
+          29.015,
+          39.27,
+          1.1,
+          1798115462000,
+          7.0
+        ],
+        [
+          42.44567,
+          36.7025,
+          1.7,
+          1798114697000,
+          7.0
+        ],
+        [
+          43.65333,
+          38.98233,
+          1.6,
+          1798113887000,
+          24.84
+        ],
+        [
+          33.88783,
+          38.4475,
+          1.6,
+          1798113194000,
+          7.06
+        ],
+        [
+          38.1545,
+          38.27367,
+          1.1,
+          1798110292000,
+          7.0
+        ],
+        [
+          31.0775,
+          38.90783,
+          0.8,
+          1798110174000,
+          6.87
+        ],
+        [
+          44.47917,
+          38.15517,
+          1.5,
+          1798108713000,
+          6.94
+        ],
+        [
+          43.68983,
+          39.03717,
+          1.3,
+          1798108543000,
+          6.43
+        ],
+        [
+          43.69133,
+          39.02817,
+          2.1,
+          1798108372000,
+          12.92
+        ],
+        [
+          37.24717,
+          38.292,
+          2.0,
+          1798107381000,
+          7.17
+        ],
+        [
+          43.69283,
+          38.9885,
+          2.3,
+          1798106948000,
+          14.58
+        ],
+        [
+          27.11467,
+          41.8645,
+          1.0,
+          1798106523000,
+          6.28
+        ],
+        [
+          33.647,
+          39.5895,
+          1.0,
+          1798105439000,
+          6.66
+        ],
+        [
+          27.70533,
+          41.65183,
+          1.1,
+          1798105339000,
+          7.0
+        ],
+        [
+          27.68117,
+          41.64333,
+          0.8,
+          1798105301000,
+          8.01
+        ],
+        [
+          31.67717,
+          40.81467,
+          1.2,
+          1798105283000,
+          14.71
+        ],
+        [
+          28.805,
+          39.951,
+          1.1,
+          1798105050000,
+          6.98
+        ],
+        [
+          43.69417,
+          38.96733,
+          1.7,
+          1798104922000,
+          11.43
+        ],
+        [
+          43.6865,
+          38.99933,
+          3.1,
+          1798104741000,
+          11.13
+        ],
+        [
+          36.76917,
+          37.51433,
+          1.2,
+          1798103910000,
+          7.01
+        ],
+        [
+          33.41217,
+          39.337,
+          0.9,
+          1798103360000,
+          7.0
+        ],
+        [
+          42.6175,
+          37.538,
+          1.6,
+          1798103300000,
+          7.0
+        ],
+        [
+          27.84983,
+          37.16317,
+          1.3,
+          1798100644000,
+          7.06
+        ],
+        [
+          38.815,
+          38.26383,
+          1.6,
+          1798100527000,
+          8.18
+        ],
+        [
+          43.20567,
+          38.67333,
+          1.4,
+          1798100270000,
+          7.0
+        ],
+        [
+          36.18583,
+          37.98933,
+          1.7,
+          1798099978000,
+          13.69
+        ],
+        [
+          28.49567,
+          38.50133,
+          1.1,
+          1798099680000,
+          6.05
+        ],
+        [
+          42.72833,
+          36.89233,
+          1.8,
+          1798099662000,
+          6.5
+        ],
+        [
+          43.71233,
+          39.00417,
+          1.3,
+          1798099438000,
+          6.57
+        ],
+        [
+          31.91017,
+          38.61667,
+          1.6,
+          1798098714000,
+          7.0
+        ],
+        [
+          30.66883,
+          38.7165,
+          1.8,
+          1798097786000,
+          7.03
+        ],
+        [
+          29.73167,
+          35.78967,
+          2.3,
+          1798097673000,
+          29.3
+        ],
+        [
+          36.54067,
+          37.739,
+          2.5,
+          1798096426000,
+          7.1
+        ],
+        [
+          43.70933,
+          38.92767,
+          1.3,
+          1798096144000,
+          7.0
+        ],
+        [
+          43.68267,
+          38.9245,
+          1.4,
+          1798095832000,
+          7.07
+        ],
+        [
+          37.39583,
+          38.84917,
+          1.4,
+          1798095748000,
+          7.0
+        ],
+        [
+          38.8095,
+          38.23767,
+          1.7,
+          1798094710000,
+          7.0
+        ],
+        [
+          43.7125,
+          39.00117,
+          2.2,
+          1798094123000,
+          15.05
+        ],
+        [
+          43.75283,
+          38.91317,
+          2.5,
+          1798093384000,
+          11.71
+        ],
+        [
+          43.70933,
+          39.01217,
+          1.8,
+          1798092759000,
+          6.78
+        ],
+        [
+          43.69617,
+          39.01717,
+          1.5,
+          1798092191000,
+          6.53
+        ],
+        [
+          43.68433,
+          39.03883,
+          1.9,
+          1798092156000,
+          11.99
+        ],
+        [
+          38.77383,
+          38.27767,
+          1.4,
+          1798089907000,
+          7.0
+        ],
+        [
+          28.332,
+          40.0615,
+          1.2,
+          1798089170000,
+          7.02
+        ],
+        [
+          28.32983,
+          40.062,
+          1.2,
+          1798089170000,
+          7.12
+        ],
+        [
+          38.52317,
+          38.13267,
+          1.6,
+          1798088000000,
+          7.0
+        ],
+        [
+          37.84317,
+          38.86133,
+          1.4,
+          1798086303000,
+          9.11
+        ],
+        [
+          43.74367,
+          39.02233,
+          1.4,
+          1798086056000,
+          7.0
+        ],
+        [
+          28.97417,
+          39.245,
+          1.4,
+          1798085489000,
+          12.77
+        ],
+        [
+          30.31167,
+          38.3355,
+          1.0,
+          1798085319000,
+          7.0
+        ],
+        [
+          31.67283,
+          40.82967,
+          1.2,
+          1798085230000,
+          12.14
+        ],
+        [
+          43.7045,
+          38.98617,
+          1.3,
+          1798085040000,
+          6.97
+        ],
+        [
+          43.46333,
+          37.2495,
+          1.0,
+          1798085029000,
+          7.0
+        ],
+        [
+          26.75767,
+          37.53317,
+          2.2,
+          1798083696000,
+          10.96
+        ],
+        [
+          43.72483,
+          38.922,
+          1.7,
+          1798083073000,
+          8.73
+        ],
+        [
+          39.06167,
+          38.34467,
+          1.0,
+          1798082862000,
+          7.0
+        ],
+        [
+          43.73833,
+          38.96267,
+          1.7,
+          1798081747000,
+          7.24
+        ],
+        [
+          28.95233,
+          39.26017,
+          1.5,
+          1798081003000,
+          9.17
+        ],
+        [
+          38.58783,
+          38.238,
+          0.7,
+          1798080874000,
+          7.06
+        ],
+        [
+          43.71067,
+          38.97467,
+          2.8,
+          1798079590000,
+          15.48
+        ],
+        [
+          28.77967,
+          37.95317,
+          1.2,
+          1798079466000,
+          6.93
+        ],
+        [
+          39.1155,
+          39.42667,
+          1.5,
+          1798078967000,
+          6.98
+        ],
+        [
+          26.96133,
+          37.8725,
+          1.7,
+          1798078956000,
+          6.97
+        ],
+        [
+          43.69483,
+          38.931,
+          1.6,
+          1798078301000,
+          15.81
+        ],
+        [
+          43.71333,
+          38.98067,
+          2.2,
+          1798077730000,
+          13.85
+        ],
+        [
+          29.10467,
+          37.0195,
+          1.4,
+          1798077421000,
+          7.0
+        ],
+        [
+          43.72133,
+          38.96883,
+          3.1,
+          1798077341000,
+          7.0
+        ],
+        [
+          29.31417,
+          37.29367,
+          1.0,
+          1798076916000,
+          7.0
+        ],
+        [
+          43.6865,
+          38.98183,
+          1.0,
+          1798073890000,
+          11.52
+        ],
+        [
+          36.66167,
+          37.82717,
+          1.5,
+          1798073754000,
+          6.66
+        ],
+        [
+          38.622,
+          38.2165,
+          1.1,
+          1798073003000,
+          6.94
+        ],
+        [
+          38.466,
+          38.10467,
+          1.0,
+          1798072938000,
+          6.89
+        ],
+        [
+          36.64767,
+          37.75533,
+          1.5,
+          1798072055000,
+          8.39
+        ],
+        [
+          43.68467,
+          38.94333,
+          1.5,
+          1798071950000,
+          10.58
+        ],
+        [
+          36.42417,
+          37.65017,
+          1.8,
+          1798071756000,
+          6.61
+        ],
+        [
+          34.39717,
+          40.83767,
+          1.2,
+          1798071206000,
+          6.48
+        ],
+        [
+          43.69667,
+          38.93167,
+          1.1,
+          1798070807000,
+          10.95
+        ],
+        [
+          43.73267,
+          38.93633,
+          2.6,
+          1798070343000,
+          11.32
+        ],
+        [
+          43.6995,
+          38.9885,
+          1.2,
+          1798068458000,
+          12.82
+        ],
+        [
+          31.64833,
+          40.82283,
+          2.0,
+          1798068010000,
+          11.35
+        ],
+        [
+          43.719,
+          38.98367,
+          1.3,
+          1798067819000,
+          13.66
+        ],
+        [
+          43.70783,
+          39.01417,
+          0.8,
+          1798067070000,
+          10.63
+        ],
+        [
+          43.712,
+          38.99533,
+          1.2,
+          1798066133000,
+          8.69
+        ],
+        [
+          43.72067,
+          38.99817,
+          0.8,
+          1798066024000,
+          6.96
+        ],
+        [
+          43.73617,
+          38.90717,
+          1.8,
+          1798065836000,
+          11.43
+        ],
+        [
+          43.69983,
+          38.96683,
+          1.7,
+          1798065746000,
+          13.55
+        ],
+        [
+          38.6215,
+          38.21733,
+          1.4,
+          1798065691000,
+          6.95
+        ],
+        [
+          41.75333,
+          38.19317,
+          1.4,
+          1798065310000,
+          6.99
+        ],
+        [
+          43.681,
+          38.92917,
+          2.4,
+          1798063517000,
+          13.22
+        ],
+        [
+          43.72217,
+          38.91067,
+          2.9,
+          1798063409000,
+          15.47
+        ],
+        [
+          38.62567,
+          38.21183,
+          2.8,
+          1798063364000,
+          13.57
+        ],
+        [
+          43.7055,
+          39.02817,
+          2.9,
+          1798063313000,
+          15.21
+        ],
+        [
+          43.6505,
+          38.96017,
+          1.1,
+          1798061745000,
+          7.06
+        ],
+        [
+          43.71333,
+          38.98483,
+          0.8,
+          1798061584000,
+          6.96
+        ],
+        [
+          26.50583,
+          39.01817,
+          2.0,
+          1798060409000,
+          6.98
+        ],
+        [
+          43.728,
+          38.983,
+          1.5,
+          1798059939000,
+          13.51
+        ],
+        [
+          43.6845,
+          38.97233,
+          1.0,
+          1798059840000,
+          15.0
+        ],
+        [
+          43.6775,
+          38.978,
+          1.3,
+          1798058643000,
+          14.12
+        ],
+        [
+          43.70767,
+          38.95133,
+          3.1,
+          1798058494000,
+          12.53
+        ],
+        [
+          36.57333,
+          36.9495,
+          1.8,
+          1798058473000,
+          7.0
+        ],
+        [
+          43.71367,
+          38.94133,
+          1.0,
+          1798058259000,
+          7.0
+        ],
+        [
+          43.74633,
+          38.92067,
+          1.2,
+          1798056533000,
+          11.19
+        ],
+        [
+          26.9035,
+          42.60533,
+          1.1,
+          1798056335000,
+          7.04
+        ],
+        [
+          43.72167,
+          38.90683,
+          1.4,
+          1798056123000,
+          8.21
+        ],
+        [
+          38.75133,
+          38.30067,
+          1.2,
+          1798056043000,
+          7.0
+        ],
+        [
+          43.73067,
+          38.90483,
+          2.1,
+          1798055574000,
+          9.01
+        ],
+        [
+          28.131,
+          36.77467,
+          3.0,
+          1798054839000,
+          68.0
+        ],
+        [
+          31.83233,
+          40.15617,
+          2.4,
+          1798054223000,
+          8.58
+        ],
+        [
+          43.709,
+          38.923,
+          2.0,
+          1798052216000,
+          10.92
+        ],
+        [
+          28.1365,
+          39.19633,
+          1.0,
+          1798052176000,
+          7.9
+        ],
+        [
+          36.856,
+          39.022,
+          1.0,
+          1798051745000,
+          7.0
+        ],
+        [
+          31.6845,
+          40.8355,
+          0.7,
+          1798051533000,
+          11.06
+        ],
+        [
+          36.86333,
+          37.25267,
+          1.1,
+          1798050107000,
+          10.09
+        ],
+        [
+          36.83617,
+          37.26,
+          1.6,
+          1798049122000,
+          8.39
+        ],
+        [
+          39.93567,
+          38.48333,
+          0.9,
+          1798047932000,
+          7.0
+        ],
+        [
+          42.58167,
+          37.29567,
+          1.1,
+          1798047579000,
+          7.19
+        ],
+        [
+          43.70717,
+          38.95267,
+          1.3,
+          1798046801000,
+          16.25
+        ],
+        [
+          28.28917,
+          39.23267,
+          2.4,
+          1798046535000,
+          7.0
+        ],
+        [
+          43.71083,
+          39.05883,
+          1.4,
+          1798046350000,
+          6.96
+        ],
+        [
+          28.13083,
+          39.20833,
+          1.2,
+          1798045658000,
+          8.81
+        ],
+        [
+          41.898,
+          37.63067,
+          1.5,
+          1798045584000,
+          6.69
+        ],
+        [
+          39.67833,
+          39.98667,
+          1.4,
+          1798045152000,
+          6.94
+        ],
+        [
+          43.68717,
+          38.99133,
+          1.3,
+          1798044795000,
+          7.0
+        ],
+        [
+          43.72117,
+          38.98383,
+          1.7,
+          1798044203000,
+          7.18
+        ],
+        [
+          37.2725,
+          38.63517,
+          1.5,
+          1798044179000,
+          10.88
+        ],
+        [
+          43.7355,
+          38.98617,
+          1.6,
+          1798043637000,
+          7.11
+        ],
+        [
+          43.70317,
+          38.97133,
+          2.3,
+          1798042592000,
+          7.04
+        ],
+        [
+          29.73833,
+          36.43533,
+          1.4,
+          1798040559000,
+          7.0
+        ],
+        [
+          43.8295,
+          38.90883,
+          1.9,
+          1798040335000,
+          7.52
+        ],
+        [
+          43.74033,
+          38.95667,
+          2.0,
+          1798040254000,
+          9.36
+        ],
+        [
+          28.168,
+          39.17417,
+          1.1,
+          1798039936000,
+          6.49
+        ],
+        [
+          28.08417,
+          39.22683,
+          1.0,
+          1798039904000,
+          7.7
+        ],
+        [
+          27.82,
+          39.22367,
+          1.0,
+          1798038404000,
+          6.94
+        ],
+        [
+          43.70333,
+          38.95117,
+          1.1,
+          1798037975000,
+          6.96
+        ],
+        [
+          27.35317,
+          40.73717,
+          1.5,
+          1798037842000,
+          7.12
+        ],
+        [
+          43.6435,
+          39.0365,
+          1.2,
+          1798037806000,
+          6.76
+        ],
+        [
+          27.80583,
+          39.21833,
+          1.6,
+          1798037735000,
+          6.95
+        ],
+        [
+          31.676,
+          40.82333,
+          1.7,
+          1798037536000,
+          13.76
+        ],
+        [
+          43.73117,
+          38.97133,
+          1.8,
+          1798033557000,
+          7.09
+        ],
+        [
+          36.22983,
+          37.83783,
+          1.5,
+          1798032501000,
+          7.0
+        ],
+        [
+          38.84267,
+          36.43067,
+          2.0,
+          1798031572000,
+          7.06
+        ],
+        [
+          27.886,
+          38.36283,
+          1.3,
+          1798031057000,
+          7.0
+        ],
+        [
+          43.63733,
+          38.93433,
+          1.3,
+          1798031031000,
+          16.64
+        ],
+        [
+          43.69133,
+          38.98883,
+          1.5,
+          1798030049000,
+          7.06
+        ],
+        [
+          38.45683,
+          36.58883,
+          1.9,
+          1798029442000,
+          7.0
+        ],
+        [
+          28.96767,
+          39.24467,
+          1.6,
+          1798028502000,
+          15.37
+        ],
+        [
+          27.7755,
+          39.18667,
+          1.2,
+          1798026829000,
+          7.0
+        ],
+        [
+          28.11017,
+          36.7485,
+          1.7,
+          1798025860000,
+          12.19
+        ],
+        [
+          25.15767,
+          39.52917,
+          1.7,
+          1798025752000,
+          8.51
+        ],
+        [
+          31.8045,
+          40.883,
+          1.7,
+          1798025399000,
+          7.0
+        ],
+        [
+          39.2915,
+          38.472,
+          1.0,
+          1798024790000,
+          7.0
+        ],
+        [
+          39.12517,
+          39.42367,
+          1.7,
+          1798024729000,
+          8.57
+        ],
+        [
+          26.4905,
+          39.06283,
+          1.4,
+          1798024421000,
+          7.16
+        ],
+        [
+          33.39633,
+          39.83133,
+          1.2,
+          1798023400000,
+          7.11
+        ],
+        [
+          27.70683,
+          41.6865,
+          1.0,
+          1798023182000,
+          7.0
+        ],
+        [
+          43.68,
+          38.927,
+          1.0,
+          1798023030000,
+          6.96
+        ],
+        [
+          43.67733,
+          38.93333,
+          1.5,
+          1798022864000,
+          11.63
+        ],
+        [
+          28.63167,
+          41.55783,
+          1.5,
+          1798022507000,
+          7.0
+        ],
+        [
+          43.71483,
+          38.971,
+          1.6,
+          1798022263000,
+          11.77
+        ],
+        [
+          43.7125,
+          38.96433,
+          1.4,
+          1798021697000,
+          14.05
+        ],
+        [
+          42.15067,
+          40.31833,
+          2.2,
+          1798021532000,
+          7.0
+        ],
+        [
+          32.19217,
+          41.43967,
+          1.2,
+          1798021107000,
+          6.97
+        ],
+        [
+          26.27983,
+          39.862,
+          1.1,
+          1798020816000,
+          7.0
+        ],
+        [
+          28.15333,
+          39.508,
+          1.4,
+          1798019645000,
+          7.0
+        ],
+        [
+          28.82317,
+          36.95367,
+          1.3,
+          1798018944000,
+          7.0
+        ],
+        [
+          27.66333,
+          36.8885,
+          2.5,
+          1798017753000,
+          7.0
+        ],
+        [
+          28.2225,
+          36.9865,
+          2.4,
+          1798017711000,
+          7.0
+        ],
+        [
+          43.66967,
+          38.9545,
+          1.6,
+          1798017580000,
+          14.67
+        ],
+        [
+          27.6585,
+          36.9005,
+          1.6,
+          1798016986000,
+          7.0
+        ],
+        [
+          43.68667,
+          38.911,
+          1.3,
+          1798016076000,
+          6.84
+        ],
+        [
+          43.68833,
+          38.95033,
+          1.5,
+          1798015829000,
+          7.0
+        ],
+        [
+          34.729,
+          38.70433,
+          1.2,
+          1798015622000,
+          7.0
+        ],
+        [
+          43.69267,
+          39.00067,
+          1.4,
+          1798015385000,
+          7.04
+        ],
+        [
+          43.692,
+          38.95617,
+          1.6,
+          1798015083000,
+          7.0
+        ],
+        [
+          38.79917,
+          38.27583,
+          2.7,
+          1798015072000,
+          12.29
+        ],
+        [
+          27.79033,
+          39.20817,
+          1.4,
+          1798014567000,
+          7.53
+        ],
+        [
+          27.6405,
+          36.9055,
+          1.4,
+          1798013869000,
+          7.0
+        ],
+        [
+          36.5485,
+          37.7485,
+          1.7,
+          1798013807000,
+          7.02
+        ],
+        [
+          39.173,
+          38.45367,
+          1.0,
+          1798012270000,
+          7.0
+        ],
+        [
+          43.7145,
+          38.95433,
+          1.4,
+          1798012059000,
+          13.05
+        ],
+        [
+          43.674,
+          38.95283,
+          1.3,
+          1798011608000,
+          7.0
+        ],
+        [
+          31.82383,
+          40.13167,
+          2.2,
+          1798010487000,
+          7.0
+        ],
+        [
+          31.41267,
+          38.87117,
+          1.8,
+          1798010468000,
+          8.96
+        ],
+        [
+          36.185,
+          37.79367,
+          1.9,
+          1798010304000,
+          7.0
+        ],
+        [
+          28.83033,
+          36.33467,
+          1.6,
+          1798009453000,
+          18.9
+        ],
+        [
+          32.76433,
+          38.087,
+          1.1,
+          1798008847000,
+          7.0
+        ],
+        [
+          43.722,
+          38.9445,
+          1.5,
+          1798008163000,
+          11.09
+        ],
+        [
+          43.69367,
+          38.95567,
+          1.4,
+          1798007886000,
+          7.0
+        ],
+        [
+          26.483,
+          39.0515,
+          1.8,
+          1798007248000,
+          7.0
+        ],
+        [
+          43.71783,
+          38.93967,
+          2.1,
+          1798006457000,
+          10.9
+        ],
+        [
+          43.9395,
+          41.46833,
+          1.8,
+          1798005953000,
+          7.0
+        ],
+        [
+          26.4835,
+          39.05583,
+          3.3,
+          1798005759000,
+          15.73
+        ],
+        [
+          38.79,
+          38.28833,
+          2.8,
+          1798005035000,
+          12.8
+        ],
+        [
+          43.70833,
+          38.993,
+          2.0,
+          1798004825000,
+          8.2
+        ],
+        [
+          26.48833,
+          39.05767,
+          1.8,
+          1798004206000,
+          14.77
+        ],
+        [
+          26.51633,
+          39.037,
+          1.8,
+          1798003956000,
+          8.4
+        ],
+        [
+          26.45367,
+          39.04917,
+          1.6,
+          1798003898000,
+          7.62
+        ],
+        [
+          36.322,
+          37.97633,
+          1.5,
+          1798002512000,
+          6.98
+        ],
+        [
+          37.869,
+          37.797,
+          1.1,
+          1798002197000,
+          7.06
+        ],
+        [
+          37.87767,
+          38.1085,
+          1.4,
+          1798002028000,
+          4.66
+        ],
+        [
+          36.53533,
+          36.90833,
+          2.3,
+          1798001637000,
+          8.6
+        ],
+        [
+          43.59517,
+          39.07467,
+          1.7,
+          1798001533000,
+          17.77
+        ],
+        [
+          29.80267,
+          37.70467,
+          1.5,
+          1798001403000,
+          6.97
+        ],
+        [
+          26.505,
+          39.04833,
+          1.6,
+          1798001035000,
+          14.19
+        ],
+        [
+          26.49433,
+          39.04817,
+          1.5,
+          1798000593000,
+          7.01
+        ],
+        [
+          26.49933,
+          39.04617,
+          1.4,
+          1798000420000,
+          7.0
+        ],
+        [
+          26.48167,
+          39.0685,
+          1.6,
+          1797998797000,
+          15.17
+        ],
+        [
+          26.446,
+          39.03783,
+          1.4,
+          1797998603000,
+          7.0
+        ],
+        [
+          26.50717,
+          39.04133,
+          2.3,
+          1797997997000,
+          15.66
+        ],
+        [
+          26.47817,
+          39.06283,
+          2.2,
+          1797997899000,
+          7.0
+        ],
+        [
+          26.497,
+          39.04417,
+          4.0,
+          1797997795000,
+          15.81
+        ],
+        [
+          43.6955,
+          39.01317,
+          1.5,
+          1797997720000,
+          7.09
+        ],
+        [
+          40.71283,
+          38.99567,
+          1.5,
+          1797996228000,
+          11.04
+        ],
+        [
+          27.86767,
+          37.10533,
+          1.7,
+          1797995563000,
+          6.98
+        ],
+        [
+          43.69967,
+          38.9665,
+          1.4,
+          1797994039000,
+          14.7
+        ],
+        [
+          43.69517,
+          38.90733,
+          1.6,
+          1797993895000,
+          15.81
+        ],
+        [
+          28.7055,
+          40.8455,
+          1.6,
+          1797993878000,
+          11.72
+        ],
+        [
+          26.8745,
+          39.91567,
+          1.2,
+          1797993863000,
+          7.0
+        ],
+        [
+          43.712,
+          39.00617,
+          2.0,
+          1797993784000,
+          13.92
+        ],
+        [
+          38.7465,
+          38.719,
+          1.0,
+          1797992814000,
+          6.98
+        ],
+        [
+          43.75133,
+          38.99867,
+          1.9,
+          1797992748000,
+          8.61
+        ],
+        [
+          26.1865,
+          39.55417,
+          1.3,
+          1797991532000,
+          7.0
+        ],
+        [
+          26.148,
+          39.55867,
+          1.4,
+          1797991384000,
+          6.63
+        ],
+        [
+          43.67667,
+          38.967,
+          1.2,
+          1797991350000,
+          17.17
+        ],
+        [
+          26.14983,
+          39.51033,
+          1.8,
+          1797991327000,
+          13.7
+        ],
+        [
+          36.63817,
+          37.84433,
+          2.4,
+          1797991293000,
+          11.97
+        ],
+        [
+          43.7155,
+          38.9455,
+          2.2,
+          1797990656000,
+          16.44
+        ],
+        [
+          26.18533,
+          39.5185,
+          1.2,
+          1797990237000,
+          7.0
+        ],
+        [
+          43.70567,
+          38.99583,
+          1.1,
+          1797988790000,
+          6.96
+        ],
+        [
+          43.712,
+          39.01983,
+          1.2,
+          1797988721000,
+          7.0
+        ],
+        [
+          38.543,
+          38.24367,
+          1.5,
+          1797988480000,
+          7.01
+        ],
+        [
+          43.74267,
+          38.97167,
+          1.6,
+          1797988106000,
+          7.28
+        ],
+        [
+          43.70933,
+          38.9545,
+          0.8,
+          1797987503000,
+          7.52
+        ],
+        [
+          43.829,
+          37.23067,
+          1.3,
+          1797987169000,
+          7.0
+        ],
+        [
+          43.72617,
+          38.96667,
+          1.0,
+          1797986254000,
+          7.0
+        ],
+        [
+          43.71267,
+          38.97467,
+          1.0,
+          1797985878000,
+          7.0
+        ],
+        [
+          36.20933,
+          36.2635,
+          1.7,
+          1797985496000,
+          7.0
+        ],
+        [
+          43.673,
+          38.946,
+          1.3,
+          1797985453000,
+          9.31
+        ],
+        [
+          43.67133,
+          38.91933,
+          1.1,
+          1797984651000,
+          7.04
+        ],
+        [
+          43.72667,
+          38.93183,
+          1.4,
+          1797983490000,
+          7.0
+        ],
+        [
+          27.89967,
+          40.99467,
+          1.2,
+          1797982619000,
+          7.08
+        ],
+        [
+          31.69717,
+          40.68333,
+          0.9,
+          1797982231000,
+          7.14
+        ],
+        [
+          43.64833,
+          38.979,
+          1.1,
+          1797982117000,
+          7.0
+        ],
+        [
+          43.7005,
+          38.96083,
+          1.3,
+          1797981014000,
+          7.18
+        ],
+        [
+          27.8575,
+          39.23783,
+          0.8,
+          1797980956000,
+          7.0
+        ],
+        [
+          29.80867,
+          40.18133,
+          1.3,
+          1797980741000,
+          9.06
+        ],
+        [
+          43.69617,
+          38.91883,
+          1.3,
+          1797980717000,
+          7.1
+        ],
+        [
+          43.71317,
+          39.01817,
+          1.1,
+          1797980610000,
+          7.0
+        ],
+        [
+          43.86417,
+          41.412,
+          1.3,
+          1797980577000,
+          5.62
+        ],
+        [
+          43.711,
+          38.96317,
+          1.2,
+          1797980525000,
+          7.31
+        ],
+        [
+          30.8545,
+          39.86467,
+          2.8,
+          1797980152000,
+          6.97
+        ],
+        [
+          43.71183,
+          38.972,
+          1.8,
+          1797979883000,
+          7.1
+        ],
+        [
+          30.77133,
+          38.5165,
+          0.8,
+          1797979217000,
+          7.0
+        ],
+        [
+          43.735,
+          38.92767,
+          1.8,
+          1797979104000,
+          7.0
+        ],
+        [
+          28.40717,
+          39.1225,
+          0.9,
+          1797978706000,
+          7.0
+        ],
+        [
+          29.84783,
+          36.16983,
+          1.5,
+          1797978394000,
+          7.0
+        ],
+        [
+          43.68133,
+          38.96683,
+          1.2,
+          1797978239000,
+          14.0
+        ],
+        [
+          43.74933,
+          38.96,
+          2.1,
+          1797976825000,
+          9.19
+        ],
+        [
+          43.71483,
+          38.97717,
+          1.0,
+          1797976750000,
+          7.58
+        ],
+        [
+          43.68133,
+          38.96933,
+          1.0,
+          1797976564000,
+          6.89
+        ],
+        [
+          33.332,
+          39.11417,
+          0.9,
+          1797975305000,
+          7.0
+        ],
+        [
+          33.29983,
+          39.11817,
+          0.7,
+          1797975081000,
+          7.0
+        ],
+        [
+          43.71167,
+          38.91917,
+          1.5,
+          1797974307000,
+          7.0
+        ],
+        [
+          44.263,
+          41.435,
+          2.3,
+          1797973938000,
+          6.51
+        ],
+        [
+          43.68517,
+          38.98733,
+          0.7,
+          1797973607000,
+          7.51
+        ],
+        [
+          43.72983,
+          38.98083,
+          1.4,
+          1797973425000,
+          7.4
+        ],
+        [
+          43.6815,
+          38.922,
+          1.1,
+          1797972956000,
+          7.0
+        ],
+        [
+          43.70633,
+          38.98283,
+          1.5,
+          1797972686000,
+          14.85
+        ],
+        [
+          35.54733,
+          40.435,
+          1.5,
+          1797971871000,
+          6.99
+        ],
+        [
+          39.2075,
+          38.49033,
+          1.1,
+          1797971663000,
+          7.03
+        ],
+        [
+          43.68017,
+          38.9035,
+          2.0,
+          1797971575000,
+          7.53
+        ],
+        [
+          37.82483,
+          38.82,
+          1.6,
+          1797970993000,
+          7.0
+        ],
+        [
+          43.691,
+          39.012,
+          1.2,
+          1797970138000,
+          9.69
+        ],
+        [
+          43.69283,
+          38.99267,
+          1.3,
+          1797969904000,
+          15.94
+        ],
+        [
+          27.7855,
+          39.19783,
+          1.2,
+          1797969543000,
+          7.0
+        ],
+        [
+          27.78133,
+          39.19983,
+          1.1,
+          1797969444000,
+          7.0
+        ],
+        [
+          31.68433,
+          40.81967,
+          1.0,
+          1797968076000,
+          13.21
+        ],
+        [
+          43.74967,
+          39.00567,
+          2.4,
+          1797967765000,
+          10.81
+        ],
+        [
+          36.19867,
+          37.81217,
+          2.2,
+          1797967136000,
+          6.98
+        ],
+        [
+          43.74217,
+          38.95717,
+          1.5,
+          1797966796000,
+          7.0
+        ],
+        [
+          39.67883,
+          39.95983,
+          1.2,
+          1797966510000,
+          7.0
+        ],
+        [
+          38.76733,
+          38.27483,
+          1.0,
+          1797966237000,
+          7.0
+        ],
+        [
+          38.58533,
+          38.22717,
+          1.0,
+          1797965547000,
+          7.06
+        ],
+        [
+          39.70483,
+          38.56883,
+          2.0,
+          1797963299000,
+          7.0
+        ],
+        [
+          43.73083,
+          38.95667,
+          1.9,
+          1797962860000,
+          13.93
+        ],
+        [
+          39.41667,
+          38.52483,
+          0.8,
+          1797962581000,
+          6.82
+        ],
+        [
+          43.72417,
+          38.98117,
+          1.9,
+          1797961777000,
+          10.4
+        ],
+        [
+          43.72917,
+          38.9095,
+          0.9,
+          1797959919000,
+          7.0
+        ],
+        [
+          43.73867,
+          38.935,
+          1.2,
+          1797958090000,
+          7.0
+        ],
+        [
+          38.60167,
+          39.49267,
+          2.7,
+          1797957945000,
+          6.99
+        ],
+        [
+          43.73133,
+          38.90483,
+          1.5,
+          1797957022000,
+          11.56
+        ],
+        [
+          36.91833,
+          37.13833,
+          1.3,
+          1797956301000,
+          7.0
+        ],
+        [
+          40.57667,
+          39.4565,
+          1.5,
+          1797955283000,
+          7.04
+        ],
+        [
+          43.7225,
+          38.93033,
+          1.3,
+          1797954774000,
+          7.66
+        ],
+        [
+          43.84583,
+          39.31317,
+          1.5,
+          1797953975000,
+          7.0
+        ],
+        [
+          43.676,
+          38.90267,
+          1.3,
+          1797953441000,
+          7.0
+        ],
+        [
+          27.60133,
+          37.85617,
+          1.6,
+          1797953106000,
+          7.0
+        ],
+        [
+          43.7245,
+          39.02183,
+          1.1,
+          1797952946000,
+          7.0
+        ],
+        [
+          31.69833,
+          40.82083,
+          1.5,
+          1797952452000,
+          11.92
+        ],
+        [
+          43.7115,
+          38.99167,
+          1.2,
+          1797950513000,
+          7.0
+        ],
+        [
+          43.70467,
+          38.97767,
+          1.4,
+          1797948584000,
+          9.0
+        ],
+        [
+          30.91917,
+          38.49017,
+          1.1,
+          1797948188000,
+          6.99
+        ],
+        [
+          43.694,
+          38.93467,
+          3.1,
+          1797947649000,
+          12.93
+        ],
+        [
+          33.46867,
+          39.81717,
+          1.0,
+          1797946930000,
+          7.0
+        ],
+        [
+          43.69033,
+          38.933,
+          3.1,
+          1797945472000,
+          16.07
+        ],
+        [
+          43.69283,
+          39.01083,
+          1.4,
+          1797945124000,
+          6.44
+        ],
+        [
+          28.10733,
+          39.501,
+          1.8,
+          1797945084000,
+          7.01
+        ],
+        [
+          43.73833,
+          38.96167,
+          2.0,
+          1797944192000,
+          7.12
+        ],
+        [
+          33.34617,
+          39.8195,
+          0.7,
+          1797944118000,
+          7.0
+        ],
+        [
+          29.11867,
+          38.487,
+          1.0,
+          1797943603000,
+          7.0
+        ],
+        [
+          31.145,
+          39.0385,
+          1.0,
+          1797943395000,
+          6.95
+        ],
+        [
+          34.23683,
+          41.1525,
+          2.1,
+          1797942295000,
+          12.2
+        ],
+        [
+          39.66617,
+          40.11033,
+          1.3,
+          1797940550000,
+          7.01
+        ],
+        [
+          43.645,
+          39.07967,
+          1.6,
+          1797939573000,
+          5.49
+        ],
+        [
+          43.70433,
+          38.9935,
+          2.6,
+          1797938469000,
+          0.02
+        ],
+        [
+          39.29383,
+          38.47067,
+          1.4,
+          1797938116000,
+          7.0
+        ],
+        [
+          43.69117,
+          38.98117,
+          1.2,
+          1797937774000,
+          6.94
+        ],
+        [
+          43.70583,
+          39.03117,
+          1.5,
+          1797937340000,
+          7.0
+        ],
+        [
+          26.7455,
+          37.016,
+          2.6,
+          1797937058000,
+          7.5
+        ],
+        [
+          31.64317,
+          40.87533,
+          0.6,
+          1797937031000,
+          7.34
+        ],
+        [
+          43.70667,
+          38.9465,
+          1.9,
+          1797936370000,
+          7.0
+        ],
+        [
+          30.38883,
+          37.683,
+          1.9,
+          1797934984000,
+          6.96
+        ],
+        [
+          43.71683,
+          39.05983,
+          1.8,
+          1797934660000,
+          9.25
+        ],
+        [
+          43.70417,
+          38.95017,
+          1.8,
+          1797934476000,
+          7.01
+        ],
+        [
+          43.7125,
+          39.01367,
+          1.6,
+          1797934252000,
+          11.99
+        ],
+        [
+          28.50783,
+          38.534,
+          1.1,
+          1797932163000,
+          8.96
+        ],
+        [
+          43.73417,
+          38.92217,
+          2.0,
+          1797931700000,
+          11.13
+        ],
+        [
+          43.73867,
+          39.05567,
+          1.6,
+          1797931519000,
+          7.05
+        ],
+        [
+          43.72,
+          39.03633,
+          2.1,
+          1797931282000,
+          0.06
+        ],
+        [
+          35.294,
+          37.89067,
+          1.0,
+          1797931112000,
+          7.0
+        ],
+        [
+          39.1745,
+          40.30817,
+          1.3,
+          1797930674000,
+          7.0
+        ],
+        [
+          27.02283,
+          37.84417,
+          1.5,
+          1797930400000,
+          7.02
+        ],
+        [
+          34.98667,
+          37.43617,
+          1.1,
+          1797930131000,
+          7.0
+        ],
+        [
+          43.753,
+          38.95483,
+          3.4,
+          1797929896000,
+          7.0
+        ],
+        [
+          29.15533,
+          39.62167,
+          3.1,
+          1797929892000,
+          6.29
+        ],
+        [
+          43.74433,
+          38.96133,
+          1.4,
+          1797929056000,
+          10.73
+        ],
+        [
+          43.70433,
+          38.94433,
+          1.4,
+          1797925361000,
+          11.2
+        ],
+        [
+          43.72583,
+          39.00417,
+          1.0,
+          1797925224000,
+          10.4
+        ],
+        [
+          43.73667,
+          38.92667,
+          1.1,
+          1797924951000,
+          7.0
+        ],
+        [
+          43.55617,
+          38.90183,
+          2.7,
+          1797924489000,
+          13.27
+        ],
+        [
+          43.718,
+          38.963,
+          1.6,
+          1797924277000,
+          10.63
+        ],
+        [
+          28.16433,
+          39.186,
+          1.0,
+          1797923781000,
+          9.76
+        ],
+        [
+          43.689,
+          38.976,
+          2.0,
+          1797923174000,
+          12.73
+        ],
+        [
+          29.79383,
+          37.67517,
+          1.3,
+          1797922822000,
+          5.04
+        ],
+        [
+          28.172,
+          39.169,
+          1.5,
+          1797921535000,
+          7.02
+        ],
+        [
+          43.72483,
+          38.91967,
+          0.8,
+          1797921282000,
+          6.9
+        ],
+        [
+          38.12917,
+          38.18417,
+          1.1,
+          1797920428000,
+          6.98
+        ],
+        [
+          43.71967,
+          39.03917,
+          1.7,
+          1797920160000,
+          0.07
+        ],
+        [
+          28.31883,
+          39.11367,
+          1.2,
+          1797919828000,
+          6.98
+        ],
+        [
+          43.7285,
+          39.02267,
+          1.5,
+          1797919540000,
+          14.16
+        ],
+        [
+          43.727,
+          39.071,
+          2.0,
+          1797919446000,
+          10.77
+        ],
+        [
+          43.67883,
+          39.05733,
+          1.1,
+          1797919386000,
+          7.0
+        ],
+        [
+          35.99617,
+          36.26133,
+          1.5,
+          1797918375000,
+          6.95
+        ],
+        [
+          43.72433,
+          38.92733,
+          1.2,
+          1797918048000,
+          7.0
+        ],
+        [
+          40.6115,
+          39.38467,
+          1.1,
+          1797917154000,
+          6.74
+        ],
+        [
+          43.68933,
+          38.96483,
+          1.2,
+          1797917058000,
+          14.29
+        ],
+        [
+          43.7085,
+          38.92517,
+          1.1,
+          1797916801000,
+          7.0
+        ],
+        [
+          43.71083,
+          38.9405,
+          1.1,
+          1797916575000,
+          7.0
+        ],
+        [
+          43.709,
+          38.97067,
+          1.3,
+          1797916441000,
+          7.17
+        ],
+        [
+          43.675,
+          38.93483,
+          1.2,
+          1797916267000,
+          7.01
+        ],
+        [
+          35.76533,
+          40.08617,
+          1.0,
+          1797915717000,
+          6.95
+        ],
+        [
+          37.63,
+          38.06717,
+          1.2,
+          1797915336000,
+          7.0
+        ],
+        [
+          43.716,
+          38.96667,
+          2.4,
+          1797915259000,
+          15.8
+        ],
+        [
+          43.668,
+          38.96233,
+          1.6,
+          1797914797000,
+          13.28
+        ],
+        [
+          28.9435,
+          39.20717,
+          1.3,
+          1797914616000,
+          14.46
+        ],
+        [
+          43.722,
+          38.95133,
+          1.4,
+          1797914114000,
+          10.16
+        ],
+        [
+          43.7155,
+          38.9895,
+          2.0,
+          1797913093000,
+          8.93
+        ],
+        [
+          38.19183,
+          39.47717,
+          0.8,
+          1797912872000,
+          7.2
+        ],
+        [
+          27.46083,
+          40.7575,
+          1.5,
+          1797912364000,
+          8.98
+        ],
+        [
+          43.69333,
+          39.01,
+          1.2,
+          1797912205000,
+          9.77
+        ],
+        [
+          43.71833,
+          38.95517,
+          1.4,
+          1797912152000,
+          17.51
+        ],
+        [
+          43.70067,
+          38.96617,
+          1.4,
+          1797912108000,
+          13.58
+        ],
+        [
+          43.6885,
+          38.95383,
+          1.2,
+          1797911587000,
+          14.9
+        ],
+        [
+          43.6965,
+          39.03967,
+          1.0,
+          1797911220000,
+          7.0
+        ],
+        [
+          38.83083,
+          38.25967,
+          0.9,
+          1797911035000,
+          6.74
+        ],
+        [
+          40.89617,
+          38.63467,
+          0.8,
+          1797911030000,
+          6.97
+        ],
+        [
+          38.461,
+          38.10167,
+          1.3,
+          1797910913000,
+          5.04
+        ],
+        [
+          43.70267,
+          38.9955,
+          1.4,
+          1797910424000,
+          13.41
+        ],
+        [
+          43.71567,
+          38.9495,
+          1.0,
+          1797910347000,
+          11.94
+        ],
+        [
+          38.46183,
+          38.11083,
+          2.4,
+          1797909818000,
+          8.39
+        ],
+        [
+          43.6875,
+          38.99183,
+          1.3,
+          1797909511000,
+          17.74
+        ],
+        [
+          43.70917,
+          38.98183,
+          0.9,
+          1797909261000,
+          7.0
+        ],
+        [
+          43.72483,
+          38.95167,
+          2.1,
+          1797909170000,
+          14.05
+        ],
+        [
+          43.674,
+          38.9935,
+          2.0,
+          1797908834000,
+          7.0
+        ],
+        [
+          36.54517,
+          37.88983,
+          1.3,
+          1797908753000,
+          7.0
+        ],
+        [
+          43.70867,
+          38.95517,
+          1.9,
+          1797908194000,
+          12.88
+        ],
+        [
+          43.73167,
+          39.05433,
+          1.1,
+          1797908116000,
+          7.94
+        ],
+        [
+          43.72267,
+          39.01933,
+          0.9,
+          1797908024000,
+          7.0
+        ],
+        [
+          36.17767,
+          37.83117,
+          1.6,
+          1797907785000,
+          7.5
+        ],
+        [
+          43.6525,
+          38.97,
+          1.2,
+          1797907674000,
+          15.9
+        ],
+        [
+          43.65067,
+          38.963,
+          1.3,
+          1797907643000,
+          7.06
+        ],
+        [
+          43.69917,
+          38.97817,
+          1.4,
+          1797907348000,
+          11.8
+        ],
+        [
+          31.67317,
+          40.83117,
+          1.4,
+          1797907206000,
+          9.23
+        ],
+        [
+          43.725,
+          38.94333,
+          1.0,
+          1797907098000,
+          11.3
+        ],
+        [
+          29.72017,
+          38.97183,
+          1.2,
+          1797906410000,
+          4.94
+        ],
+        [
+          43.71583,
+          38.961,
+          2.3,
+          1797906125000,
+          7.0
+        ],
+        [
+          43.69867,
+          38.94783,
+          1.7,
+          1797905959000,
+          10.46
+        ],
+        [
+          43.695,
+          38.967,
+          1.2,
+          1797905926000,
+          11.44
+        ],
+        [
+          43.69983,
+          38.8915,
+          0.8,
+          1797905839000,
+          7.0
+        ],
+        [
+          38.44467,
+          38.10317,
+          1.8,
+          1797905520000,
+          7.97
+        ],
+        [
+          38.4615,
+          38.10583,
+          2.2,
+          1797905256000,
+          10.12
+        ],
+        [
+          43.731,
+          38.99017,
+          2.4,
+          1797905244000,
+          9.25
+        ],
+        [
+          43.733,
+          38.96217,
+          1.1,
+          1797904688000,
+          9.92
+        ],
+        [
+          43.7235,
+          39.02633,
+          0.8,
+          1797904364000,
+          7.0
+        ],
+        [
+          43.7045,
+          38.95467,
+          1.5,
+          1797904123000,
+          10.67
+        ],
+        [
+          39.94533,
+          39.47217,
+          0.8,
+          1797904108000,
+          6.98
+        ],
+        [
+          43.69467,
+          38.97667,
+          1.0,
+          1797904083000,
+          11.62
+        ],
+        [
+          37.82717,
+          38.1755,
+          1.7,
+          1797903770000,
+          8.32
+        ],
+        [
+          43.70333,
+          38.95517,
+          0.9,
+          1797903077000,
+          11.65
+        ],
+        [
+          44.42833,
+          38.5585,
+          2.2,
+          1797902874000,
+          6.84
+        ],
+        [
+          43.75283,
+          38.93267,
+          1.4,
+          1797902839000,
+          9.29
+        ],
+        [
+          34.22917,
+          36.73583,
+          0.9,
+          1797902709000,
+          6.79
+        ],
+        [
+          38.56817,
+          38.22017,
+          1.1,
+          1797902577000,
+          12.93
+        ],
+        [
+          43.7095,
+          38.98833,
+          1.3,
+          1797902023000,
+          8.35
+        ],
+        [
+          43.726,
+          38.959,
+          2.3,
+          1797901742000,
+          7.01
+        ],
+        [
+          43.71667,
+          38.938,
+          1.9,
+          1797901390000,
+          9.32
+        ],
+        [
+          43.69533,
+          38.95717,
+          2.1,
+          1797901211000,
+          7.05
+        ],
+        [
+          31.82483,
+          40.17283,
+          2.3,
+          1797900955000,
+          7.06
+        ],
+        [
+          43.744,
+          38.97767,
+          1.3,
+          1797900388000,
+          7.23
+        ],
+        [
+          43.695,
+          38.93033,
+          1.9,
+          1797899981000,
+          6.98
+        ],
+        [
+          26.42,
+          39.63483,
+          2.6,
+          1797899954000,
+          7.4
+        ],
+        [
+          43.73617,
+          38.95333,
+          1.9,
+          1797899931000,
+          7.0
+        ],
+        [
+          43.71567,
+          38.94817,
+          1.0,
+          1797899749000,
+          7.0
+        ],
+        [
+          43.6805,
+          38.94433,
+          1.1,
+          1797899649000,
+          7.04
+        ],
+        [
+          36.53483,
+          37.85617,
+          2.2,
+          1797899238000,
+          6.92
+        ],
+        [
+          43.70683,
+          38.9615,
+          1.6,
+          1797899166000,
+          7.0
+        ],
+        [
+          43.72617,
+          38.95767,
+          1.7,
+          1797898776000,
+          7.0
+        ],
+        [
+          43.72483,
+          38.9495,
+          2.3,
+          1797897571000,
+          7.0
+        ],
+        [
+          43.74133,
+          38.94833,
+          1.3,
+          1797897476000,
+          7.0
+        ],
+        [
+          43.71867,
+          38.977,
+          2.0,
+          1797893801000,
+          4.51
+        ],
+        [
+          40.62667,
+          39.40267,
+          2.3,
+          1797893403000,
+          7.0
+        ],
+        [
+          43.669,
+          38.9745,
+          1.8,
+          1797892731000,
+          10.26
+        ],
+        [
+          43.679,
+          38.93717,
+          1.5,
+          1797892633000,
+          6.98
+        ],
+        [
+          43.70983,
+          38.9315,
+          1.3,
+          1797892219000,
+          7.14
+        ],
+        [
+          43.7505,
+          38.93767,
+          1.3,
+          1797891171000,
+          7.79
+        ],
+        [
+          43.68067,
+          38.926,
+          1.1,
+          1797890263000,
+          7.09
+        ],
+        [
+          43.71283,
+          38.94867,
+          1.3,
+          1797889848000,
+          7.0
+        ],
+        [
+          43.69017,
+          38.978,
+          1.5,
+          1797889081000,
+          7.91
+        ],
+        [
+          43.72867,
+          38.91683,
+          1.6,
+          1797888588000,
+          6.96
+        ],
+        [
+          43.68783,
+          38.98883,
+          1.3,
+          1797888453000,
+          7.91
+        ],
+        [
+          43.75817,
+          38.9525,
+          1.8,
+          1797888231000,
+          7.01
+        ],
+        [
+          43.67483,
+          38.94917,
+          1.8,
+          1797888059000,
+          7.14
+        ],
+        [
+          43.8515,
+          37.2395,
+          2.2,
+          1797887107000,
+          9.28
+        ],
+        [
+          30.59883,
+          37.5,
+          2.4,
+          1797886927000,
+          11.2
+        ],
+        [
+          28.194,
+          36.95383,
+          1.4,
+          1797886712000,
+          7.0
+        ],
+        [
+          43.726,
+          38.95917,
+          1.2,
+          1797886587000,
+          9.48
+        ],
+        [
+          43.68217,
+          38.976,
+          1.0,
+          1797886428000,
+          13.11
+        ],
+        [
+          25.82783,
+          36.75083,
+          2.7,
+          1797886286000,
+          7.0
+        ],
+        [
+          43.71183,
+          38.99933,
+          1.0,
+          1797886134000,
+          7.0
+        ],
+        [
+          42.813,
+          38.06167,
+          1.7,
+          1797886059000,
+          15.17
+        ],
+        [
+          27.4935,
+          40.68633,
+          1.2,
+          1797885979000,
+          7.15
+        ],
+        [
+          43.72283,
+          38.984,
+          3.3,
+          1797885477000,
+          10.5
+        ],
+        [
+          43.679,
+          38.99067,
+          1.1,
+          1797885091000,
+          12.55
+        ],
+        [
+          36.17967,
+          37.792,
+          2.3,
+          1797884742000,
+          6.02
+        ],
+        [
+          37.23283,
+          38.107,
+          1.3,
+          1797884702000,
+          7.0
+        ],
+        [
+          27.85,
+          39.2125,
+          2.6,
+          1797884535000,
+          9.86
+        ],
+        [
+          43.71683,
+          38.9295,
+          1.3,
+          1797884490000,
+          9.24
+        ],
+        [
+          43.72,
+          38.96533,
+          1.0,
+          1797884219000,
+          7.0
+        ],
+        [
+          43.67,
+          38.99483,
+          0.9,
+          1797883854000,
+          17.93
+        ],
+        [
+          38.45117,
+          38.20233,
+          0.8,
+          1797883008000,
+          7.0
+        ],
+        [
+          43.71333,
+          38.96167,
+          1.3,
+          1797882820000,
+          13.62
+        ],
+        [
+          43.71867,
+          39.00633,
+          1.1,
+          1797882706000,
+          11.4
+        ],
+        [
+          31.68767,
+          40.8355,
+          1.6,
+          1797882617000,
+          11.46
+        ],
+        [
+          43.706,
+          38.93467,
+          1.2,
+          1797882614000,
+          7.0
+        ],
+        [
+          43.70233,
+          39.00983,
+          1.0,
+          1797882587000,
+          13.87
+        ],
+        [
+          43.71867,
+          38.98183,
+          1.4,
+          1797882215000,
+          10.67
+        ],
+        [
+          43.70833,
+          38.95767,
+          1.0,
+          1797882187000,
+          6.97
+        ],
+        [
+          43.69833,
+          38.99233,
+          2.2,
+          1797882063000,
+          7.0
+        ],
+        [
+          43.67367,
+          38.9365,
+          1.1,
+          1797881679000,
+          16.58
+        ],
+        [
+          36.54183,
+          38.756,
+          2.1,
+          1797881465000,
+          17.51
+        ],
+        [
+          41.56383,
+          37.91517,
+          1.1,
+          1797881134000,
+          6.83
+        ],
+        [
+          43.67117,
+          38.978,
+          1.2,
+          1797881129000,
+          12.52
+        ],
+        [
+          28.10433,
+          37.02233,
+          1.4,
+          1797880824000,
+          7.0
+        ],
+        [
+          41.90583,
+          39.7765,
+          2.9,
+          1797880765000,
+          10.24
+        ],
+        [
+          43.7245,
+          38.9595,
+          1.5,
+          1797880761000,
+          7.0
+        ],
+        [
+          27.54517,
+          39.93617,
+          1.1,
+          1797880638000,
+          7.05
+        ],
+        [
+          43.721,
+          38.99,
+          1.0,
+          1797880592000,
+          7.13
+        ],
+        [
+          43.71517,
+          38.944,
+          1.4,
+          1797880006000,
+          7.35
+        ],
+        [
+          43.72817,
+          38.97233,
+          1.1,
+          1797879821000,
+          12.85
+        ],
+        [
+          43.70883,
+          38.94267,
+          2.5,
+          1797879442000,
+          8.78
+        ],
+        [
+          43.72617,
+          38.9285,
+          2.0,
+          1797879274000,
+          7.04
+        ],
+        [
+          37.38567,
+          38.321,
+          1.5,
+          1797878722000,
+          7.2
+        ],
+        [
+          26.173,
+          35.25233,
+          2.9,
+          1797877955000,
+          6.46
+        ],
+        [
+          43.708,
+          38.9595,
+          2.4,
+          1797877447000,
+          8.97
+        ],
+        [
+          43.7245,
+          38.96083,
+          2.5,
+          1797876428000,
+          7.03
+        ],
+        [
+          43.72983,
+          38.96217,
+          1.7,
+          1797876302000,
+          7.04
+        ],
+        [
+          43.72383,
+          38.95267,
+          1.5,
+          1797876252000,
+          11.81
+        ],
+        [
+          38.94433,
+          38.395,
+          1.2,
+          1797875839000,
+          7.0
+        ],
+        [
+          29.49217,
+          37.744,
+          1.5,
+          1797875769000,
+          9.87
+        ],
+        [
+          43.75617,
+          38.93767,
+          1.9,
+          1797875570000,
+          6.93
+        ],
+        [
+          28.20517,
+          39.137,
+          1.2,
+          1797875459000,
+          6.99
+        ],
+        [
+          27.61767,
+          38.58983,
+          2.4,
+          1797874264000,
+          6.48
+        ],
+        [
+          35.62433,
+          37.55933,
+          1.4,
+          1797873900000,
+          6.52
+        ],
+        [
+          43.69633,
+          39.01283,
+          1.9,
+          1797873149000,
+          7.74
+        ],
+        [
+          38.62983,
+          40.02367,
+          1.2,
+          1797872380000,
+          6.99
+        ],
+        [
+          43.74983,
+          39.05667,
+          1.0,
+          1797871900000,
+          7.0
+        ],
+        [
+          43.68933,
+          38.967,
+          1.8,
+          1797871634000,
+          15.65
+        ],
+        [
+          43.70867,
+          38.97767,
+          1.0,
+          1797871354000,
+          7.78
+        ],
+        [
+          43.7285,
+          38.947,
+          1.2,
+          1797871317000,
+          10.44
+        ],
+        [
+          28.1815,
+          39.163,
+          1.5,
+          1797871314000,
+          6.99
+        ],
+        [
+          36.693,
+          37.30567,
+          1.2,
+          1797870964000,
+          7.0
+        ],
+        [
+          39.62867,
+          38.6295,
+          1.2,
+          1797870611000,
+          7.0
+        ],
+        [
+          43.72333,
+          38.95317,
+          1.1,
+          1797870403000,
+          7.0
+        ],
+        [
+          43.72967,
+          38.99367,
+          1.0,
+          1797870228000,
+          10.13
+        ],
+        [
+          43.71667,
+          38.91483,
+          0.8,
+          1797870142000,
+          7.0
+        ],
+        [
+          41.1315,
+          39.28933,
+          1.0,
+          1797869913000,
+          6.98
+        ],
+        [
+          38.43317,
+          38.098,
+          0.7,
+          1797869490000,
+          7.0
+        ],
+        [
+          43.70283,
+          38.98517,
+          1.0,
+          1797869479000,
+          12.94
+        ],
+        [
+          43.71333,
+          38.9755,
+          1.3,
+          1797869358000,
+          7.11
+        ],
+        [
+          43.72583,
+          38.95967,
+          1.0,
+          1797869219000,
+          7.15
+        ],
+        [
+          43.73233,
+          38.93883,
+          1.4,
+          1797868950000,
+          7.0
+        ],
+        [
+          41.55917,
+          37.93167,
+          2.3,
+          1797868915000,
+          7.74
+        ],
+        [
+          43.76033,
+          38.968,
+          2.0,
+          1797868154000,
+          7.55
+        ],
+        [
+          39.37567,
+          38.48717,
+          0.9,
+          1797866418000,
+          6.63
+        ],
+        [
+          43.697,
+          38.99,
+          2.0,
+          1797866092000,
+          7.0
+        ],
+        [
+          43.68117,
+          38.96817,
+          3.9,
+          1797865803000,
+          7.0
+        ],
+        [
+          31.54283,
+          39.50567,
+          1.1,
+          1797865534000,
+          5.09
+        ],
+        [
+          31.6935,
+          40.83167,
+          1.5,
+          1797864989000,
+          12.15
+        ],
+        [
+          43.72567,
+          38.9545,
+          2.0,
+          1797864408000,
+          7.08
+        ],
+        [
+          43.74217,
+          38.96867,
+          1.3,
+          1797864190000,
+          7.0
+        ],
+        [
+          43.70967,
+          38.98683,
+          1.5,
+          1797864052000,
+          7.0
+        ],
+        [
+          43.72817,
+          38.951,
+          1.1,
+          1797863526000,
+          7.0
+        ],
+        [
+          39.6065,
+          38.48417,
+          1.8,
+          1797863153000,
+          8.46
+        ],
+        [
+          43.7545,
+          38.94217,
+          1.0,
+          1797862989000,
+          7.0
+        ],
+        [
+          43.69417,
+          38.96733,
+          1.4,
+          1797862756000,
+          13.83
+        ],
+        [
+          43.69433,
+          39.04417,
+          1.3,
+          1797862577000,
+          7.0
+        ],
+        [
+          43.69817,
+          38.98483,
+          1.6,
+          1797862446000,
+          13.98
+        ],
+        [
+          43.72283,
+          38.989,
+          1.5,
+          1797862307000,
+          7.19
+        ],
+        [
+          43.70117,
+          38.962,
+          1.3,
+          1797862203000,
+          9.45
+        ],
+        [
+          43.72983,
+          38.96917,
+          1.4,
+          1797862045000,
+          12.11
+        ],
+        [
+          43.71717,
+          38.96783,
+          1.8,
+          1797861975000,
+          10.82
+        ],
+        [
+          43.69933,
+          39.0015,
+          1.3,
+          1797861790000,
+          6.93
+        ],
+        [
+          43.73783,
+          38.95467,
+          2.4,
+          1797861480000,
+          12.15
+        ],
+        [
+          43.71083,
+          39.0105,
+          2.2,
+          1797861078000,
+          13.63
+        ],
+        [
+          43.743,
+          38.93483,
+          2.1,
+          1797860948000,
+          9.41
+        ],
+        [
+          43.722,
+          38.93367,
+          1.6,
+          1797860917000,
+          8.15
+        ],
+        [
+          43.708,
+          38.98267,
+          1.6,
+          1797860583000,
+          7.09
+        ],
+        [
+          43.728,
+          39.01133,
+          2.2,
+          1797860399000,
+          14.13
+        ],
+        [
+          43.73767,
+          38.94867,
+          2.1,
+          1797860364000,
+          7.92
+        ],
+        [
+          38.67767,
+          40.05633,
+          1.2,
+          1797860308000,
+          7.51
+        ],
+        [
+          43.72,
+          38.98133,
+          2.5,
+          1797859988000,
+          13.04
+        ],
+        [
+          43.6865,
+          39.04433,
+          1.4,
+          1797859620000,
+          6.76
+        ],
+        [
+          43.6995,
+          39.0275,
+          1.6,
+          1797859137000,
+          6.6
+        ],
+        [
+          43.74633,
+          38.943,
+          1.6,
+          1797859034000,
+          8.24
+        ],
+        [
+          43.695,
+          39.01133,
+          2.3,
+          1797858707000,
+          12.48
+        ],
+        [
+          43.738,
+          38.95517,
+          1.4,
+          1797858582000,
+          7.0
+        ],
+        [
+          43.74017,
+          38.9595,
+          1.7,
+          1797858234000,
+          11.14
+        ],
+        [
+          43.68817,
+          39.03483,
+          1.6,
+          1797858162000,
+          13.54
+        ],
+        [
+          43.7325,
+          38.99183,
+          2.2,
+          1797858062000,
+          8.2
+        ],
+        [
+          43.703,
+          38.9745,
+          1.6,
+          1797857929000,
+          18.2
+        ],
+        [
+          43.687,
+          38.97117,
+          1.7,
+          1797857763000,
+          16.75
+        ],
+        [
+          43.70383,
+          38.9705,
+          1.6,
+          1797857513000,
+          9.67
+        ],
+        [
+          43.71633,
+          38.964,
+          1.7,
+          1797857430000,
+          7.17
+        ],
+        [
+          43.68833,
+          39.00333,
+          2.2,
+          1797857258000,
+          12.49
+        ],
+        [
+          43.769,
+          38.96583,
+          2.1,
+          1797857214000,
+          7.15
+        ],
+        [
+          43.7555,
+          38.94183,
+          2.4,
+          1797857182000,
+          8.26
+        ],
+        [
+          43.696,
+          38.9755,
+          2.4,
+          1797857126000,
+          7.0
+        ],
+        [
+          43.7255,
+          38.99783,
+          3.3,
+          1797857072000,
+          13.35
+        ],
+        [
+          43.70767,
+          38.97083,
+          5.4,
+          1797856836000,
+          13.73
+        ],
+        [
+          43.73683,
+          38.98,
+          1.1,
+          1797856635000,
+          7.0
+        ],
+        [
+          38.55417,
+          36.557,
+          2.0,
+          1797856558000,
+          6.02
+        ],
+        [
+          29.15167,
+          38.46967,
+          0.9,
+          1797856495000,
+          7.0
+        ],
+        [
+          29.13483,
+          38.484,
+          1.0,
+          1797856396000,
+          7.0
+        ],
+        [
+          31.76183,
+          40.18017,
+          1.5,
+          1797856100000,
+          7.0
+        ],
+        [
+          43.73,
+          38.98167,
+          3.1,
+          1797855929000,
+          12.78
+        ],
+        [
+          43.68267,
+          38.95867,
+          3.4,
+          1797855181000,
+          13.03
+        ],
+        [
+          31.635,
+          40.85267,
+          0.6,
+          1797854160000,
+          7.0
+        ],
+        [
+          43.72367,
+          38.965,
+          2.2,
+          1797852667000,
+          14.88
+        ],
+        [
+          43.703,
+          38.96883,
+          1.7,
+          1797852370000,
+          6.67
+        ],
+        [
+          43.71517,
+          38.97617,
+          1.9,
+          1797851685000,
+          12.7
+        ],
+        [
+          43.704,
+          38.993,
+          1.7,
+          1797851522000,
+          13.74
+        ],
+        [
+          28.17583,
+          39.212,
+          1.4,
+          1797850887000,
+          7.31
+        ],
+        [
+          38.89133,
+          38.29917,
+          1.5,
+          1797849790000,
+          6.81
+        ],
+        [
+          34.236,
+          37.3375,
+          2.7,
+          1797849067000,
+          10.65
+        ]
+      ],
+      "fetched_at": "2026-12-28T01:28:33.323354+00:00"
+    },
+    "parking": {
+      "source": "İzmir BB / İZUM",
+      "url": "https://openapi.izmir.bel.tr/api/ibb/izum/otoparklar",
+      "checked_at": "2026-12-28T01:28:33.323354+00:00",
+      "ok": true,
+      "data": [
+        {
+          "name": "08 Vasif Cinar Yol Kenarı Otopark",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.430783,
+            27.138697
+          ]
+        },
+        {
+          "name": "34 Sabanci Kültür Merekezi",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.414551,
+            27.122476
+          ]
+        },
+        {
+          "name": "14 Plevne Bul. Yol Kenarı Otopark",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.431993,
+            27.141187
+          ]
+        },
+        {
+          "name": "31 Şair Eşref Bulvarı",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.43605,
+            27.146689
+          ]
+        },
+        {
+          "name": "Bostanlı Katlı Otopark",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.458214,
+            27.099839
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-28T01:28:33.323354+00:00"
+    },
+    "bike": {
+      "source": "İzmir BB / BİSİM",
+      "url": "https://openapi.izmir.bel.tr/api/izban/istasyonlar",
+      "checked_at": "2026-12-28T01:28:33.323354+00:00",
+      "ok": true,
+      "data": [
+        {
+          "name": "Aliağa",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.7889,
+            26.9669
+          ]
+        },
+        {
+          "name": "Biçerova",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.7497,
+            26.9603
+          ]
+        },
+        {
+          "name": "Hatundere",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.69,
+            27.0175
+          ]
+        },
+        {
+          "name": "Menemen",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.6033,
+            27.0767
+          ]
+        },
+        {
+          "name": "Egekent 2",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.5606,
+            27.0444
+          ]
+        },
+        {
+          "name": "Ulukent",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.5486,
+            27.0361
+          ]
+        },
+        {
+          "name": "Egekent",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.5072,
+            27.0461
+          ]
+        },
+        {
+          "name": "Atasanayi",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.4989,
+            27.0533
+          ]
+        },
+        {
+          "name": "Çiğli",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.4919,
+            27.0631
+          ]
+        },
+        {
+          "name": "Mavişehir",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.4806,
+            27.0844
+          ]
+        },
+        {
+          "name": "Şemikler",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.4742,
+            27.0906
+          ]
+        },
+        {
+          "name": "Demirköprü",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.4678,
+            27.0967
+          ]
+        },
+        {
+          "name": "Nergiz",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.4592,
+            27.1053
+          ]
+        },
+        {
+          "name": "Karşıyaka",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.4578,
+            27.1144
+          ]
+        },
+        {
+          "name": "Alaybey",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.4608,
+            27.1217
+          ]
+        },
+        {
+          "name": "Naldöken",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.4647,
+            27.1283
+          ]
+        },
+        {
+          "name": "Turan",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.4669,
+            27.1497
+          ]
+        },
+        {
+          "name": "Bayraklı",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.4639,
+            27.1644
+          ]
+        },
+        {
+          "name": "Salhane",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.4508,
+            27.1722
+          ]
+        },
+        {
+          "name": "Halkapınar",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.4348,
+            27.1686
+          ]
+        },
+        {
+          "name": "Kemer",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.4222,
+            27.1558
+          ]
+        },
+        {
+          "name": "Şirinyer",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.3933,
+            27.1469
+          ]
+        },
+        {
+          "name": "Koşu",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.3842,
+            27.1475
+          ]
+        },
+        {
+          "name": "İnkılap",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.3689,
+            27.1417
+          ]
+        },
+        {
+          "name": "Semt Garajı",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.3569,
+            27.1367
+          ]
+        },
+        {
+          "name": "Esbaş",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.3361,
+            27.1367
+          ]
+        },
+        {
+          "name": "Gaziemir",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.3264,
+            27.14
+          ]
+        },
+        {
+          "name": "Sarnıç",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.3119,
+            27.1447
+          ]
+        },
+        {
+          "name": "Adnan Menderes Havalimanı",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.2911,
+            27.1481
+          ]
+        },
+        {
+          "name": "Cumaovası",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.2625,
+            27.1631
+          ]
+        },
+        {
+          "name": "Alsancak",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.4395,
+            27.1479
+          ]
+        },
+        {
+          "name": "Hilal",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.4255,
+            27.1544
+          ]
+        },
+        {
+          "name": "Develi",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.2031,
+            27.1681
+          ]
+        },
+        {
+          "name": "Tekeli",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.1811,
+            27.1856
+          ]
+        },
+        {
+          "name": "Pancar",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.1975,
+            27.2397
+          ]
+        },
+        {
+          "name": "Kuşçuburun",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.2094,
+            27.3089
+          ]
+        },
+        {
+          "name": "Torbalı",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.1697,
+            27.3472
+          ]
+        },
+        {
+          "name": "Tepeköy",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.1472,
+            27.3613
+          ]
+        },
+        {
+          "name": "Sağlık",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.0846,
+            27.4008
+          ]
+        },
+        {
+          "name": "Selçuk",
+          "free": null,
+          "capacity": null,
+          "point": [
+            37.9509,
+            27.3731
+          ]
+        },
+        {
+          "name": "Belevi",
+          "free": null,
+          "capacity": null,
+          "point": [
+            38.0306,
+            27.4331
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-28T01:28:33.323354+00:00"
+    },
+    "dam": {
+      "source": "İZSU",
+      "url": "https://openapi.izmir.bel.tr/api/izsu/barajdurum",
+      "checked_at": "2026-12-28T01:28:33.323354+00:00",
+      "ok": false,
+      "error": "HTTP Error 410: Gone"
+    },
+    "gtfs": {
+      "source": "ESHOT GTFS",
+      "url": "https://www.eshot.gov.tr/gtfs/bus-eshot-gtfs.zip",
+      "checked_at": "2026-12-28T01:28:33.323354+00:00",
+      "ok": false,
+      "error": "<urlopen error timed out>"
     }
   },
   "latest": {
