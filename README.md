@@ -17,7 +17,7 @@ Harita her saat 17 geçe planlanan çalışmada [NOAA METAR](https://aviationwea
 - Günlük toplulaştırma Türkiye saatine göre; yağış toplamı ve diğer metriklerin ortalaması. Eksik saatler doldurulmaz; hour_count kapsamı gösterir.
 
 - AFAD yerel deprem kayıtları (son 7 gün, en fazla son 1000 olay), USGS yedek kaynak. Harita ve il merkezine 100 km yarıçap özeti.
-- İzmir belediyesi otopark, BİSİM bisiklet istasyonu, İZSU baraj doluluğu ve ESHOT statik GTFS tarife özeti. Otopark ve bisiklet şehir genelinde trafik endeksi değildir. GTFS günlük kontrol edilir, diğer kaynaklar saatlik.
+- İzmir belediyesi otopark, İZBAN banliyö istasyonları, İZSU baraj doluluğu ve ESHOT statik GTFS tarife özeti. Otopark ve istasyon konumu şehir genelinde trafik endeksi değildir. İzmir ana arterlerinin yayımlanan son iş günü hız verisi CKAN üzerinden alınır; canlı trafik değildir. GTFS günlük kontrol edilir, diğer kaynaklar saatlik.
 - 81 il için nüfus, yoğunluk, yüzölçümü, medyan yaş, ilçe sayısı ve kişi başı GSYH (TÜİK referans yılları veride). [Turkish Provinces Dataset](https://github.com/brkunver/turkiye-provinces-dataset), CC BY 4.0, seçilen alanlar JSON biçimine dönüştürülmüştür. Yıllık veri, kaynak yeni sürüm yayınladığında güncellenir.
 - API anahtarsız Leaflet ve OpenStreetMap haritası.
 

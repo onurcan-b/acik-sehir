@@ -6,6 +6,8 @@ from urllib.request import Request, urlopen
 from scripts.collect import fetch, OUT, atomic
 AFAD="https://servisnet.afad.gov.tr/apigateway/deprem/apiv2/event/filter"
 IZ="https://openapi.izmir.bel.tr/api/"
+DAM="https://acikveriwapi.izmir.bel.tr/AcikVeriIzsuApi/DamWaterStatus"
+CKAN="https://acikveri.bizizmir.com/api/3/action/datastore_search"
 GTFS="https://www.eshot.gov.tr/gtfs/bus-eshot-gtfs.zip"
 def norm(k):
     return "".join(x for x in unicodedata.normalize("NFD",str(k).lower().replace("ı","i")) if x.isalnum() and not unicodedata.combining(x))
@@ -37,6 +39,7 @@ def point(r):
 def parking():
     out=[]
     for r in records(fetch(IZ+"ibb/izum/otoparklar")):
+        if not out: print("parking fields",list(r),flush=True)
         free=num(get(r,"Bos","BosAdet","BosSayisi","BosKapasite","BosAracSayisi","BosYerSayisi","BosArac","BosYer","BosParkYeri","BosParkSayisi"))
         occupied=num(get(r,"Dolu","DoluAdet","DoluSayisi","DoluKapasite","DoluAracSayisi","DoluArac","DoluYerSayisi"))
         cap=num(get(r,"Kapasite","ToplamKapasite","Toplam","ToplamAdet","OtoparkKapasitesi"))
@@ -47,7 +50,7 @@ def parking():
         if name:out.append({"name":str(name),"free":free,"capacity":cap,"point":point(r)})
     if not out: raise ValueError("no named parking records")
     return out
-def bikes():
+def rail():
     out=[]
     for r in records(fetch(IZ+"izban/istasyonlar")):
         name=get(r,"IstasyonAdi","Ad","Name")
@@ -58,10 +61,23 @@ def bikes():
     return out
 def dams():
     out=[]
-    for r in records(fetch(IZ+"izsu/barajdurum")):
+    try: raw=records(fetch(DAM))
+    except Exception:
+        raw=fetch(CKAN,{"resource_id":"5c2ad5b0-f681-45a6-b72c-170791ea8f50","limit":100})["result"]["records"]
+    for r in raw:
         name=get(r,"BarajKuyuAdi");v=num(get(r,"DolulukOrani"))
         if name and v is not None and 0<=v<=100:out.append({"name":str(name),"percent":v,"date":get(r,"DurumTarihi"),"point":point(r)})
     if not out:raise ValueError("no dam levels")
+    return out
+def traffic_izmir():
+    raw=fetch(CKAN,{"resource_id":"a3bd880f-dfc6-4f65-bbfd-5fcc998268c3","limit":100,"sort":"TARIH desc"})["result"]["records"]
+    day=max(str(get(r,"TARIH"))[:10] for r in raw)
+    out=[]
+    for r in raw:
+        v=num(get(r,"HIZ"))
+        if str(get(r,"TARIH"))[:10]==day and v is not None and 0<=v<=150:
+            out.append({"name":str(get(r,"BASLAMA"))+" → "+str(get(r,"BITIS")),"speed":v,"date":day,"hour":str(get(r,"SAAT"))})
+    if not out:raise ValueError("no valid road speeds")
     return out
 def afad():
     now=datetime.now(timezone.utc)
@@ -105,7 +121,7 @@ def collect():
         except Exception as e:base.update(ok=False,error=str(e)[:160])
         print("civic",key,base["ok"],len(base.get("data",[])),flush=True)
         return key,base
-    jobs=[("afad","AFAD",AFAD,afad),("parking","İzmir BB / İZUM",IZ+"ibb/izum/otoparklar",parking),("bike","İzmir BB / BİSİM",IZ+"izban/istasyonlar",bikes),("dam","İZSU",IZ+"izsu/barajdurum",dams),("gtfs","ESHOT GTFS",GTFS,gtfs)]
+    jobs=[("afad","AFAD",AFAD,afad),("parking","İzmir BB / İZUM",IZ+"ibb/izum/otoparklar",parking),("rail","İzmir BB / İZBAN",IZ+"izban/istasyonlar",rail),("dam","İZSU",DAM,dams),("traffic_izmir","İZUM / Ana arterler",CKAN+"?resource_id=a3bd880f-dfc6-4f65-bbfd-5fcc998268c3",traffic_izmir),("gtfs","ESHOT GTFS",GTFS,gtfs)]
     with ThreadPoolExecutor(max_workers=5) as pool: data=dict(pool.map(run,jobs))
     atomic(path,json.dumps(data,ensure_ascii=False,indent=2))
     return data
