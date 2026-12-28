@@ -9,13 +9,13 @@
 <div class="bar"><span id="time" class="small" role="status">Veri yükleniyor…</span><a href="data/panel.csv" download>Birleşik CSV</a><a href="data/hourly.csv" download>Ham CSV</a><a href="data/daily.json">Günlük JSON</a></div>
 <section style="background:#102329;color:white;border-radius:20px;overflow:hidden">
 <div style="padding:20px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px"><div><small style="letter-spacing:3px;color:#84e7cf">TÜRKİYE / 01</small><h2 style="margin:0;font-size:26px">Gökyüzü ve yer hareketleri</h2></div>
-<label><input id="airLayer" type="checkbox" checked> Havalimanı °C</label><label style="color:#ffb484"><input id="eqLayer" type="checkbox" checked> Depremler · 7 gün</label></div>
+<label>Harita <select id="layer"><option value="temperature_2m">Sıcaklık</option><option value="pm2_5">PM2.5</option><option value="population">Nüfus</option><option value="density">Nüfus yoğunluğu</option></select></label><label><input id="airLayer" type="checkbox"> Havalimanı °C</label><label style="color:#ffb484"><input id="eqLayer" type="checkbox" checked> Depremler · 7 gün</label></div>
 <div id="atlas"></div><div style="padding:16px 24px;font-size:13px" id="summary">Harita yükleniyor…</div></section>
 <p class="small">NOAA METAR · USGS · Daire büyüklüğü deprem magnitüdünü gösterir. Kayıtlar eksik olabilir.</p>
-<h2 style="margin-top:32px">Şehir merkezinde son 14 gün</h2><div class="status" id="status"></div><div class="grid" id="cards"></div>
+<h2 style="margin-top:32px">Şehir merkezinde son 14 gün</h2><section><h2>Beş büyük il · Şu anda</h2><p class="small">Son kullanılabilir model değerleri ve gözlem saati</p><div class="grid" id="pulse"></div></section><div class="status" id="status"></div><div class="grid" id="cards"></div>
 <footer><p>Kaynaklar <a href="https://open-meteo.com/">Open-Meteo</a> · Copernicus CAMS · <a href="https://data.ibb.gov.tr/">İBB Açık Veri</a>. Hava ve hava kalitesi verileri merkez koordinatındaki model değerleridir. Trafik İstanbul genelini temsil eder.</p><p>Grafikler son 14 günün saatlik kayıtlarını gösterir. Eksik veri doldurulmaz. Saatler Türkiye saatiyle gösterilir.</p></footer>
 </main><script>
-const metrics={temperature_2m:"Sıcaklık",relative_humidity_2m:"Bağıl nem",precipitation:"Yağış",wind_speed_10m:"Rüzgâr",pm2_5:"PM2.5",pm10:"PM10",nitrogen_dioxide:"NO₂",european_aqi:"Avrupa AQI",traffic_index:"Trafik yoğunluğu"};
+const metrics={temperature_2m:"Sıcaklık",relative_humidity_2m:"Bağıl nem",precipitation:"Yağış",wind_speed_10m:"Rüzgâr",pm2_5:"PM2.5",pm10:"PM10",nitrogen_dioxide:"NO₂",european_aqi:"Avrupa AQI",wind_direction_10m:"Rüzgâr yönü",uv_index:"UV indeksi",traffic_index:"Trafik yoğunluğu"};
 let dataset=null;const city=document.querySelector('#city'),cards=document.querySelector('#cards'),status=document.querySelector('#status'),time=document.querySelector('#time');
 const format=t=>new Date(t).toLocaleString('tr-TR',{timeZone:'Europe/Istanbul'});
 function element(tag,cls,txt){let e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e}
@@ -28,11 +28,31 @@ fetch('data/latest.json').then(r=>{if(!r.ok)throw Error('Veri bulunamadı');retu
 
 async function atlasView(){
  const d=await (await fetch('data/atlas.json')).json()
+ for(const p of Object.values(d.profiles||{}).sort((a,b)=>a.name.localeCompare(b.name,'tr'))){if(!Array.from(city.options).some(o=>o.value===p.id)){const o=element('option','',p.name);o.value=p.id;city.append(o)}}
  const m=L.map('atlas',{scrollWheelZoom:false,zoomSnap:.1})
  function fit(){m.fitBounds([[35.6,25.5],[42.6,45]],{padding:[26,36]})}
  fit()
  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'<a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>'}).addTo(m)
- const air=L.layerGroup().addTo(m),eq=L.layerGroup().addTo(m)
+ const air=L.layerGroup(),eq=L.layerGroup().addTo(m), cities=L.layerGroup().addTo(m)
+ const layer=document.querySelector('#layer'), pulse=document.querySelector('#pulse')
+ const specs={temperature_2m:['Sıcaklık','°C',-15,35],pm2_5:['PM2.5','µg/m³',0,75],population:['Nüfus','',0,16000000],density:['Yoğunluk','kişi/km²',0,3000]}
+ function paint(){
+  cities.clearLayers();const k=layer.value,[label,unit,min,max]=specs[k]
+  for(const [id,p] of Object.entries(d.profiles||{})){
+   const r=d.latest?.[id]?.[k],v=k==='population'||k==='density'?p[k]:r?.value
+   const color=v==null?'#999':'hsl('+Math.round(220-210*Math.min(1,Math.max(0,(v-min)/(max-min))))+',80%,45%)'
+   L.circleMarker([p.lat,p.lon],{radius:6,color:'#fff',weight:1,fillColor:color,fillOpacity:.9}).bindPopup(p.name+' · '+label+': '+(v==null?'Veri yok':Number(v).toLocaleString('tr-TR')+' '+unit)+(r?' · '+format(r.hour_utc):' · '+p.year)).on('click',()=>{city.value=id;render()}).addTo(cities)
+  }
+ }
+ layer.onchange=paint;paint()
+ for(const id of ['istanbul','ankara','izmir','bursa','antalya']){
+  const p=d.profiles?.[id],values=d.latest?.[id];if(!p)continue
+  const card=element('section','card');card.append(element('h2','',p.name))
+  for(const [k,label,unit] of [['temperature_2m','Sıcaklık','°C'],['pm2_5','PM2.5','µg/m³'],['relative_humidity_2m','Nem','%'],['wind_speed_10m','Rüzgâr','km/h']]){
+   const r=values?.[k];card.append(element('p','',label+' · '+(r?Number(r.value).toLocaleString('tr-TR')+' '+unit+' · '+format(r.hour_utc):'Veri yok')))
+  }
+  card.append(element('p','small','Nüfus '+Number(p.population).toLocaleString('tr-TR')+' · '+p.year));pulse.append(card)
+ }
  for(const [id,code] of Object.entries(d.stations)){
  const a=d.airports[code]
  if(a?.temp==null) continue
