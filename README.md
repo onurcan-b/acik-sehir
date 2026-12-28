@@ -78,6 +78,12 @@ Belediye kaynağı kesildiğinde son başarılı veri, varsa, zaman damgasıyla 
 | [TCMB](https://www.tcmb.gov.tr/) | Yeni Kiracı Kira Endeksi yıllık yüzde değişimi, 19 istatistik bölgesi (Grafik 8); 81 il bölgeleriyle eşleştirilir | Aylık / günlük |
 | [BETAM / sahibindex](https://betam.bahcesehir.edu.tr/) | Ortalama kiralık konut ilan TL/m²; İstanbul, Ankara, İzmir ve Türkiye geneli | Aylık / günlük |
 
-Yapısal koşullar pilot puanı işsizlik (ters), yatak yoğunluğu, temel eğitim öğrenci/derslik (ters) ve kişi başı GSYH için il yüzdelik sıralamalarının eşit ağırlıklı ortalamasıdır. Kurum kapasitesi doğrudan hizmet kalitesi değildir. Türkiye puanı il sıralamalarının ortalamasıdır. Kira artışı bölgesel bir endeks; kira seviyesi ise yalnız üç ilde bulunduğu için puana dahil değildir. Sağlık/okul/işgücü yılları farklı olabilir. Ulusal değerler ilgili kaynakların Türkiye değerleridir.
+## Bileşik skorlar v2
+
+Şehir nabzı, dört temanın eşit ağırlıklı ortalamasıdır (her biri %25): çevre, dışarı çıkma konforu, sağlık ve eğitim kapasitesi, ekonomik yaşanabilirlik. Kişisel uyum aynı dört temanın kullanıcı ağırlıklarıyla hesaplanır. Tüm temalar gerekli; skorlar deneysel ve önceki sürümle doğrudan karşılaştırılamaz.
+
+Sağlık ve eğitim kapasitesi: yatak yoğunluğu ile temel eğitim öğrenci/derslik (ters) il yüzdeliklerinin ortalaması. Ekonomik yaşanabilirlik: işsizlik (ters) ile kişi başı GSYH il yüzdeliklerinin ortalamasından ortak ulusal fiyat baskısı düşülür. Eşit değerler orta sıra alır. Kira seviyeleri kapsama nedeniyle skora dahil değildir. Farklı yıllardaki yayımlanmış göstergeler kullanılır; kurum kapasitesi hizmet kalitesi değildir. Türkiye puanı mevcut il puanlarının ortalamasıdır.
+
+[Açık Sepet](https://github.com/onurcan-b/acik-sepet) günlük market endeksi saatlik olarak kontrol edilir ve [basket.json](docs/data/basket.json) içinde saklanır. Kaynak arızasında önceki veri korunur. Tam 30 ve 60 takvim gün önceki endeks noktaları ile son ve önceki 30 günlük fiyat artışları hesaplanır. Son artış pozitif ve hızlanıyorsa kesinti = min(10, 2 × max(0, min(son artış, son artış − önceki artış))). Yüzde puan başına 2 skor puanı, azami 10. Üç noktada da en az %70 kategori ağırlığı kapsaması gerekir; en son endeks tarihi seçilen Türkiye gününden en fazla 2 gün önce olabilir. Eksik/eskimiş veride temel puan korunur; düzeltme yok olarak belirtilir. Kaynak deneysel ve ulusal market endeksidir, TÜFE veya il bazında fiyat ölçümü değildir. Katsayı kalibre edilmemiş bir pilot varsayımdır.
 
 `python scripts/social.py --force` tüm kaynakları yeniden kontrol eder (Python 3.11+, `pdftotext` / poppler-utils).
