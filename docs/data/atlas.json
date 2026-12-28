@@ -415,6 +415,12 @@
       "lat": 40.128,
       "lon": 32.995
     },
+    "LTAI": {
+      "temp": 10,
+      "time": 1798421640,
+      "lat": 36.9,
+      "lon": 30.798
+    },
     "LTBJ": {
       "temp": 8,
       "time": 1798420800,
@@ -440,8 +446,8 @@
       "lon": 39.782
     },
     "LTCI": {
-      "temp": 1,
-      "time": 1798415400,
+      "temp": -1,
+      "time": 1798419000,
       "lat": 38.469,
       "lon": 43.337
     },
@@ -462,12 +468,6 @@
       "time": 1798420800,
       "lat": 41.262,
       "lon": 28.74
-    },
-    "LTAI": {
-      "temp": 10,
-      "time": 1798421640,
-      "lat": 36.9,
-      "lon": 30.798
     }
   },
   "quakes": [
@@ -501,7 +501,7 @@
     ]
   ],
   "errors": [],
-  "time": "2026-12-28T01:44:57.424728+00:00",
+  "time": "2026-12-28T01:51:30.464336+00:00",
   "stations": {
     "istanbul": "LTFM",
     "izmir": "LTBJ",
@@ -1735,7 +1735,7 @@
     "afad": {
       "source": "AFAD",
       "url": "https://servisnet.afad.gov.tr/apigateway/deprem/apiv2/event/filter",
-      "checked_at": "2026-12-28T01:44:59.948834+00:00",
+      "checked_at": "2026-12-28T01:51:31.194220+00:00",
       "ok": true,
       "data": [
         [
@@ -8676,12 +8676,12 @@
           10.65
         ]
       ],
-      "fetched_at": "2026-12-28T01:44:59.948834+00:00"
+      "fetched_at": "2026-12-28T01:51:31.194220+00:00"
     },
     "parking": {
       "source": "İzmir BB / İZUM",
       "url": "https://openapi.izmir.bel.tr/api/ibb/izum/otoparklar",
-      "checked_at": "2026-12-28T01:44:59.948834+00:00",
+      "checked_at": "2026-12-28T01:51:31.194220+00:00",
       "ok": true,
       "data": [
         {
@@ -8730,12 +8730,12 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-28T01:44:59.948834+00:00"
+      "fetched_at": "2026-12-28T01:51:31.194220+00:00"
     },
     "rail": {
       "source": "İzmir BB / İZBAN",
       "url": "https://openapi.izmir.bel.tr/api/izban/istasyonlar",
-      "checked_at": "2026-12-28T01:44:59.948834+00:00",
+      "checked_at": "2026-12-28T01:51:31.194220+00:00",
       "ok": true,
       "data": [
         {
@@ -9108,19 +9108,19 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-28T01:44:59.948834+00:00"
+      "fetched_at": "2026-12-28T01:51:31.194220+00:00"
     },
     "dam": {
       "source": "İZSU",
       "url": "https://acikveriwapi.izmir.bel.tr/AcikVeriIzsuApi/DamWaterStatus",
-      "checked_at": "2026-12-28T01:44:59.948834+00:00",
+      "checked_at": "2026-12-28T01:51:31.194220+00:00",
       "ok": false,
       "error": "no dam levels"
     },
     "traffic_izmir": {
       "source": "İZUM / Ana arterler",
       "url": "https://acikveri.bizizmir.com/api/3/action/datastore_search?resource_id=a3bd880f-dfc6-4f65-bbfd-5fcc998268c3",
-      "checked_at": "2026-12-28T01:44:59.948834+00:00",
+      "checked_at": "2026-12-28T01:51:31.194220+00:00",
       "ok": true,
       "data": [
         {
@@ -9196,7 +9196,7 @@
           "hour": "09:15:00"
         }
       ],
-      "fetched_at": "2026-12-28T01:44:59.948834+00:00"
+      "fetched_at": "2026-12-28T01:51:31.194220+00:00"
     },
     "gtfs": {
       "source": "ESHOT GTFS",
