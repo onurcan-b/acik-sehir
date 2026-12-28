@@ -2,7 +2,7 @@
   "afad": {
     "source": "AFAD",
     "url": "https://servisnet.afad.gov.tr/apigateway/deprem/apiv2/event/filter",
-    "checked_at": "2026-12-28T13:45:26.259883+00:00",
+    "checked_at": "2026-12-28T13:47:45.340067+00:00",
     "ok": true,
     "data": [
       [
@@ -6943,12 +6943,12 @@
         13.83
       ]
     ],
-    "fetched_at": "2026-12-28T13:45:26.259883+00:00"
+    "fetched_at": "2026-12-28T13:47:45.340067+00:00"
   },
   "parking": {
     "source": "İzmir BB / İZUM",
     "url": "https://openapi.izmir.bel.tr/api/ibb/izum/otoparklar",
-    "checked_at": "2026-12-28T13:45:26.259883+00:00",
+    "checked_at": "2026-12-28T13:47:45.340067+00:00",
     "ok": true,
     "data": [
       {
@@ -7015,12 +7015,12 @@
         ]
       }
     ],
-    "fetched_at": "2026-12-28T13:45:26.259883+00:00"
+    "fetched_at": "2026-12-28T13:47:45.340067+00:00"
   },
   "rail": {
     "source": "İzmir BB / İZBAN",
     "url": "https://openapi.izmir.bel.tr/api/izban/istasyonlar",
-    "checked_at": "2026-12-28T13:45:26.259883+00:00",
+    "checked_at": "2026-12-28T13:47:45.340067+00:00",
     "ok": true,
     "data": [
       {
@@ -7393,19 +7393,19 @@
         ]
       }
     ],
-    "fetched_at": "2026-12-28T13:45:26.259883+00:00"
+    "fetched_at": "2026-12-28T13:47:45.340067+00:00"
   },
   "dam": {
     "source": "İZSU",
     "url": "https://acikveriwapi.izmir.bel.tr/AcikVeriIzsuApi/DamWaterStatus",
-    "checked_at": "2026-12-28T13:45:26.259883+00:00",
+    "checked_at": "2026-12-28T13:47:45.340067+00:00",
     "ok": false,
     "error": "no dam levels"
   },
   "traffic_izmir": {
     "source": "İZUM / Ana arterler",
     "url": "https://acikveri.bizizmir.com/api/3/action/datastore_search?resource_id=a3bd880f-dfc6-4f65-bbfd-5fcc998268c3",
-    "checked_at": "2026-12-28T13:45:26.259883+00:00",
+    "checked_at": "2026-12-28T13:47:45.340067+00:00",
     "ok": true,
     "data": [
       {
@@ -7481,7 +7481,7 @@
         "hour": "09:15:00"
       }
     ],
-    "fetched_at": "2026-12-28T13:45:26.259883+00:00"
+    "fetched_at": "2026-12-28T13:47:45.340067+00:00"
   },
   "gtfs": {
     "source": "ESHOT GTFS",
