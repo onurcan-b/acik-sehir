@@ -26,7 +26,11 @@ except Exception as e:
     print(e);d['errors'].append('USGS')
 print('METAR',len(d['airports']),'USGS',len(d['quakes']))
 d['stations']=stations
-d['profiles']={p['id']:p for p in PROVINCES}
+d['profiles']={p['id']:p for p in json.loads((OUT/'provinces.json').read_text(encoding='utf-8'))}
+d['cities']={p['id']:[p['lat'],p['lon']] for p in d['profiles'].values()}
+d['names']={p['id']:p['name'] for p in d['profiles'].values()}
+from scripts.civic import collect
+d['civic']=collect()
 d['latest']={}
 for r in data['recent']:
     d['latest'].setdefault(r['city'],{})[r['metric']]={k:r[k] for k in ('value','unit','hour_utc')}
@@ -39,7 +43,7 @@ label(710,47,now.astimezone(TR).strftime('%d.%m.%Y   %H:%M TRT'),17)
 for i,(m,title,u) in enumerate([('temperature_2m','Sıcaklık','°C'),('pm2_5','PM2.5','µg/m³')]):
     x=40+i*485
     label(x,94,title,22)
-    series=[[r for r in data['recent'] if r['city']==c and r['metric']==m][-48:] for c in ('istanbul','izmir')]
+    series=[[r for r in json.loads((OUT/'cities'/f'{c}.json').read_text(encoding='utf-8')) if r['metric']==m][-48:] for c in ('istanbul','izmir')]
     vals=[r['value'] for s in series for r in s]
     if not vals: continue
     for j in range(4):

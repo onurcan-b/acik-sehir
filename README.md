@@ -6,15 +6,20 @@
 
 Harita her saat 17 geçe planlanan çalışmada [NOAA METAR](https://aviationweather.gov/) havalimanı sıcaklıklarını ve [USGS](https://earthquake.usgs.gov/) son 7 günlük Türkiye çevresi depremlerini derler. Kapsam eksik olabilir. Acil uyarı sistemi değildir.
 
-İstanbul ve İzmir için saatlik, kaynakları izlenebilir şehir verisi. GitHub Actions verileri toplar; CSV ve JSON dosyaları ile statik dashboard üretir.
+81 il için saatlik, kaynakları izlenebilir şehir verisi. GitHub Actions verileri toplar; CSV ve JSON dosyaları ile statik dashboard üretir.
 
-## MVP
+## Veri kapsamı
 
-- Open-Meteo meteoroloji (sıcaklık, nem, yağış, rüzgâr).
+- Open-Meteo meteoroloji (sıcaklık, nem, yağış, rüzgâr hızı/yönü, UV).
 - Open-Meteo / Copernicus CAMS hava kalitesi (PM2.5, PM10, NO₂, Avrupa AQI). Model tahmini; istasyon ölçümü değildir.
 - İBB trafik indeksi (İstanbul; erişim başarısız olursa boş kalır).
 - Ortak anahtar: şehir, UTC saat, metrik, kaynak. İlk toplanan değer korunur; gelecek saatler dışlanır.
 - Günlük toplulaştırma Türkiye saatine göre; yağış toplamı ve diğer metriklerin ortalaması. Eksik saatler doldurulmaz; hour_count kapsamı gösterir.
+
+- AFAD yerel deprem kayıtları (son 7 gün, en fazla son 1000 olay), USGS yedek kaynak. Harita ve il merkezine 100 km yarıçap özeti.
+- İzmir belediyesi otopark, BİSİM bisiklet istasyonu, İZSU baraj doluluğu ve ESHOT statik GTFS tarife özeti. Otopark ve bisiklet şehir genelinde trafik endeksi değildir. GTFS günlük kontrol edilir, diğer kaynaklar saatlik.
+- 81 il için nüfus, yoğunluk, yüzölçümü, medyan yaş, ilçe sayısı ve kişi başı GSYH (TÜİK referans yılları veride). [Turkish Provinces Dataset](https://github.com/brkunver/turkiye-provinces-dataset), CC BY 4.0, seçilen alanlar JSON biçimine dönüştürülmüştür. Yıllık veri, kaynak yeni sürüm yayınladığında güncellenir.
+- API anahtarsız Leaflet ve OpenStreetMap haritası.
 
 ## Kullanım
 
@@ -29,10 +34,14 @@ Dashboard: http://localhost:8000. Otomatik güncellemeler her saat GitHub Action
 
 | Dosya | Açıklama |
 |---|---|
-| docs/data/hourly.csv | Tüm saatlik kayıt arşivi |
+| docs/data/hourly.csv | Son 14 günlük saatlik kayıtlar |
 | docs/data/panel.csv | Şehir × UTC saat birleşik tablo, metrikler ayrı sütunlarda |
 | docs/data/daily.json | Yerel güne göre günlük özet ve örnek sayısı |
-| docs/data/latest.json | 14 günlük seri ve en son kaynak durumları |
+| docs/data/latest.json | Her il ve metrik için son değer ve kaynak durumları |
+| docs/data/cities/{id}.json | İl düzeyinde son 14 günlük seri |
+| docs/data/archive/YYYY-MM.csv.gz | Eski saatlik kayıtların sıkıştırılmış UTC ay arşivi |
+| docs/data/civic.json | AFAD ve belediye kaynakları, son başarılı veri ve erişim durumu |
+| docs/data/provinces.json | İllerin yıllık nüfus ve ekonomi bilgileri |
 | docs/index.html | Şehir seçimi ve zaman serileri |
 
 ## Kaynaklar ve atıf
@@ -42,6 +51,12 @@ Dashboard: http://localhost:8000. Otomatik güncellemeler her saat GitHub Action
 - [İBB trafik indeksi](https://data.ibb.gov.tr/dataset/trafik-indeks-degeri-web-servisi), İstanbul Büyükşehir Belediyesi.
 
 Open-Meteo ücretsiz endpoint'i ticari olmayan kullanıma yöneliktir. Verilerin lisansı ve atıf şartları kaynak bazındadır. İBB erişimi kesintili olabilir.
+
+- [AFAD Deprem Web Servisi](https://deprem.afad.gov.tr/event-service)
+- [İzmir otoparkları](https://acikveri.bizizmir.com/dataset/otopark-doluluk-ve-lokasyon-bilgileri), [BİSİM API](https://openfiles.izmir.bel.tr/471131/docs/izulas-bisim-WebServisKullanimDokumani_1.0.pdf), [İZSU API](https://openfiles.izmir.bel.tr/309436/docs/izsu-WebServisKullanimDokumani_1.0.pdf), [ESHOT GTFS](https://acikveri.bizizmir.com/dataset/toplu-ulasim-gtfs-verileri). İzmir BB açık veri lisansı.
+- [OpenStreetMap atıf](https://www.openstreetmap.org/copyright).
+
+Belediye kaynağı kesildiğinde son başarılı veri, varsa, zaman damgasıyla tutulur. Eksik değerler sıfır olarak gösterilmez.
 
 ## Yol haritası
 

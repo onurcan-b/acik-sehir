@@ -41,6 +41,9 @@ def model_rows(city, coords, kind, now, requester=fetch):
     base = "https://api.open-meteo.com/v1/forecast" if kind=="weather" else "https://air-quality-api.open-meteo.com/v1/air-quality"
     metrics = WEATHER if kind=="weather" else AIR
     data = requester(base, {"latitude":coords[0],"longitude":coords[1],"hourly":metrics,"timezone":"UTC","past_days":2,"forecast_days":1})
+    return parse_model(city,kind,now,data)
+def parse_model(city,kind,now,data):
+    metrics = WEATHER if kind=="weather" else AIR
     source = "open-meteo-weather" if kind=="weather" else "open-meteo-cams"
     series = data["hourly"]; times = series["time"]
     rows = []
@@ -71,6 +74,11 @@ def atomic(path, content):
     temp.replace(path)
 def key(r):
     return r["city"],r["hour_utc"],r["metric"],r["source"]
+def aggregate(metric,values):
+    if metric=="wind_direction_10m":
+        y=mean(math.sin(math.radians(v)) for v in values);x=mean(math.cos(math.radians(v)) for v in values)
+        return round(math.degrees(math.atan2(y,x))%360,3) if math.hypot(x,y)>1e-8 else None
+    return round(sum(values) if metric=="precipitation" else max(values) if metric=="uv_index" else mean(values),3)
 def write_outputs(rows, status, now, out=OUT):
     out.mkdir(parents=True,exist_ok=True)
     file=out/"hourly.csv"
@@ -82,7 +90,21 @@ def write_outputs(rows, status, now, out=OUT):
                 merged[key(r)]=r
     for r in rows: merged.setdefault(key(r),r) # preserve first collected model vintage
     records=sorted(merged.values(),key=key)
-    import io
+    import io, gzip
+    # Active window stays small; older observations are saved by UTC month.
+    cutoff=now-timedelta(days=14)
+    expired={}
+    for r in records:
+        if datetime.fromisoformat(r["hour_utc"])<cutoff: expired.setdefault(r["hour_utc"][:7],[]).append(r)
+    for month,old in expired.items():
+        path=out/"archive"/(month+".csv.gz");path.parent.mkdir(exist_ok=True)
+        historic={}
+        if path.exists():
+            with gzip.open(path,"rt",encoding="utf-8",newline="") as f:historic={key(r):r for r in csv.DictReader(f)}
+        for r in old:historic.setdefault(key(r),r)
+        tmp=io.StringIO();w=csv.DictWriter(tmp,fieldnames=FIELDS,lineterminator="\n");w.writeheader();w.writerows(sorted(historic.values(),key=key))
+        temp=path.with_suffix(".tmp");temp.write_bytes(gzip.compress(tmp.getvalue().encode(),mtime=0));temp.replace(path)
+    records=[r for r in records if datetime.fromisoformat(r["hour_utc"])>=cutoff]
     buf=io.StringIO()
     writer=csv.DictWriter(buf,fieldnames=FIELDS,lineterminator="\n")
     writer.writeheader();writer.writerows(records)
@@ -104,28 +126,43 @@ def write_outputs(rows, status, now, out=OUT):
         day=datetime.fromisoformat(r["hour_utc"]).astimezone(TR).date().isoformat()
         groups.setdefault((r["city"],day,r["metric"],r["source"]),[]).append(r["value"])
     daily=[{"city":c,"date":d,"metric":m,"source":s,"unit":UNITS[m],
-            "hour_count":len(v),"value":round(sum(v) if m=="precipitation" else mean(v),3)}
+            "hour_count":len(v),"value":aggregate(m,v)}
            for (c,d,m,s),v in sorted(groups.items())]
     atomic(out/"daily.json",json.dumps(daily,ensure_ascii=False,indent=2))
-    atomic(out/"latest.json",json.dumps({"generated_at_utc":iso(now),"total_observations":len(records),"sources":status,"recent":recent},ensure_ascii=False,separators=(",",":")))
+    per_city={c:[] for c in CITIES};newest={}
+    for r in recent:
+        per_city.setdefault(r["city"],[]).append(r);newest[(r["city"],r["metric"],r["source"])]=r
+    (out/"cities").mkdir(exist_ok=True)
+    for c,series in per_city.items(): atomic(out/"cities"/(c+".json"),json.dumps(series,ensure_ascii=False,separators=(",",":")))
+    atomic(out/"latest.json",json.dumps({"generated_at_utc":iso(now),"total_observations":len(records),"sources":status,"recent":list(newest.values())},ensure_ascii=False,separators=(",",":")))
 def main():
     now=datetime.now(timezone.utc)
     rows=[];status=[]
-    jobs=[(city,kind,lambda c=city,p=coords,k=kind:model_rows(c,p,k,now))
-          for city,coords in CITIES.items() for kind in ("weather","air")]
-    jobs.append(("istanbul","traffic",lambda:traffic_rows(now)))
     from concurrent.futures import ThreadPoolExecutor
+    items=list(CITIES.items())
+    jobs=[(items[i:i+10],kind) for i in range(0,len(items),10) for kind in ("weather","air")]
     def execute(job):
-        city,kind,run=job
+        batch,kind=job
+        base="https://api.open-meteo.com/v1/forecast" if kind=="weather" else "https://air-quality-api.open-meteo.com/v1/air-quality"
+        metrics=WEATHER if kind=="weather" else AIR
         try:
-            new=run(); return new,{"city":city,"source":kind,"ok":True,"rows":len(new)}
-        except Exception as exc:
-            return [],{"city":city,"source":kind,"ok":False,"error":str(exc)[:180]}
-    with ThreadPoolExecutor(max_workers=8) as pool:
-        for new,state in pool.map(execute,jobs):
-            rows.extend(new);status.append(state);print(state,flush=True)
+            data=fetch(base,{"latitude":",".join(str(p[0]) for _,p in batch),"longitude":",".join(str(p[1]) for _,p in batch),"hourly":metrics,"timezone":"UTC","past_days":2,"forecast_days":1})
+            if isinstance(data,dict):data=[data]
+            if len(data)!=len(batch):raise ValueError("unexpected batch length")
+        except Exception as e:
+            return [([],{"city":city,"source":kind,"ok":False,"error":str(e)[:180]}) for city,_ in batch]
+        result=[]
+        for (city,_),payload in zip(batch,data):
+            try:
+                new=parse_model(city,kind,now,payload);result.append((new,{"city":city,"source":kind,"ok":True,"rows":len(new)}))
+            except Exception as e:result.append(([],{"city":city,"source":kind,"ok":False,"error":str(e)[:180]}))
+        return result
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for batch in pool.map(execute,jobs):
+            for new,state in batch:rows.extend(new);status.append(state);print(state,flush=True)
+    try:
+        new=traffic_rows(now);rows.extend(new);status.append({"city":"istanbul","source":"traffic","ok":True,"rows":len(new)})
+    except Exception as e:status.append({"city":"istanbul","source":"traffic","ok":False,"error":str(e)[:180]})
     if not rows: raise SystemExit("No live data; refusing to publish an empty update")
     write_outputs(rows,status,now)
-    # Both model sources must work for both cities; IBB is independently monitored.
-
 if __name__=="__main__": main()
