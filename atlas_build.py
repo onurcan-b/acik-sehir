@@ -1,6 +1,6 @@
 import json, math
 from datetime import datetime, timezone, timedelta
-from scripts.collect import OUT, fetch, atomic, TR
+from scripts.collect import OUT, fetch, atomic, TR, PROVINCES
 
 stations = dict(zip(['istanbul','izmir','ankara','antalya','adana','samsun','trabzon','diyarbakir','erzurum','van'], 'LTFM LTBJ LTAC LTAI LTDB LTFH LTCG LTCC LTCE LTCI'.split()))
 points = dict(zip(stations,[(41.01,28.98),(38.42,27.14),(39.93,32.86),(36.89,30.71),(37,35.32),(41.29,36.33),(41,39.72),(37.91,40.23),(39.9,41.27),(38.49,43.38)]))
@@ -26,6 +26,10 @@ except Exception as e:
     print(e);d['errors'].append('USGS')
 print('METAR',len(d['airports']),'USGS',len(d['quakes']))
 d['stations']=stations
+d['profiles']={p['id']:p for p in PROVINCES}
+d['latest']={}
+for r in data['recent']:
+    d['latest'].setdefault(r['city'],{})[r['metric']]={k:r[k] for k in ('value','unit','hour_utc')}
 atomic(OUT/'atlas.json',json.dumps(d,ensure_ascii=False,indent=2))
 svg=['<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" font-family="DejaVu Sans,sans-serif" fill="#ecf6fa"><rect width="1000" height="340" rx="18" fill="#102636"/>']
 def label(x,y,t,size=16,color='#ecf6fa'):
