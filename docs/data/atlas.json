@@ -501,7 +501,7 @@
     ]
   ],
   "errors": [],
-  "time": "2026-12-28T01:28:32.405388+00:00",
+  "time": "2026-12-28T01:34:46.671140+00:00",
   "stations": {
     "istanbul": "LTFM",
     "izmir": "LTBJ",
@@ -1735,7 +1735,7 @@
     "afad": {
       "source": "AFAD",
       "url": "https://servisnet.afad.gov.tr/apigateway/deprem/apiv2/event/filter",
-      "checked_at": "2026-12-28T01:28:33.323354+00:00",
+      "checked_at": "2026-12-28T01:34:47.088274+00:00",
       "ok": true,
       "data": [
         [
@@ -8676,12 +8676,12 @@
           10.65
         ]
       ],
-      "fetched_at": "2026-12-28T01:28:33.323354+00:00"
+      "fetched_at": "2026-12-28T01:34:47.088274+00:00"
     },
     "parking": {
       "source": "İzmir BB / İZUM",
       "url": "https://openapi.izmir.bel.tr/api/ibb/izum/otoparklar",
-      "checked_at": "2026-12-28T01:28:33.323354+00:00",
+      "checked_at": "2026-12-28T01:34:47.088274+00:00",
       "ok": true,
       "data": [
         {
@@ -8730,12 +8730,12 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-28T01:28:33.323354+00:00"
+      "fetched_at": "2026-12-28T01:34:47.088274+00:00"
     },
-    "bike": {
-      "source": "İzmir BB / BİSİM",
+    "rail": {
+      "source": "İzmir BB / İZBAN",
       "url": "https://openapi.izmir.bel.tr/api/izban/istasyonlar",
-      "checked_at": "2026-12-28T01:28:33.323354+00:00",
+      "checked_at": "2026-12-28T01:34:47.088274+00:00",
       "ok": true,
       "data": [
         {
@@ -9108,14 +9108,95 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-28T01:28:33.323354+00:00"
+      "fetched_at": "2026-12-28T01:34:47.088274+00:00"
     },
     "dam": {
       "source": "İZSU",
-      "url": "https://openapi.izmir.bel.tr/api/izsu/barajdurum",
-      "checked_at": "2026-12-28T01:28:33.323354+00:00",
+      "url": "https://acikveriwapi.izmir.bel.tr/AcikVeriIzsuApi/DamWaterStatus",
+      "checked_at": "2026-12-28T01:34:47.088274+00:00",
       "ok": false,
-      "error": "HTTP Error 410: Gone"
+      "error": "no dam levels"
+    },
+    "traffic_izmir": {
+      "source": "İZUM / Ana arterler",
+      "url": "https://acikveri.bizizmir.com/api/3/action/datastore_search?resource_id=a3bd880f-dfc6-4f65-bbfd-5fcc998268c3",
+      "checked_at": "2026-12-28T01:34:47.088274+00:00",
+      "ok": true,
+      "data": [
+        {
+          "name": "Zafer Payzın → Çiğli Kavşağı",
+          "speed": 25.2,
+          "date": "2026-12-18",
+          "hour": "19:05:00"
+        },
+        {
+          "name": "Nilüfer Kavşağı → Liman C",
+          "speed": 36.857142857142854,
+          "date": "2026-12-18",
+          "hour": "08:15:00"
+        },
+        {
+          "name": "Marina Kavşağı → Konak Pier",
+          "speed": 30.0,
+          "date": "2026-12-18",
+          "hour": "08:15:00"
+        },
+        {
+          "name": "Zafer Payzın → Gaziemir Kavşağı",
+          "speed": 20.857142857142858,
+          "date": "2026-12-18",
+          "hour": "19:05:00"
+        },
+        {
+          "name": "Gaziemir Kavşağı → Zafer Payzın",
+          "speed": 32.44444444444444,
+          "date": "2026-12-18",
+          "hour": "08:15:00"
+        },
+        {
+          "name": "Gaziemir Kavşağı → Zafer Payzın",
+          "speed": 31.285714285714285,
+          "date": "2026-12-18",
+          "hour": "09:15:00"
+        },
+        {
+          "name": "Çiğli Kavşağı → Zafer Payzın",
+          "speed": 22.5,
+          "date": "2026-12-18",
+          "hour": "08:15:00"
+        },
+        {
+          "name": "Nilüfer Kavşağı → Liman C",
+          "speed": 27.157894736842106,
+          "date": "2026-12-18",
+          "hour": "09:15:00"
+        },
+        {
+          "name": "Konak Pier → Marina Kavşağı",
+          "speed": 13.448275862068966,
+          "date": "2026-12-18",
+          "hour": "19:05:00"
+        },
+        {
+          "name": "Liman C → Nilüfer Kavşağı",
+          "speed": 34.4,
+          "date": "2026-12-18",
+          "hour": "19:05:00"
+        },
+        {
+          "name": "Marina Kavşağı → Konak Pier",
+          "speed": 32.5,
+          "date": "2026-12-18",
+          "hour": "09:15:00"
+        },
+        {
+          "name": "Çiğli Kavşağı → Zafer Payzın",
+          "speed": 39.375,
+          "date": "2026-12-18",
+          "hour": "09:15:00"
+        }
+      ],
+      "fetched_at": "2026-12-28T01:34:47.088274+00:00"
     },
     "gtfs": {
       "source": "ESHOT GTFS",
