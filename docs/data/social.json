@@ -1,0 +1,2622 @@
+{
+  "labor": {
+    "name": "TÜİK / Europe Mapped",
+    "cadence": "annual",
+    "check_days": 7,
+    "checked_at": "2026-12-28T13:40:36.582169+00:00",
+    "period": "2025",
+    "rows": {
+      "tr": {
+        "unemployment": 8.3,
+        "employment": 49.0,
+        "participation": 53.5,
+        "unemployment_low": 8.2,
+        "unemployment_high": 8.5,
+        "labor_caution": false
+      },
+      "istanbul": {
+        "unemployment": 9.0,
+        "employment": 51.8,
+        "participation": 57.0,
+        "unemployment_low": 8.5,
+        "unemployment_high": 9.6,
+        "labor_caution": false
+      },
+      "tekirdag": {
+        "unemployment": 7.8,
+        "employment": 52.1,
+        "participation": 56.5,
+        "unemployment_low": 6.6,
+        "unemployment_high": 8.9,
+        "labor_caution": false
+      },
+      "edirne": {
+        "unemployment": 7.3,
+        "employment": 49.4,
+        "participation": 53.3,
+        "unemployment_low": 4.5,
+        "unemployment_high": 10.0,
+        "labor_caution": true
+      },
+      "kirklareli": {
+        "unemployment": 7.5,
+        "employment": 49.3,
+        "participation": 53.3,
+        "unemployment_low": 5.3,
+        "unemployment_high": 9.8,
+        "labor_caution": false
+      },
+      "balikesir": {
+        "unemployment": 5.5,
+        "employment": 50.3,
+        "participation": 53.2,
+        "unemployment_low": 4.8,
+        "unemployment_high": 6.3,
+        "labor_caution": false
+      },
+      "canakkale": {
+        "unemployment": 5.6,
+        "employment": 51.8,
+        "participation": 54.8,
+        "unemployment_low": 4.3,
+        "unemployment_high": 6.9,
+        "labor_caution": false
+      },
+      "izmir": {
+        "unemployment": 10.6,
+        "employment": 50.1,
+        "participation": 56.0,
+        "unemployment_low": 9.8,
+        "unemployment_high": 11.4,
+        "labor_caution": false
+      },
+      "aydin": {
+        "unemployment": 8.0,
+        "employment": 48.7,
+        "participation": 52.9,
+        "unemployment_low": 6.6,
+        "unemployment_high": 9.3,
+        "labor_caution": false
+      },
+      "denizli": {
+        "unemployment": 6.1,
+        "employment": 52.9,
+        "participation": 56.3,
+        "unemployment_low": 5.1,
+        "unemployment_high": 7.2,
+        "labor_caution": false
+      },
+      "mugla": {
+        "unemployment": 6.5,
+        "employment": 51.3,
+        "participation": 54.9,
+        "unemployment_low": 5.5,
+        "unemployment_high": 7.5,
+        "labor_caution": false
+      },
+      "manisa": {
+        "unemployment": 6.4,
+        "employment": 51.0,
+        "participation": 54.5,
+        "unemployment_low": 5.6,
+        "unemployment_high": 7.2,
+        "labor_caution": false
+      },
+      "afyonkarahisar": {
+        "unemployment": 6.5,
+        "employment": 48.7,
+        "participation": 52.1,
+        "unemployment_low": 4.9,
+        "unemployment_high": 8.1,
+        "labor_caution": false
+      },
+      "kutahya": {
+        "unemployment": 5.9,
+        "employment": 47.7,
+        "participation": 50.7,
+        "unemployment_low": 4.5,
+        "unemployment_high": 7.3,
+        "labor_caution": false
+      },
+      "usak": {
+        "unemployment": 6.7,
+        "employment": 50.8,
+        "participation": 54.4,
+        "unemployment_low": 4.7,
+        "unemployment_high": 8.6,
+        "labor_caution": false
+      },
+      "bursa": {
+        "unemployment": 8.8,
+        "employment": 50.2,
+        "participation": 55.1,
+        "unemployment_low": 8.0,
+        "unemployment_high": 9.7,
+        "labor_caution": false
+      },
+      "eskisehir": {
+        "unemployment": 8.3,
+        "employment": 49.6,
+        "participation": 54.1,
+        "unemployment_low": 7.0,
+        "unemployment_high": 9.7,
+        "labor_caution": false
+      },
+      "bilecik": {
+        "unemployment": 4.3,
+        "employment": 56.5,
+        "participation": 59.0,
+        "unemployment_low": 2.5,
+        "unemployment_high": 6.1,
+        "labor_caution": false
+      },
+      "kocaeli": {
+        "unemployment": 8.7,
+        "employment": 53.2,
+        "participation": 58.2,
+        "unemployment_low": 7.7,
+        "unemployment_high": 9.7,
+        "labor_caution": false
+      },
+      "sakarya": {
+        "unemployment": 7.9,
+        "employment": 52.1,
+        "participation": 56.5,
+        "unemployment_low": 6.7,
+        "unemployment_high": 9.1,
+        "labor_caution": false
+      },
+      "duzce": {
+        "unemployment": 7.5,
+        "employment": 53.8,
+        "participation": 58.2,
+        "unemployment_low": 6.1,
+        "unemployment_high": 9.0,
+        "labor_caution": false
+      },
+      "bolu": {
+        "unemployment": 6.4,
+        "employment": 54.9,
+        "participation": 58.6,
+        "unemployment_low": 4.4,
+        "unemployment_high": 8.4,
+        "labor_caution": false
+      },
+      "yalova": {
+        "unemployment": 11.8,
+        "employment": 45.8,
+        "participation": 51.9,
+        "unemployment_low": 8.3,
+        "unemployment_high": 15.3,
+        "labor_caution": true
+      },
+      "ankara": {
+        "unemployment": 8.5,
+        "employment": 49.3,
+        "participation": 53.9,
+        "unemployment_low": 7.8,
+        "unemployment_high": 9.2,
+        "labor_caution": false
+      },
+      "konya": {
+        "unemployment": 6.8,
+        "employment": 49.0,
+        "participation": 52.6,
+        "unemployment_low": 6.0,
+        "unemployment_high": 7.6,
+        "labor_caution": false
+      },
+      "karaman": {
+        "unemployment": 7.3,
+        "employment": 50.5,
+        "participation": 54.5,
+        "unemployment_low": 5.8,
+        "unemployment_high": 8.8,
+        "labor_caution": false
+      },
+      "antalya": {
+        "unemployment": 5.8,
+        "employment": 55.9,
+        "participation": 59.3,
+        "unemployment_low": 4.9,
+        "unemployment_high": 6.7,
+        "labor_caution": false
+      },
+      "isparta": {
+        "unemployment": 6.0,
+        "employment": 50.4,
+        "participation": 53.6,
+        "unemployment_low": 4.5,
+        "unemployment_high": 7.6,
+        "labor_caution": false
+      },
+      "burdur": {
+        "unemployment": 5.3,
+        "employment": 51.1,
+        "participation": 53.9,
+        "unemployment_low": 3.8,
+        "unemployment_high": 6.8,
+        "labor_caution": false
+      },
+      "adana": {
+        "unemployment": 11.6,
+        "employment": 45.2,
+        "participation": 51.1,
+        "unemployment_low": 10.4,
+        "unemployment_high": 12.9,
+        "labor_caution": false
+      },
+      "mersin": {
+        "unemployment": 7.7,
+        "employment": 49.2,
+        "participation": 53.2,
+        "unemployment_low": 6.5,
+        "unemployment_high": 8.8,
+        "labor_caution": false
+      },
+      "hatay": {
+        "unemployment": 9.7,
+        "employment": 45.5,
+        "participation": 50.3,
+        "unemployment_low": 8.1,
+        "unemployment_high": 11.2,
+        "labor_caution": false
+      },
+      "kahramanmaras": {
+        "unemployment": 9.9,
+        "employment": 45.8,
+        "participation": 50.8,
+        "unemployment_low": 8.3,
+        "unemployment_high": 11.5,
+        "labor_caution": false
+      },
+      "osmaniye": {
+        "unemployment": 11.6,
+        "employment": 42.9,
+        "participation": 48.5,
+        "unemployment_low": 7.9,
+        "unemployment_high": 15.2,
+        "labor_caution": true
+      },
+      "kirikkale": {
+        "unemployment": 10.0,
+        "employment": 41.8,
+        "participation": 46.5,
+        "unemployment_low": 8.0,
+        "unemployment_high": 12.1,
+        "labor_caution": false
+      },
+      "aksaray": {
+        "unemployment": 7.4,
+        "employment": 48.1,
+        "participation": 52.0,
+        "unemployment_low": 5.6,
+        "unemployment_high": 9.3,
+        "labor_caution": false
+      },
+      "nigde": {
+        "unemployment": 7.4,
+        "employment": 47.5,
+        "participation": 51.3,
+        "unemployment_low": 5.4,
+        "unemployment_high": 9.5,
+        "labor_caution": false
+      },
+      "nevsehir": {
+        "unemployment": 8.0,
+        "employment": 48.4,
+        "participation": 52.6,
+        "unemployment_low": 4.3,
+        "unemployment_high": 11.7,
+        "labor_caution": true
+      },
+      "kirsehir": {
+        "unemployment": 8.8,
+        "employment": 43.7,
+        "participation": 47.9,
+        "unemployment_low": 6.7,
+        "unemployment_high": 11.0,
+        "labor_caution": false
+      },
+      "kayseri": {
+        "unemployment": 6.7,
+        "employment": 47.1,
+        "participation": 50.4,
+        "unemployment_low": 5.5,
+        "unemployment_high": 7.8,
+        "labor_caution": false
+      },
+      "sivas": {
+        "unemployment": 6.9,
+        "employment": 47.4,
+        "participation": 50.9,
+        "unemployment_low": 5.3,
+        "unemployment_high": 8.6,
+        "labor_caution": false
+      },
+      "yozgat": {
+        "unemployment": 6.7,
+        "employment": 48.9,
+        "participation": 52.4,
+        "unemployment_low": 5.1,
+        "unemployment_high": 8.2,
+        "labor_caution": false
+      },
+      "zonguldak": {
+        "unemployment": 10.5,
+        "employment": 45.8,
+        "participation": 51.2,
+        "unemployment_low": 9.0,
+        "unemployment_high": 12.1,
+        "labor_caution": false
+      },
+      "karabuk": {
+        "unemployment": 11.3,
+        "employment": 45.5,
+        "participation": 51.3,
+        "unemployment_low": 9.3,
+        "unemployment_high": 13.2,
+        "labor_caution": false
+      },
+      "bartin": {
+        "unemployment": 7.1,
+        "employment": 50.6,
+        "participation": 54.4,
+        "unemployment_low": 5.1,
+        "unemployment_high": 9.1,
+        "labor_caution": false
+      },
+      "kastamonu": {
+        "unemployment": 4.1,
+        "employment": 55.7,
+        "participation": 58.1,
+        "unemployment_low": 2.3,
+        "unemployment_high": 5.9,
+        "labor_caution": false
+      },
+      "cankiri": {
+        "unemployment": 6.8,
+        "employment": 47.8,
+        "participation": 51.3,
+        "unemployment_low": 3.7,
+        "unemployment_high": 9.9,
+        "labor_caution": true
+      },
+      "sinop": {
+        "unemployment": 6.4,
+        "employment": 48.7,
+        "participation": 52.0,
+        "unemployment_low": 4.7,
+        "unemployment_high": 8.1,
+        "labor_caution": false
+      },
+      "samsun": {
+        "unemployment": 7.6,
+        "employment": 50.6,
+        "participation": 54.7,
+        "unemployment_low": 6.3,
+        "unemployment_high": 8.8,
+        "labor_caution": false
+      },
+      "tokat": {
+        "unemployment": 6.0,
+        "employment": 48.5,
+        "participation": 51.6,
+        "unemployment_low": 4.5,
+        "unemployment_high": 7.6,
+        "labor_caution": false
+      },
+      "corum": {
+        "unemployment": 5.6,
+        "employment": 47.3,
+        "participation": 50.2,
+        "unemployment_low": 4.3,
+        "unemployment_high": 6.9,
+        "labor_caution": false
+      },
+      "amasya": {
+        "unemployment": 6.3,
+        "employment": 51.1,
+        "participation": 54.5,
+        "unemployment_low": 4.6,
+        "unemployment_high": 8.0,
+        "labor_caution": false
+      },
+      "trabzon": {
+        "unemployment": 6.6,
+        "employment": 49.6,
+        "participation": 53.1,
+        "unemployment_low": 5.6,
+        "unemployment_high": 7.7,
+        "labor_caution": false
+      },
+      "ordu": {
+        "unemployment": 6.8,
+        "employment": 50.8,
+        "participation": 54.5,
+        "unemployment_low": 5.5,
+        "unemployment_high": 8.1,
+        "labor_caution": false
+      },
+      "giresun": {
+        "unemployment": 5.1,
+        "employment": 53.0,
+        "participation": 55.8,
+        "unemployment_low": 3.4,
+        "unemployment_high": 6.8,
+        "labor_caution": false
+      },
+      "rize": {
+        "unemployment": 7.6,
+        "employment": 52.9,
+        "participation": 57.2,
+        "unemployment_low": 5.8,
+        "unemployment_high": 9.3,
+        "labor_caution": false
+      },
+      "artvin": {
+        "unemployment": 5.2,
+        "employment": 58.1,
+        "participation": 61.3,
+        "unemployment_low": 2.9,
+        "unemployment_high": 7.6,
+        "labor_caution": false
+      },
+      "gumushane": {
+        "unemployment": 8.5,
+        "employment": 47.9,
+        "participation": 52.4,
+        "unemployment_low": 5.1,
+        "unemployment_high": 12.0,
+        "labor_caution": false
+      },
+      "erzurum": {
+        "unemployment": 6.8,
+        "employment": 48.0,
+        "participation": 51.5,
+        "unemployment_low": 5.6,
+        "unemployment_high": 8.0,
+        "labor_caution": false
+      },
+      "erzincan": {
+        "unemployment": 9.9,
+        "employment": 44.5,
+        "participation": 49.5,
+        "unemployment_low": 6.3,
+        "unemployment_high": 13.5,
+        "labor_caution": true
+      },
+      "bayburt": {
+        "unemployment": 5.5,
+        "employment": 47.8,
+        "participation": 50.6,
+        "unemployment_low": 3.3,
+        "unemployment_high": 7.7,
+        "labor_caution": false
+      },
+      "agri": {
+        "unemployment": 9.3,
+        "employment": 42.6,
+        "participation": 47.0,
+        "unemployment_low": 7.6,
+        "unemployment_high": 10.9,
+        "labor_caution": false
+      },
+      "kars": {
+        "unemployment": 6.7,
+        "employment": 52.9,
+        "participation": 56.7,
+        "unemployment_low": 5.0,
+        "unemployment_high": 8.4,
+        "labor_caution": false
+      },
+      "igdir": {
+        "unemployment": 9.8,
+        "employment": 45.0,
+        "participation": 49.8,
+        "unemployment_low": 7.6,
+        "unemployment_high": 11.9,
+        "labor_caution": false
+      },
+      "ardahan": {
+        "unemployment": 4.0,
+        "employment": 57.2,
+        "participation": 59.6,
+        "unemployment_low": 2.3,
+        "unemployment_high": 5.7,
+        "labor_caution": false
+      },
+      "malatya": {
+        "unemployment": 7.8,
+        "employment": 46.3,
+        "participation": 50.2,
+        "unemployment_low": 6.4,
+        "unemployment_high": 9.1,
+        "labor_caution": false
+      },
+      "elazig": {
+        "unemployment": 8.8,
+        "employment": 42.4,
+        "participation": 46.5,
+        "unemployment_low": 6.7,
+        "unemployment_high": 10.9,
+        "labor_caution": false
+      },
+      "bingol": {
+        "unemployment": 9.6,
+        "employment": 40.3,
+        "participation": 44.5,
+        "unemployment_low": 7.6,
+        "unemployment_high": 11.6,
+        "labor_caution": false
+      },
+      "tunceli": {
+        "unemployment": 5.3,
+        "employment": 46.1,
+        "participation": 48.6,
+        "unemployment_low": 3.0,
+        "unemployment_high": 7.5,
+        "labor_caution": false
+      },
+      "van": {
+        "unemployment": 12.7,
+        "employment": 37.0,
+        "participation": 42.4,
+        "unemployment_low": 10.5,
+        "unemployment_high": 15.0,
+        "labor_caution": false
+      },
+      "mus": {
+        "unemployment": 11.7,
+        "employment": 35.7,
+        "participation": 40.4,
+        "unemployment_low": 7.9,
+        "unemployment_high": 15.4,
+        "labor_caution": true
+      },
+      "bitlis": {
+        "unemployment": 7.6,
+        "employment": 40.7,
+        "participation": 44.0,
+        "unemployment_low": 4.7,
+        "unemployment_high": 10.6,
+        "labor_caution": true
+      },
+      "hakkari": {
+        "unemployment": 13.8,
+        "employment": 32.9,
+        "participation": 38.1,
+        "unemployment_low": 10.6,
+        "unemployment_high": 17.0,
+        "labor_caution": false
+      },
+      "gaziantep": {
+        "unemployment": 9.8,
+        "employment": 46.4,
+        "participation": 51.5,
+        "unemployment_low": 8.6,
+        "unemployment_high": 11.0,
+        "labor_caution": false
+      },
+      "adiyaman": {
+        "unemployment": 10.6,
+        "employment": 47.1,
+        "participation": 52.7,
+        "unemployment_low": 8.6,
+        "unemployment_high": 12.6,
+        "labor_caution": false
+      },
+      "kilis": {
+        "unemployment": 8.4,
+        "employment": 50.8,
+        "participation": 55.5,
+        "unemployment_low": 6.5,
+        "unemployment_high": 10.4,
+        "labor_caution": false
+      },
+      "sanliurfa": {
+        "unemployment": 8.2,
+        "employment": 42.1,
+        "participation": 45.9,
+        "unemployment_low": 6.6,
+        "unemployment_high": 9.8,
+        "labor_caution": false
+      },
+      "diyarbakir": {
+        "unemployment": 9.5,
+        "employment": 41.0,
+        "participation": 45.3,
+        "unemployment_low": 7.6,
+        "unemployment_high": 11.5,
+        "labor_caution": false
+      },
+      "mardin": {
+        "unemployment": 10.5,
+        "employment": 38.0,
+        "participation": 42.5,
+        "unemployment_low": 7.7,
+        "unemployment_high": 13.3,
+        "labor_caution": false
+      },
+      "batman": {
+        "unemployment": 9.6,
+        "employment": 39.1,
+        "participation": 43.2,
+        "unemployment_low": 7.0,
+        "unemployment_high": 12.1,
+        "labor_caution": false
+      },
+      "sirnak": {
+        "unemployment": 9.9,
+        "employment": 38.2,
+        "participation": 42.4,
+        "unemployment_low": 7.3,
+        "unemployment_high": 12.4,
+        "labor_caution": false
+      },
+      "siirt": {
+        "unemployment": 9.4,
+        "employment": 37.3,
+        "participation": 41.2,
+        "unemployment_low": 6.2,
+        "unemployment_high": 12.5,
+        "labor_caution": true
+      }
+    },
+    "source": "https://europemapped.com/tr/issizlik-orani/illere-gore",
+    "download": "https://europemapped.com/data/tr-issizlik-orani/illere-gore.csv",
+    "ok": true,
+    "fetched_at": "2026-12-28T13:37:42.705219+00:00"
+  },
+  "health": {
+    "name": "Sağlık Bakanlığı",
+    "cadence": "annual",
+    "check_days": 7,
+    "checked_at": "2026-12-28T13:40:36.582169+00:00",
+    "period": "2024",
+    "rows": {
+      "adana": {
+        "hospitals": 32,
+        "hospital_beds": 7203,
+        "beds_per_10k": 31.6,
+        "icu_beds_per_10k": 6.8,
+        "family_doctor_load": 2916
+      },
+      "adiyaman": {
+        "hospitals": 11,
+        "hospital_beds": 1077,
+        "beds_per_10k": 17.6,
+        "icu_beds_per_10k": 3.4,
+        "family_doctor_load": 2777
+      },
+      "afyonkarahisar": {
+        "hospitals": 22,
+        "hospital_beds": 2380,
+        "beds_per_10k": 31.7,
+        "icu_beds_per_10k": 4.7,
+        "family_doctor_load": 2789
+      },
+      "agri": {
+        "hospitals": 11,
+        "hospital_beds": 983,
+        "beds_per_10k": 19.7,
+        "icu_beds_per_10k": 2.4,
+        "family_doctor_load": 2716
+      },
+      "amasya": {
+        "hospitals": 8,
+        "hospital_beds": 950,
+        "beds_per_10k": 27.7,
+        "icu_beds_per_10k": 4.3,
+        "family_doctor_load": 2784
+      },
+      "ankara": {
+        "hospitals": 85,
+        "hospital_beds": 24909,
+        "beds_per_10k": 42.5,
+        "icu_beds_per_10k": 7.1,
+        "family_doctor_load": 3124
+      },
+      "antalya": {
+        "hospitals": 48,
+        "hospital_beds": 9215,
+        "beds_per_10k": 33.9,
+        "icu_beds_per_10k": 5.9,
+        "family_doctor_load": 2933
+      },
+      "artvin": {
+        "hospitals": 8,
+        "hospital_beds": 371,
+        "beds_per_10k": 21.9,
+        "icu_beds_per_10k": 2.5,
+        "family_doctor_load": 2869
+      },
+      "aydin": {
+        "hospitals": 26,
+        "hospital_beds": 3610,
+        "beds_per_10k": 31.0,
+        "icu_beds_per_10k": 5.3,
+        "family_doctor_load": 3052
+      },
+      "balikesir": {
+        "hospitals": 25,
+        "hospital_beds": 3410,
+        "beds_per_10k": 26.7,
+        "icu_beds_per_10k": 4.7,
+        "family_doctor_load": 2913
+      },
+      "bilecik": {
+        "hospitals": 8,
+        "hospital_beds": 610,
+        "beds_per_10k": 26.7,
+        "icu_beds_per_10k": 5.0,
+        "family_doctor_load": 2753
+      },
+      "bingol": {
+        "hospitals": 7,
+        "hospital_beds": 651,
+        "beds_per_10k": 23.0,
+        "icu_beds_per_10k": 2.6,
+        "family_doctor_load": 2672
+      },
+      "bitlis": {
+        "hospitals": 8,
+        "hospital_beds": 1065,
+        "beds_per_10k": 29.6,
+        "icu_beds_per_10k": 4.9,
+        "family_doctor_load": 2998
+      },
+      "bolu": {
+        "hospitals": 11,
+        "hospital_beds": 1375,
+        "beds_per_10k": 42.1,
+        "icu_beds_per_10k": 6.6,
+        "family_doctor_load": 2698
+      },
+      "burdur": {
+        "hospitals": 8,
+        "hospital_beds": 770,
+        "beds_per_10k": 27.9,
+        "icu_beds_per_10k": 4.2,
+        "family_doctor_load": 2786
+      },
+      "bursa": {
+        "hospitals": 44,
+        "hospital_beds": 8548,
+        "beds_per_10k": 26.4,
+        "icu_beds_per_10k": 5.1,
+        "family_doctor_load": 3047
+      },
+      "canakkale": {
+        "hospitals": 14,
+        "hospital_beds": 1799,
+        "beds_per_10k": 31.6,
+        "icu_beds_per_10k": 4.9,
+        "family_doctor_load": 2979
+      },
+      "cankiri": {
+        "hospitals": 9,
+        "hospital_beds": 475,
+        "beds_per_10k": 23.8,
+        "icu_beds_per_10k": 2.1,
+        "family_doctor_load": 3125
+      },
+      "corum": {
+        "hospitals": 16,
+        "hospital_beds": 1704,
+        "beds_per_10k": 32.7,
+        "icu_beds_per_10k": 5.2,
+        "family_doctor_load": 2646
+      },
+      "denizli": {
+        "hospitals": 24,
+        "hospital_beds": 3290,
+        "beds_per_10k": 31.0,
+        "icu_beds_per_10k": 5.4,
+        "family_doctor_load": 2965
+      },
+      "diyarbakir": {
+        "hospitals": 28,
+        "hospital_beds": 4991,
+        "beds_per_10k": 27.2,
+        "icu_beds_per_10k": 6.3,
+        "family_doctor_load": 3041
+      },
+      "edirne": {
+        "hospitals": 12,
+        "hospital_beds": 1966,
+        "beds_per_10k": 46.7,
+        "icu_beds_per_10k": 6.4,
+        "family_doctor_load": 2988
+      },
+      "elazig": {
+        "hospitals": 13,
+        "hospital_beds": 3214,
+        "beds_per_10k": 53.2,
+        "icu_beds_per_10k": 8.8,
+        "family_doctor_load": 2849
+      },
+      "erzincan": {
+        "hospitals": 10,
+        "hospital_beds": 665,
+        "beds_per_10k": 27.6,
+        "icu_beds_per_10k": 3.8,
+        "family_doctor_load": 2805
+      },
+      "erzurum": {
+        "hospitals": 20,
+        "hospital_beds": 3694,
+        "beds_per_10k": 49.6,
+        "icu_beds_per_10k": 6.8,
+        "family_doctor_load": 2690
+      },
+      "eskisehir": {
+        "hospitals": 15,
+        "hospital_beds": 3606,
+        "beds_per_10k": 39.1,
+        "icu_beds_per_10k": 7.0,
+        "family_doctor_load": 2935
+      },
+      "gaziantep": {
+        "hospitals": 33,
+        "hospital_beds": 8467,
+        "beds_per_10k": 38.6,
+        "icu_beds_per_10k": 8.6,
+        "family_doctor_load": 2602
+      },
+      "giresun": {
+        "hospitals": 18,
+        "hospital_beds": 1840,
+        "beds_per_10k": 40.4,
+        "icu_beds_per_10k": 6.6,
+        "family_doctor_load": 2763
+      },
+      "gumushane": {
+        "hospitals": 6,
+        "hospital_beds": 325,
+        "beds_per_10k": 22.8,
+        "icu_beds_per_10k": 3.3,
+        "family_doctor_load": 2852
+      },
+      "hakkari": {
+        "hospitals": 5,
+        "hospital_beds": 494,
+        "beds_per_10k": 17.5,
+        "icu_beds_per_10k": 2.8,
+        "family_doctor_load": 3171
+      },
+      "hatay": {
+        "hospitals": 21,
+        "hospital_beds": 4023,
+        "beds_per_10k": 25.8,
+        "icu_beds_per_10k": 4.1,
+        "family_doctor_load": 2920
+      },
+      "isparta": {
+        "hospitals": 15,
+        "hospital_beds": 2206,
+        "beds_per_10k": 49.4,
+        "icu_beds_per_10k": 10.6,
+        "family_doctor_load": 2657
+      },
+      "mersin": {
+        "hospitals": 27,
+        "hospital_beds": 5314,
+        "beds_per_10k": 27.2,
+        "icu_beds_per_10k": 5.3,
+        "family_doctor_load": 2934
+      },
+      "istanbul": {
+        "hospitals": 230,
+        "hospital_beds": 47062,
+        "beds_per_10k": 30.0,
+        "icu_beds_per_10k": 5.9,
+        "family_doctor_load": 3128
+      },
+      "izmir": {
+        "hospitals": 64,
+        "hospital_beds": 14522,
+        "beds_per_10k": 32.3,
+        "icu_beds_per_10k": 5.8,
+        "family_doctor_load": 3116
+      },
+      "kars": {
+        "hospitals": 8,
+        "hospital_beds": 787,
+        "beds_per_10k": 28.9,
+        "icu_beds_per_10k": 4.1,
+        "family_doctor_load": 2779
+      },
+      "kastamonu": {
+        "hospitals": 21,
+        "hospital_beds": 1204,
+        "beds_per_10k": 31.5,
+        "icu_beds_per_10k": 3.4,
+        "family_doctor_load": 3032
+      },
+      "kayseri": {
+        "hospitals": 27,
+        "hospital_beds": 4833,
+        "beds_per_10k": 33.3,
+        "icu_beds_per_10k": 6.1,
+        "family_doctor_load": 2848
+      },
+      "kirklareli": {
+        "hospitals": 10,
+        "hospital_beds": 1016,
+        "beds_per_10k": 26.8,
+        "icu_beds_per_10k": 5.1,
+        "family_doctor_load": 2808
+      },
+      "kirsehir": {
+        "hospitals": 6,
+        "hospital_beds": 600,
+        "beds_per_10k": 24.5,
+        "icu_beds_per_10k": 3.4,
+        "family_doctor_load": 2844
+      },
+      "kocaeli": {
+        "hospitals": 29,
+        "hospital_beds": 5670,
+        "beds_per_10k": 26.6,
+        "icu_beds_per_10k": 5.3,
+        "family_doctor_load": 3132
+      },
+      "konya": {
+        "hospitals": 48,
+        "hospital_beds": 8883,
+        "beds_per_10k": 38.1,
+        "icu_beds_per_10k": 7.0,
+        "family_doctor_load": 2972
+      },
+      "kutahya": {
+        "hospitals": 15,
+        "hospital_beds": 2311,
+        "beds_per_10k": 40.5,
+        "icu_beds_per_10k": 4.5,
+        "family_doctor_load": 2608
+      },
+      "malatya": {
+        "hospitals": 18,
+        "hospital_beds": 3373,
+        "beds_per_10k": 44.9,
+        "icu_beds_per_10k": 8.2,
+        "family_doctor_load": 2597
+      },
+      "manisa": {
+        "hospitals": 28,
+        "hospital_beds": 4775,
+        "beds_per_10k": 32.4,
+        "icu_beds_per_10k": 6.2,
+        "family_doctor_load": 2957
+      },
+      "kahramanmaras": {
+        "hospitals": 16,
+        "hospital_beds": 2828,
+        "beds_per_10k": 24.9,
+        "icu_beds_per_10k": 6.3,
+        "family_doctor_load": 2780
+      },
+      "mardin": {
+        "hospitals": 12,
+        "hospital_beds": 1856,
+        "beds_per_10k": 20.7,
+        "icu_beds_per_10k": 4.2,
+        "family_doctor_load": 2800
+      },
+      "mugla": {
+        "hospitals": 24,
+        "hospital_beds": 2787,
+        "beds_per_10k": 25.8,
+        "icu_beds_per_10k": 3.4,
+        "family_doctor_load": 3109
+      },
+      "mus": {
+        "hospitals": 7,
+        "hospital_beds": 755,
+        "beds_per_10k": 19.2,
+        "icu_beds_per_10k": 2.7,
+        "family_doctor_load": 2995
+      },
+      "nevsehir": {
+        "hospitals": 11,
+        "hospital_beds": 857,
+        "beds_per_10k": 27.0,
+        "icu_beds_per_10k": 4.6,
+        "family_doctor_load": 2765
+      },
+      "nigde": {
+        "hospitals": 8,
+        "hospital_beds": 949,
+        "beds_per_10k": 25.5,
+        "icu_beds_per_10k": 3.7,
+        "family_doctor_load": 2720
+      },
+      "ordu": {
+        "hospitals": 18,
+        "hospital_beds": 2261,
+        "beds_per_10k": 29.3,
+        "icu_beds_per_10k": 5.0,
+        "family_doctor_load": 2833
+      },
+      "rize": {
+        "hospitals": 11,
+        "hospital_beds": 1121,
+        "beds_per_10k": 32.3,
+        "icu_beds_per_10k": 3.6,
+        "family_doctor_load": 3243
+      },
+      "sakarya": {
+        "hospitals": 19,
+        "hospital_beds": 2491,
+        "beds_per_10k": 22.4,
+        "icu_beds_per_10k": 4.1,
+        "family_doctor_load": 3248
+      },
+      "samsun": {
+        "hospitals": 25,
+        "hospital_beds": 5268,
+        "beds_per_10k": 38.1,
+        "icu_beds_per_10k": 6.4,
+        "family_doctor_load": 2966
+      },
+      "siirt": {
+        "hospitals": 8,
+        "hospital_beds": 783,
+        "beds_per_10k": 23.3,
+        "icu_beds_per_10k": 3.7,
+        "family_doctor_load": 3115
+      },
+      "sinop": {
+        "hospitals": 7,
+        "hospital_beds": 660,
+        "beds_per_10k": 29.1,
+        "icu_beds_per_10k": 5.1,
+        "family_doctor_load": 3152
+      },
+      "sivas": {
+        "hospitals": 20,
+        "hospital_beds": 2930,
+        "beds_per_10k": 46.0,
+        "icu_beds_per_10k": 6.6,
+        "family_doctor_load": 2949
+      },
+      "tekirdag": {
+        "hospitals": 20,
+        "hospital_beds": 3232,
+        "beds_per_10k": 27.2,
+        "icu_beds_per_10k": 5.9,
+        "family_doctor_load": 3036
+      },
+      "tokat": {
+        "hospitals": 15,
+        "hospital_beds": 2272,
+        "beds_per_10k": 37.1,
+        "icu_beds_per_10k": 5.4,
+        "family_doctor_load": 2917
+      },
+      "trabzon": {
+        "hospitals": 22,
+        "hospital_beds": 3279,
+        "beds_per_10k": 39.9,
+        "icu_beds_per_10k": 5.6,
+        "family_doctor_load": 2797
+      },
+      "tunceli": {
+        "hospitals": 6,
+        "hospital_beds": 150,
+        "beds_per_10k": 17.3,
+        "icu_beds_per_10k": 2.7,
+        "family_doctor_load": 2794
+      },
+      "sanliurfa": {
+        "hospitals": 20,
+        "hospital_beds": 4329,
+        "beds_per_10k": 19.3,
+        "icu_beds_per_10k": 5.5,
+        "family_doctor_load": 3134
+      },
+      "usak": {
+        "hospitals": 7,
+        "hospital_beds": 1142,
+        "beds_per_10k": 30.4,
+        "icu_beds_per_10k": 4.3,
+        "family_doctor_load": 2700
+      },
+      "van": {
+        "hospitals": 15,
+        "hospital_beds": 3074,
+        "beds_per_10k": 27.5,
+        "icu_beds_per_10k": 5.8,
+        "family_doctor_load": 2668
+      },
+      "yozgat": {
+        "hospitals": 15,
+        "hospital_beds": 1270,
+        "beds_per_10k": 30.7,
+        "icu_beds_per_10k": 3.8,
+        "family_doctor_load": 2811
+      },
+      "zonguldak": {
+        "hospitals": 12,
+        "hospital_beds": 2313,
+        "beds_per_10k": 39.4,
+        "icu_beds_per_10k": 5.9,
+        "family_doctor_load": 2934
+      },
+      "aksaray": {
+        "hospitals": 11,
+        "hospital_beds": 1126,
+        "beds_per_10k": 25.6,
+        "icu_beds_per_10k": 4.3,
+        "family_doctor_load": 2872
+      },
+      "bayburt": {
+        "hospitals": 3,
+        "hospital_beds": 205,
+        "beds_per_10k": 24.5,
+        "icu_beds_per_10k": 3.9,
+        "family_doctor_load": 2536
+      },
+      "karaman": {
+        "hospitals": 6,
+        "hospital_beds": 659,
+        "beds_per_10k": 25.1,
+        "icu_beds_per_10k": 4.7,
+        "family_doctor_load": 2682
+      },
+      "kirikkale": {
+        "hospitals": 7,
+        "hospital_beds": 1254,
+        "beds_per_10k": 44.3,
+        "icu_beds_per_10k": 5.4,
+        "family_doctor_load": 2948
+      },
+      "batman": {
+        "hospitals": 12,
+        "hospital_beds": 1815,
+        "beds_per_10k": 27.7,
+        "icu_beds_per_10k": 6.5,
+        "family_doctor_load": 2962
+      },
+      "sirnak": {
+        "hospitals": 7,
+        "hospital_beds": 740,
+        "beds_per_10k": 13.0,
+        "icu_beds_per_10k": 2.0,
+        "family_doctor_load": 3136
+      },
+      "bartin": {
+        "hospitals": 4,
+        "hospital_beds": 507,
+        "beds_per_10k": 24.5,
+        "icu_beds_per_10k": 5.8,
+        "family_doctor_load": 2617
+      },
+      "ardahan": {
+        "hospitals": 4,
+        "hospital_beds": 210,
+        "beds_per_10k": 23.0,
+        "icu_beds_per_10k": 2.8,
+        "family_doctor_load": 2538
+      },
+      "igdir": {
+        "hospitals": 4,
+        "hospital_beds": 325,
+        "beds_per_10k": 15.7,
+        "icu_beds_per_10k": 2.9,
+        "family_doctor_load": 2955
+      },
+      "yalova": {
+        "hospitals": 7,
+        "hospital_beds": 797,
+        "beds_per_10k": 25.9,
+        "icu_beds_per_10k": 6.8,
+        "family_doctor_load": 3079
+      },
+      "karabuk": {
+        "hospitals": 6,
+        "hospital_beds": 779,
+        "beds_per_10k": 31.1,
+        "icu_beds_per_10k": 5.2,
+        "family_doctor_load": 2846
+      },
+      "kilis": {
+        "hospitals": 2,
+        "hospital_beds": 430,
+        "beds_per_10k": 27.4,
+        "icu_beds_per_10k": 5.1,
+        "family_doctor_load": 2903
+      },
+      "osmaniye": {
+        "hospitals": 10,
+        "hospital_beds": 1753,
+        "beds_per_10k": 31.2,
+        "icu_beds_per_10k": 6.9,
+        "family_doctor_load": 2764
+      },
+      "duzce": {
+        "hospitals": 9,
+        "hospital_beds": 916,
+        "beds_per_10k": 22.2,
+        "icu_beds_per_10k": 4.1,
+        "family_doctor_load": 2864
+      },
+      "tr": {
+        "hospitals": 1562,
+        "hospital_beds": 268359,
+        "beds_per_10k": 31.3,
+        "icu_beds_per_10k": 5.7,
+        "family_doctor_load": 2970
+      }
+    },
+    "source": "https://sbsgm.saglik.gov.tr/TR-114956/saglik-istatistikleri-yilligi-2024-yayinlanmistir.html",
+    "download": "https://dosyamerkez.saglik.gov.tr/Eklenti/52859/0/siy2024tr31122025pdf.pdf",
+    "ok": false,
+    "fetched_at": "2026-12-28T13:37:42.705219+00:00",
+    "error": "The read operation timed out"
+  },
+  "schools": {
+    "name": "Millî Eğitim Bakanlığı",
+    "cadence": "annual",
+    "check_days": 7,
+    "checked_at": "2026-12-28T13:41:21.031457+00:00",
+    "fetched_at": "2026-12-28T13:41:21.031478+00:00",
+    "period": "2025-2026",
+    "rows": {
+      "tr": {
+        "primary_students_per_school": 216,
+        "middle_students_per_school": 274,
+        "primary_students_per_teacher": 17,
+        "middle_students_per_teacher": 13,
+        "basic_students_per_classroom": 22,
+        "high_students_per_teacher": 12,
+        "high_students_per_classroom": 21,
+        "primary_schools": 25000,
+        "middle_schools": 18977,
+        "basic_schools": 43977
+      },
+      "istanbul": {
+        "primary_students_per_school": 550,
+        "middle_students_per_school": 498,
+        "primary_students_per_teacher": 21,
+        "middle_students_per_teacher": 17,
+        "basic_students_per_classroom": 27,
+        "high_students_per_teacher": 14,
+        "high_students_per_classroom": 24,
+        "primary_schools": 1676,
+        "middle_schools": 1778,
+        "basic_schools": 3454
+      },
+      "tekirdag": {
+        "primary_students_per_school": 385,
+        "middle_students_per_school": 371,
+        "primary_students_per_teacher": 19,
+        "middle_students_per_teacher": 16,
+        "basic_students_per_classroom": 28,
+        "high_students_per_teacher": 13,
+        "high_students_per_classroom": 23,
+        "primary_schools": 187,
+        "middle_schools": 183,
+        "basic_schools": 370
+      },
+      "edirne": {
+        "primary_students_per_school": 174,
+        "middle_students_per_school": 190,
+        "primary_students_per_teacher": 13,
+        "middle_students_per_teacher": 11,
+        "basic_students_per_classroom": 17,
+        "high_students_per_teacher": 8,
+        "high_students_per_classroom": 15,
+        "primary_schools": 96,
+        "middle_schools": 89,
+        "basic_schools": 185
+      },
+      "kirklareli": {
+        "primary_students_per_school": 200,
+        "middle_students_per_school": 213,
+        "primary_students_per_teacher": 15,
+        "middle_students_per_teacher": 12,
+        "basic_students_per_classroom": 17,
+        "high_students_per_teacher": 10,
+        "high_students_per_classroom": 17,
+        "primary_schools": 82,
+        "middle_schools": 74,
+        "basic_schools": 156
+      },
+      "balikesir": {
+        "primary_students_per_school": 173,
+        "middle_students_per_school": 222,
+        "primary_students_per_teacher": 13,
+        "middle_students_per_teacher": 10,
+        "basic_students_per_classroom": 17,
+        "high_students_per_teacher": 9,
+        "high_students_per_classroom": 20,
+        "primary_schools": 329,
+        "middle_schools": 261,
+        "basic_schools": 590
+      },
+      "canakkale": {
+        "primary_students_per_school": 191,
+        "middle_students_per_school": 230,
+        "primary_students_per_teacher": 13,
+        "middle_students_per_teacher": 11,
+        "basic_students_per_classroom": 18,
+        "high_students_per_teacher": 9,
+        "high_students_per_classroom": 17,
+        "primary_schools": 130,
+        "middle_schools": 109,
+        "basic_schools": 239
+      },
+      "izmir": {
+        "primary_students_per_school": 276,
+        "middle_students_per_school": 332,
+        "primary_students_per_teacher": 15,
+        "middle_students_per_teacher": 13,
+        "basic_students_per_classroom": 24,
+        "high_students_per_teacher": 11,
+        "high_students_per_classroom": 22,
+        "primary_schools": 833,
+        "middle_schools": 691,
+        "basic_schools": 1524
+      },
+      "aydin": {
+        "primary_students_per_school": 180,
+        "middle_students_per_school": 239,
+        "primary_students_per_teacher": 13,
+        "middle_students_per_teacher": 11,
+        "basic_students_per_classroom": 19,
+        "high_students_per_teacher": 9,
+        "high_students_per_classroom": 19,
+        "primary_schools": 336,
+        "middle_schools": 248,
+        "basic_schools": 584
+      },
+      "denizli": {
+        "primary_students_per_school": 207,
+        "middle_students_per_school": 237,
+        "primary_students_per_teacher": 14,
+        "middle_students_per_teacher": 11,
+        "basic_students_per_classroom": 18,
+        "high_students_per_teacher": 9,
+        "high_students_per_classroom": 18,
+        "primary_schools": 270,
+        "middle_schools": 240,
+        "basic_schools": 510
+      },
+      "mugla": {
+        "primary_students_per_school": 155,
+        "middle_students_per_school": 207,
+        "primary_students_per_teacher": 13,
+        "middle_students_per_teacher": 10,
+        "basic_students_per_classroom": 19,
+        "high_students_per_teacher": 10,
+        "high_students_per_classroom": 21,
+        "primary_schools": 335,
+        "middle_schools": 252,
+        "basic_schools": 587
+      },
+      "manisa": {
+        "primary_students_per_school": 177,
+        "middle_students_per_school": 236,
+        "primary_students_per_teacher": 15,
+        "middle_students_per_teacher": 12,
+        "basic_students_per_classroom": 20,
+        "high_students_per_teacher": 12,
+        "high_students_per_classroom": 22,
+        "primary_schools": 454,
+        "middle_schools": 343,
+        "basic_schools": 797
+      },
+      "afyonkarahisar": {
+        "primary_students_per_school": 118,
+        "middle_students_per_school": 148,
+        "primary_students_per_teacher": 13,
+        "middle_students_per_teacher": 11,
+        "basic_students_per_classroom": 16,
+        "high_students_per_teacher": 10,
+        "high_students_per_classroom": 17,
+        "primary_schools": 356,
+        "middle_schools": 283,
+        "basic_schools": 639
+      },
+      "kutahya": {
+        "primary_students_per_school": 133,
+        "middle_students_per_school": 179,
+        "primary_students_per_teacher": 13,
+        "middle_students_per_teacher": 11,
+        "basic_students_per_classroom": 15,
+        "high_students_per_teacher": 10,
+        "high_students_per_classroom": 17,
+        "primary_schools": 190,
+        "middle_schools": 149,
+        "basic_schools": 339
+      },
+      "usak": {
+        "primary_students_per_school": 152,
+        "middle_students_per_school": 198,
+        "primary_students_per_teacher": 13,
+        "middle_students_per_teacher": 11,
+        "basic_students_per_classroom": 18,
+        "high_students_per_teacher": 10,
+        "high_students_per_classroom": 20,
+        "primary_schools": 122,
+        "middle_schools": 95,
+        "basic_schools": 217
+      },
+      "bursa": {
+        "primary_students_per_school": 392,
+        "middle_students_per_school": 384,
+        "primary_students_per_teacher": 18,
+        "middle_students_per_teacher": 14,
+        "basic_students_per_classroom": 26,
+        "high_students_per_teacher": 12,
+        "high_students_per_classroom": 23,
+        "primary_schools": 518,
+        "middle_schools": 511,
+        "basic_schools": 1029
+      },
+      "eskisehir": {
+        "primary_students_per_school": 274,
+        "middle_students_per_school": 310,
+        "primary_students_per_teacher": 13,
+        "middle_students_per_teacher": 11,
+        "basic_students_per_classroom": 21,
+        "high_students_per_teacher": 9,
+        "high_students_per_classroom": 19,
+        "primary_schools": 161,
+        "middle_schools": 143,
+        "basic_schools": 304
+      },
+      "bilecik": {
+        "primary_students_per_school": 206,
+        "middle_students_per_school": 223,
+        "primary_students_per_teacher": 16,
+        "middle_students_per_teacher": 13,
+        "basic_students_per_classroom": 18,
+        "high_students_per_teacher": 10,
+        "high_students_per_classroom": 19,
+        "primary_schools": 57,
+        "middle_schools": 51,
+        "basic_schools": 108
+      },
+      "kocaeli": {
+        "primary_students_per_school": 381,
+        "middle_students_per_school": 354,
+        "primary_students_per_teacher": 17,
+        "middle_students_per_teacher": 14,
+        "basic_students_per_classroom": 23,
+        "high_students_per_teacher": 12,
+        "high_students_per_classroom": 23,
+        "primary_schools": 367,
+        "middle_schools": 370,
+        "basic_schools": 737
+      },
+      "sakarya": {
+        "primary_students_per_school": 229,
+        "middle_students_per_school": 224,
+        "primary_students_per_teacher": 16,
+        "middle_students_per_teacher": 12,
+        "basic_students_per_classroom": 20,
+        "high_students_per_teacher": 11,
+        "high_students_per_classroom": 20,
+        "primary_schools": 285,
+        "middle_schools": 269,
+        "basic_schools": 554
+      },
+      "duzce": {
+        "primary_students_per_school": 201,
+        "middle_students_per_school": 215,
+        "primary_students_per_teacher": 15,
+        "middle_students_per_teacher": 11,
+        "basic_students_per_classroom": 17,
+        "high_students_per_teacher": 10,
+        "high_students_per_classroom": 20,
+        "primary_schools": 114,
+        "middle_schools": 101,
+        "basic_schools": 215
+      },
+      "bolu": {
+        "primary_students_per_school": 233,
+        "middle_students_per_school": 220,
+        "primary_students_per_teacher": 13,
+        "middle_students_per_teacher": 10,
+        "basic_students_per_classroom": 17,
+        "high_students_per_teacher": 9,
+        "high_students_per_classroom": 18,
+        "primary_schools": 64,
+        "middle_schools": 68,
+        "basic_schools": 132
+      },
+      "yalova": {
+        "primary_students_per_school": 270,
+        "middle_students_per_school": 237,
+        "primary_students_per_teacher": 17,
+        "middle_students_per_teacher": 12,
+        "basic_students_per_classroom": 20,
+        "high_students_per_teacher": 11,
+        "high_students_per_classroom": 18,
+        "primary_schools": 64,
+        "middle_schools": 67,
+        "basic_schools": 131
+      },
+      "ankara": {
+        "primary_students_per_school": 354,
+        "middle_students_per_school": 367,
+        "primary_students_per_teacher": 15,
+        "middle_students_per_teacher": 13,
+        "basic_students_per_classroom": 19,
+        "high_students_per_teacher": 10,
+        "high_students_per_classroom": 18,
+        "primary_schools": 905,
+        "middle_schools": 878,
+        "basic_schools": 1783
+      },
+      "konya": {
+        "primary_students_per_school": 229,
+        "middle_students_per_school": 266,
+        "primary_students_per_teacher": 16,
+        "middle_students_per_teacher": 13,
+        "basic_students_per_classroom": 22,
+        "high_students_per_teacher": 11,
+        "high_students_per_classroom": 18,
+        "primary_schools": 693,
+        "middle_schools": 565,
+        "basic_schools": 1258
+      },
+      "karaman": {
+        "primary_students_per_school": 151,
+        "middle_students_per_school": 192,
+        "primary_students_per_teacher": 14,
+        "middle_students_per_teacher": 11,
+        "basic_students_per_classroom": 15,
+        "high_students_per_teacher": 11,
+        "high_students_per_classroom": 16,
+        "primary_schools": 99,
+        "middle_schools": 76,
+        "basic_schools": 175
+      },
+      "antalya": {
+        "primary_students_per_school": 269,
+        "middle_students_per_school": 270,
+        "primary_students_per_teacher": 15,
+        "middle_students_per_teacher": 13,
+        "basic_students_per_classroom": 21,
+        "high_students_per_teacher": 11,
+        "high_students_per_classroom": 22,
+        "primary_schools": 574,
+        "middle_schools": 571,
+        "basic_schools": 1145
+      },
+      "isparta": {
+        "primary_students_per_school": 124,
+        "middle_students_per_school": 162,
+        "primary_students_per_teacher": 12,
+        "middle_students_per_teacher": 9,
+        "basic_students_per_classroom": 16,
+        "high_students_per_teacher": 9,
+        "high_students_per_classroom": 18,
+        "primary_schools": 175,
+        "middle_schools": 136,
+        "basic_schools": 311
+      },
+      "burdur": {
+        "primary_students_per_school": 148,
+        "middle_students_per_school": 155,
+        "primary_students_per_teacher": 12,
+        "middle_students_per_teacher": 9,
+        "basic_students_per_classroom": 16,
+        "high_students_per_teacher": 9,
+        "high_students_per_classroom": 17,
+        "primary_schools": 85,
+        "middle_schools": 81,
+        "basic_schools": 166
+      },
+      "adana": {
+        "primary_students_per_school": 303,
+        "middle_students_per_school": 413,
+        "primary_students_per_teacher": 17,
+        "middle_students_per_teacher": 14,
+        "basic_students_per_classroom": 26,
+        "high_students_per_teacher": 12,
+        "high_students_per_classroom": 23,
+        "primary_schools": 557,
+        "middle_schools": 394,
+        "basic_schools": 951
+      },
+      "mersin": {
+        "primary_students_per_school": 277,
+        "middle_students_per_school": 310,
+        "primary_students_per_teacher": 16,
+        "middle_students_per_teacher": 13,
+        "basic_students_per_classroom": 25,
+        "high_students_per_teacher": 11,
+        "high_students_per_classroom": 22,
+        "primary_schools": 479,
+        "middle_schools": 418,
+        "basic_schools": 897
+      },
+      "hatay": {
+        "primary_students_per_school": 211,
+        "middle_students_per_school": 255,
+        "primary_students_per_teacher": 16,
+        "middle_students_per_teacher": 14,
+        "basic_students_per_classroom": 21,
+        "high_students_per_teacher": 13,
+        "high_students_per_classroom": 22,
+        "primary_schools": 617,
+        "middle_schools": 488,
+        "basic_schools": 1105
+      },
+      "kahramanmaras": {
+        "primary_students_per_school": 198,
+        "middle_students_per_school": 250,
+        "primary_students_per_teacher": 18,
+        "middle_students_per_teacher": 14,
+        "basic_students_per_classroom": 24,
+        "high_students_per_teacher": 13,
+        "high_students_per_classroom": 24,
+        "primary_schools": 433,
+        "middle_schools": 341,
+        "basic_schools": 774
+      },
+      "osmaniye": {
+        "primary_students_per_school": 235,
+        "middle_students_per_school": 291,
+        "primary_students_per_teacher": 15,
+        "middle_students_per_teacher": 13,
+        "basic_students_per_classroom": 21,
+        "high_students_per_teacher": 12,
+        "high_students_per_classroom": 22,
+        "primary_schools": 181,
+        "middle_schools": 142,
+        "basic_schools": 323
+      },
+      "kirikkale": {
+        "primary_students_per_school": 212,
+        "middle_students_per_school": 237,
+        "primary_students_per_teacher": 14,
+        "middle_students_per_teacher": 11,
+        "basic_students_per_classroom": 17,
+        "high_students_per_teacher": 9,
+        "high_students_per_classroom": 17,
+        "primary_schools": 67,
+        "middle_schools": 59,
+        "basic_schools": 126
+      },
+      "aksaray": {
+        "primary_students_per_school": 131,
+        "middle_students_per_school": 189,
+        "primary_students_per_teacher": 15,
+        "middle_students_per_teacher": 12,
+        "basic_students_per_classroom": 17,
+        "high_students_per_teacher": 11,
+        "high_students_per_classroom": 20,
+        "primary_schools": 208,
+        "middle_schools": 143,
+        "basic_schools": 351
+      },
+      "nigde": {
+        "primary_students_per_school": 145,
+        "middle_students_per_school": 184,
+        "primary_students_per_teacher": 14,
+        "middle_students_per_teacher": 11,
+        "basic_students_per_classroom": 16,
+        "high_students_per_teacher": 11,
+        "high_students_per_classroom": 18,
+        "primary_schools": 156,
+        "middle_schools": 123,
+        "basic_schools": 279
+      },
+      "nevsehir": {
+        "primary_students_per_school": 142,
+        "middle_students_per_school": 169,
+        "primary_students_per_teacher": 13,
+        "middle_students_per_teacher": 10,
+        "basic_students_per_classroom": 15,
+        "high_students_per_teacher": 9,
+        "high_students_per_classroom": 17,
+        "primary_schools": 125,
+        "middle_schools": 104,
+        "basic_schools": 229
+      },
+      "kirsehir": {
+        "primary_students_per_school": 181,
+        "middle_students_per_school": 196,
+        "primary_students_per_teacher": 12,
+        "middle_students_per_teacher": 9,
+        "basic_students_per_classroom": 17,
+        "high_students_per_teacher": 8,
+        "high_students_per_classroom": 14,
+        "primary_schools": 69,
+        "middle_schools": 63,
+        "basic_schools": 132
+      },
+      "kayseri": {
+        "primary_students_per_school": 243,
+        "middle_students_per_school": 279,
+        "primary_students_per_teacher": 16,
+        "middle_students_per_teacher": 12,
+        "basic_students_per_classroom": 22,
+        "high_students_per_teacher": 12,
+        "high_students_per_classroom": 22,
+        "primary_schools": 394,
+        "middle_schools": 344,
+        "basic_schools": 738
+      },
+      "sivas": {
+        "primary_students_per_school": 123,
+        "middle_students_per_school": 169,
+        "primary_students_per_teacher": 15,
+        "middle_students_per_teacher": 11,
+        "basic_students_per_classroom": 16,
+        "high_students_per_teacher": 10,
+        "high_students_per_classroom": 17,
+        "primary_schools": 265,
+        "middle_schools": 192,
+        "basic_schools": 457
+      },
+      "yozgat": {
+        "primary_students_per_school": 117,
+        "middle_students_per_school": 133,
+        "primary_students_per_teacher": 13,
+        "middle_students_per_teacher": 10,
+        "basic_students_per_classroom": 14,
+        "high_students_per_teacher": 10,
+        "high_students_per_classroom": 14,
+        "primary_schools": 172,
+        "middle_schools": 151,
+        "basic_schools": 323
+      },
+      "zonguldak": {
+        "primary_students_per_school": 133,
+        "middle_students_per_school": 211,
+        "primary_students_per_teacher": 12,
+        "middle_students_per_teacher": 11,
+        "basic_students_per_classroom": 15,
+        "high_students_per_teacher": 10,
+        "high_students_per_classroom": 19,
+        "primary_schools": 182,
+        "middle_schools": 126,
+        "basic_schools": 308
+      },
+      "karabuk": {
+        "primary_students_per_school": 163,
+        "middle_students_per_school": 140,
+        "primary_students_per_teacher": 14,
+        "middle_students_per_teacher": 10,
+        "basic_students_per_classroom": 17,
+        "high_students_per_teacher": 9,
+        "high_students_per_classroom": 16,
+        "primary_schools": 63,
+        "middle_schools": 75,
+        "basic_schools": 138
+      },
+      "bartin": {
+        "primary_students_per_school": 125,
+        "middle_students_per_school": 180,
+        "primary_students_per_teacher": 13,
+        "middle_students_per_teacher": 10,
+        "basic_students_per_classroom": 13,
+        "high_students_per_teacher": 10,
+        "high_students_per_classroom": 19,
+        "primary_schools": 67,
+        "middle_schools": 49,
+        "basic_schools": 116
+      },
+      "kastamonu": {
+        "primary_students_per_school": 158,
+        "middle_students_per_school": 153,
+        "primary_students_per_teacher": 15,
+        "middle_students_per_teacher": 10,
+        "basic_students_per_classroom": 16,
+        "high_students_per_teacher": 9,
+        "high_students_per_classroom": 16,
+        "primary_schools": 98,
+        "middle_schools": 104,
+        "basic_schools": 202
+      },
+      "cankiri": {
+        "primary_students_per_school": 175,
+        "middle_students_per_school": 192,
+        "primary_students_per_teacher": 16,
+        "middle_students_per_teacher": 12,
+        "basic_students_per_classroom": 16,
+        "high_students_per_teacher": 10,
+        "high_students_per_classroom": 14,
+        "primary_schools": 50,
+        "middle_schools": 44,
+        "basic_schools": 94
+      },
+      "sinop": {
+        "primary_students_per_school": 195,
+        "middle_students_per_school": 232,
+        "primary_students_per_teacher": 14,
+        "middle_students_per_teacher": 11,
+        "basic_students_per_classroom": 16,
+        "high_students_per_teacher": 9,
+        "high_students_per_classroom": 16,
+        "primary_schools": 50,
+        "middle_schools": 42,
+        "basic_schools": 92
+      },
+      "samsun": {
+        "primary_students_per_school": 181,
+        "middle_students_per_school": 223,
+        "primary_students_per_teacher": 13,
+        "middle_students_per_teacher": 10,
+        "basic_students_per_classroom": 17,
+        "high_students_per_teacher": 10,
+        "high_students_per_classroom": 18,
+        "primary_schools": 393,
+        "middle_schools": 325,
+        "basic_schools": 718
+      },
+      "tokat": {
+        "primary_students_per_school": 118,
+        "middle_students_per_school": 174,
+        "primary_students_per_teacher": 13,
+        "middle_students_per_teacher": 10,
+        "basic_students_per_classroom": 16,
+        "high_students_per_teacher": 10,
+        "high_students_per_classroom": 20,
+        "primary_schools": 238,
+        "middle_schools": 165,
+        "basic_schools": 403
+      },
+      "corum": {
+        "primary_students_per_school": 166,
+        "middle_students_per_school": 186,
+        "primary_students_per_teacher": 14,
+        "middle_students_per_teacher": 10,
+        "basic_students_per_classroom": 17,
+        "high_students_per_teacher": 9,
+        "high_students_per_classroom": 17,
+        "primary_schools": 153,
+        "middle_schools": 141,
+        "basic_schools": 294
+      },
+      "amasya": {
+        "primary_students_per_school": 144,
+        "middle_students_per_school": 168,
+        "primary_students_per_teacher": 13,
+        "middle_students_per_teacher": 10,
+        "basic_students_per_classroom": 15,
+        "high_students_per_teacher": 9,
+        "high_students_per_classroom": 17,
+        "primary_schools": 112,
+        "middle_schools": 99,
+        "basic_schools": 211
+      },
+      "trabzon": {
+        "primary_students_per_school": 212,
+        "middle_students_per_school": 201,
+        "primary_students_per_teacher": 14,
+        "middle_students_per_teacher": 10,
+        "basic_students_per_classroom": 18,
+        "high_students_per_teacher": 9,
+        "high_students_per_classroom": 17,
+        "primary_schools": 201,
+        "middle_schools": 209,
+        "basic_schools": 410
+      },
+      "ordu": {
+        "primary_students_per_school": 190,
+        "middle_students_per_school": 196,
+        "primary_students_per_teacher": 14,
+        "middle_students_per_teacher": 10,
+        "basic_students_per_classroom": 18,
+        "high_students_per_teacher": 10,
+        "high_students_per_classroom": 19,
+        "primary_schools": 194,
+        "middle_schools": 192,
+        "basic_schools": 386
+      },
+      "giresun": {
+        "primary_students_per_school": 169,
+        "middle_students_per_school": 164,
+        "primary_students_per_teacher": 14,
+        "middle_students_per_teacher": 9,
+        "basic_students_per_classroom": 16,
+        "high_students_per_teacher": 8,
+        "high_students_per_classroom": 15,
+        "primary_schools": 111,
+        "middle_schools": 117,
+        "basic_schools": 228
+      },
+      "rize": {
+        "primary_students_per_school": 196,
+        "middle_students_per_school": 177,
+        "primary_students_per_teacher": 14,
+        "middle_students_per_teacher": 10,
+        "basic_students_per_classroom": 15,
+        "high_students_per_teacher": 9,
+        "high_students_per_classroom": 15,
+        "primary_schools": 85,
+        "middle_schools": 93,
+        "basic_schools": 178
+      },
+      "artvin": {
+        "primary_students_per_school": 145,
+        "middle_students_per_school": 138,
+        "primary_students_per_teacher": 14,
+        "middle_students_per_teacher": 10,
+        "basic_students_per_classroom": 14,
+        "high_students_per_teacher": 8,
+        "high_students_per_classroom": 12,
+        "primary_schools": 48,
+        "middle_schools": 50,
+        "basic_schools": 98
+      },
+      "gumushane": {
+        "primary_students_per_school": 100,
+        "middle_students_per_school": 110,
+        "primary_students_per_teacher": 14,
+        "middle_students_per_teacher": 8,
+        "basic_students_per_classroom": 12,
+        "high_students_per_teacher": 8,
+        "high_students_per_classroom": 13,
+        "primary_schools": 54,
+        "middle_schools": 47,
+        "basic_schools": 101
+      },
+      "erzurum": {
+        "primary_students_per_school": 69,
+        "middle_students_per_school": 141,
+        "primary_students_per_teacher": 14,
+        "middle_students_per_teacher": 11,
+        "basic_students_per_classroom": 15,
+        "high_students_per_teacher": 10,
+        "high_students_per_classroom": 17,
+        "primary_schools": 704,
+        "middle_schools": 334,
+        "basic_schools": 1038
+      },
+      "erzincan": {
+        "primary_students_per_school": 144,
+        "middle_students_per_school": 166,
+        "primary_students_per_teacher": 14,
+        "middle_students_per_teacher": 10,
+        "basic_students_per_classroom": 15,
+        "high_students_per_teacher": 9,
+        "high_students_per_classroom": 16,
+        "primary_schools": 82,
+        "middle_schools": 70,
+        "basic_schools": 152
+      },
+      "bayburt": {
+        "primary_students_per_school": 92,
+        "middle_students_per_school": 73,
+        "primary_students_per_teacher": 13,
+        "middle_students_per_teacher": 10,
+        "basic_students_per_classroom": 13,
+        "high_students_per_teacher": 10,
+        "high_students_per_classroom": 18,
+        "primary_schools": 44,
+        "middle_schools": 55,
+        "basic_schools": 99
+      },
+      "agri": {
+        "primary_students_per_school": 74,
+        "middle_students_per_school": 171,
+        "primary_students_per_teacher": 16,
+        "middle_students_per_teacher": 14,
+        "basic_students_per_classroom": 16,
+        "high_students_per_teacher": 13,
+        "high_students_per_classroom": 19,
+        "primary_schools": 600,
+        "middle_schools": 251,
+        "basic_schools": 851
+      },
+      "kars": {
+        "primary_students_per_school": 46,
+        "middle_students_per_school": 107,
+        "primary_students_per_teacher": 12,
+        "middle_students_per_teacher": 11,
+        "basic_students_per_classroom": 13,
+        "high_students_per_teacher": 11,
+        "high_students_per_classroom": 18,
+        "primary_schools": 384,
+        "middle_schools": 163,
+        "basic_schools": 547
+      },
+      "igdir": {
+        "primary_students_per_school": 106,
+        "middle_students_per_school": 163,
+        "primary_students_per_teacher": 15,
+        "middle_students_per_teacher": 12,
+        "basic_students_per_classroom": 16,
+        "high_students_per_teacher": 12,
+        "high_students_per_classroom": 21,
+        "primary_schools": 146,
+        "middle_schools": 93,
+        "basic_schools": 239
+      },
+      "ardahan": {
+        "primary_students_per_school": 58,
+        "middle_students_per_school": 84,
+        "primary_students_per_teacher": 12,
+        "middle_students_per_teacher": 9,
+        "basic_students_per_classroom": 12,
+        "high_students_per_teacher": 9,
+        "high_students_per_classroom": 12,
+        "primary_schools": 76,
+        "middle_schools": 54,
+        "basic_schools": 130
+      },
+      "malatya": {
+        "primary_students_per_school": 166,
+        "middle_students_per_school": 181,
+        "primary_students_per_teacher": 15,
+        "middle_students_per_teacher": 10,
+        "basic_students_per_classroom": 19,
+        "high_students_per_teacher": 10,
+        "high_students_per_classroom": 19,
+        "primary_schools": 277,
+        "middle_schools": 249,
+        "basic_schools": 526
+      },
+      "elazig": {
+        "primary_students_per_school": 191,
+        "middle_students_per_school": 237,
+        "primary_students_per_teacher": 16,
+        "middle_students_per_teacher": 12,
+        "basic_students_per_classroom": 20,
+        "high_students_per_teacher": 10,
+        "high_students_per_classroom": 21,
+        "primary_schools": 187,
+        "middle_schools": 146,
+        "basic_schools": 333
+      },
+      "bingol": {
+        "primary_students_per_school": 96,
+        "middle_students_per_school": 202,
+        "primary_students_per_teacher": 15,
+        "middle_students_per_teacher": 12,
+        "basic_students_per_classroom": 20,
+        "high_students_per_teacher": 11,
+        "high_students_per_classroom": 20,
+        "primary_schools": 202,
+        "middle_schools": 91,
+        "basic_schools": 293
+      },
+      "tunceli": {
+        "primary_students_per_school": 103,
+        "middle_students_per_school": 113,
+        "primary_students_per_teacher": 11,
+        "middle_students_per_teacher": 8,
+        "basic_students_per_classroom": 14,
+        "high_students_per_teacher": 6,
+        "high_students_per_classroom": 10,
+        "primary_schools": 28,
+        "middle_schools": 24,
+        "basic_schools": 52
+      },
+      "van": {
+        "primary_students_per_school": 109,
+        "middle_students_per_school": 218,
+        "primary_students_per_teacher": 18,
+        "middle_students_per_teacher": 14,
+        "basic_students_per_classroom": 21,
+        "high_students_per_teacher": 13,
+        "high_students_per_classroom": 21,
+        "primary_schools": 887,
+        "middle_schools": 410,
+        "basic_schools": 1297
+      },
+      "mus": {
+        "primary_students_per_school": 82,
+        "middle_students_per_school": 168,
+        "primary_students_per_teacher": 15,
+        "middle_students_per_teacher": 14,
+        "basic_students_per_classroom": 16,
+        "high_students_per_teacher": 12,
+        "high_students_per_classroom": 17,
+        "primary_schools": 417,
+        "middle_schools": 193,
+        "basic_schools": 610
+      },
+      "bitlis": {
+        "primary_students_per_school": 72,
+        "middle_students_per_school": 133,
+        "primary_students_per_teacher": 15,
+        "middle_students_per_teacher": 12,
+        "basic_students_per_classroom": 16,
+        "high_students_per_teacher": 12,
+        "high_students_per_classroom": 19,
+        "primary_schools": 420,
+        "middle_schools": 209,
+        "basic_schools": 629
+      },
+      "hakkari": {
+        "primary_students_per_school": 91,
+        "middle_students_per_school": 132,
+        "primary_students_per_teacher": 15,
+        "middle_students_per_teacher": 12,
+        "basic_students_per_classroom": 20,
+        "high_students_per_teacher": 13,
+        "high_students_per_classroom": 20,
+        "primary_schools": 216,
+        "middle_schools": 139,
+        "basic_schools": 355
+      },
+      "gaziantep": {
+        "primary_students_per_school": 359,
+        "middle_students_per_school": 466,
+        "primary_students_per_teacher": 22,
+        "middle_students_per_teacher": 17,
+        "basic_students_per_classroom": 27,
+        "high_students_per_teacher": 14,
+        "high_students_per_classroom": 23,
+        "primary_schools": 636,
+        "middle_schools": 452,
+        "basic_schools": 1088
+      },
+      "adiyaman": {
+        "primary_students_per_school": 133,
+        "middle_students_per_school": 199,
+        "primary_students_per_teacher": 16,
+        "middle_students_per_teacher": 12,
+        "basic_students_per_classroom": 18,
+        "high_students_per_teacher": 12,
+        "high_students_per_classroom": 20,
+        "primary_schools": 369,
+        "middle_schools": 234,
+        "basic_schools": 603
+      },
+      "kilis": {
+        "primary_students_per_school": 162,
+        "middle_students_per_school": 314,
+        "primary_students_per_teacher": 19,
+        "middle_students_per_teacher": 16,
+        "basic_students_per_classroom": 28,
+        "high_students_per_teacher": 13,
+        "high_students_per_classroom": 24,
+        "primary_schools": 108,
+        "middle_schools": 50,
+        "basic_schools": 158
+      },
+      "sanliurfa": {
+        "primary_students_per_school": 198,
+        "middle_students_per_school": 278,
+        "primary_students_per_teacher": 22,
+        "middle_students_per_teacher": 17,
+        "basic_students_per_classroom": 28,
+        "high_students_per_teacher": 15,
+        "high_students_per_classroom": 22,
+        "primary_schools": 1339,
+        "middle_schools": 811,
+        "basic_schools": 2150
+      },
+      "diyarbakir": {
+        "primary_students_per_school": 182,
+        "middle_students_per_school": 306,
+        "primary_students_per_teacher": 18,
+        "middle_students_per_teacher": 15,
+        "basic_students_per_classroom": 27,
+        "high_students_per_teacher": 13,
+        "high_students_per_classroom": 24,
+        "primary_schools": 911,
+        "middle_schools": 487,
+        "basic_schools": 1398
+      },
+      "mardin": {
+        "primary_students_per_school": 139,
+        "middle_students_per_school": 228,
+        "primary_students_per_teacher": 19,
+        "middle_students_per_teacher": 16,
+        "basic_students_per_classroom": 25,
+        "high_students_per_teacher": 13,
+        "high_students_per_classroom": 20,
+        "primary_schools": 628,
+        "middle_schools": 337,
+        "basic_schools": 965
+      },
+      "batman": {
+        "primary_students_per_school": 160,
+        "middle_students_per_school": 270,
+        "primary_students_per_teacher": 19,
+        "middle_students_per_teacher": 15,
+        "basic_students_per_classroom": 23,
+        "high_students_per_teacher": 13,
+        "high_students_per_classroom": 20,
+        "primary_schools": 369,
+        "middle_schools": 201,
+        "basic_schools": 570
+      },
+      "sirnak": {
+        "primary_students_per_school": 175,
+        "middle_students_per_school": 185,
+        "primary_students_per_teacher": 18,
+        "middle_students_per_teacher": 14,
+        "basic_students_per_classroom": 22,
+        "high_students_per_teacher": 16,
+        "high_students_per_classroom": 21,
+        "primary_schools": 300,
+        "middle_schools": 254,
+        "basic_schools": 554
+      },
+      "siirt": {
+        "primary_students_per_school": 102,
+        "middle_students_per_school": 185,
+        "primary_students_per_teacher": 17,
+        "middle_students_per_teacher": 14,
+        "basic_students_per_classroom": 20,
+        "high_students_per_teacher": 13,
+        "high_students_per_classroom": 19,
+        "primary_schools": 291,
+        "middle_schools": 148,
+        "basic_schools": 439
+      }
+    },
+    "source": "https://sgb.meb.gov.tr/istatistik_2026/resmi_istatistik2.html",
+    "download": "https://sgb.meb.gov.tr/istatistik_2026/29.pdf",
+    "ok": true
+  },
+  "rent_regions": {
+    "name": "TCMB Yeni Kiracı Kira Endeksi",
+    "cadence": "monthly",
+    "check_days": 1,
+    "checked_at": "2026-12-28T13:40:36.582169+00:00",
+    "period": "2026-11",
+    "rows": {
+      "istanbul": {
+        "rent_inflation_yoy": 33.5,
+        "rent_region": "İstanbul"
+      },
+      "kilis": {
+        "rent_inflation_yoy": 27.9,
+        "rent_region": "Kilis, Adıyaman, Gaziantep, Diyarbakır, Şanlıurfa, Batman, Mardin, Siirt, Şırnak"
+      },
+      "adiyaman": {
+        "rent_inflation_yoy": 27.9,
+        "rent_region": "Kilis, Adıyaman, Gaziantep, Diyarbakır, Şanlıurfa, Batman, Mardin, Siirt, Şırnak"
+      },
+      "gaziantep": {
+        "rent_inflation_yoy": 27.9,
+        "rent_region": "Kilis, Adıyaman, Gaziantep, Diyarbakır, Şanlıurfa, Batman, Mardin, Siirt, Şırnak"
+      },
+      "diyarbakir": {
+        "rent_inflation_yoy": 27.9,
+        "rent_region": "Kilis, Adıyaman, Gaziantep, Diyarbakır, Şanlıurfa, Batman, Mardin, Siirt, Şırnak"
+      },
+      "sanliurfa": {
+        "rent_inflation_yoy": 27.9,
+        "rent_region": "Kilis, Adıyaman, Gaziantep, Diyarbakır, Şanlıurfa, Batman, Mardin, Siirt, Şırnak"
+      },
+      "batman": {
+        "rent_inflation_yoy": 27.9,
+        "rent_region": "Kilis, Adıyaman, Gaziantep, Diyarbakır, Şanlıurfa, Batman, Mardin, Siirt, Şırnak"
+      },
+      "mardin": {
+        "rent_inflation_yoy": 27.9,
+        "rent_region": "Kilis, Adıyaman, Gaziantep, Diyarbakır, Şanlıurfa, Batman, Mardin, Siirt, Şırnak"
+      },
+      "siirt": {
+        "rent_inflation_yoy": 27.9,
+        "rent_region": "Kilis, Adıyaman, Gaziantep, Diyarbakır, Şanlıurfa, Batman, Mardin, Siirt, Şırnak"
+      },
+      "sirnak": {
+        "rent_inflation_yoy": 27.9,
+        "rent_region": "Kilis, Adıyaman, Gaziantep, Diyarbakır, Şanlıurfa, Batman, Mardin, Siirt, Şırnak"
+      },
+      "nevsehir": {
+        "rent_inflation_yoy": 26.2,
+        "rent_region": "Nevşehir, Niğde, Aksaray, Kırıkkale, Kırşehir, Kayseri, Sivas, Yozgat"
+      },
+      "nigde": {
+        "rent_inflation_yoy": 26.2,
+        "rent_region": "Nevşehir, Niğde, Aksaray, Kırıkkale, Kırşehir, Kayseri, Sivas, Yozgat"
+      },
+      "aksaray": {
+        "rent_inflation_yoy": 26.2,
+        "rent_region": "Nevşehir, Niğde, Aksaray, Kırıkkale, Kırşehir, Kayseri, Sivas, Yozgat"
+      },
+      "kirikkale": {
+        "rent_inflation_yoy": 26.2,
+        "rent_region": "Nevşehir, Niğde, Aksaray, Kırıkkale, Kırşehir, Kayseri, Sivas, Yozgat"
+      },
+      "kirsehir": {
+        "rent_inflation_yoy": 26.2,
+        "rent_region": "Nevşehir, Niğde, Aksaray, Kırıkkale, Kırşehir, Kayseri, Sivas, Yozgat"
+      },
+      "kayseri": {
+        "rent_inflation_yoy": 26.2,
+        "rent_region": "Nevşehir, Niğde, Aksaray, Kırıkkale, Kırşehir, Kayseri, Sivas, Yozgat"
+      },
+      "sivas": {
+        "rent_inflation_yoy": 26.2,
+        "rent_region": "Nevşehir, Niğde, Aksaray, Kırıkkale, Kırşehir, Kayseri, Sivas, Yozgat"
+      },
+      "yozgat": {
+        "rent_inflation_yoy": 26.2,
+        "rent_region": "Nevşehir, Niğde, Aksaray, Kırıkkale, Kırşehir, Kayseri, Sivas, Yozgat"
+      },
+      "artvin": {
+        "rent_inflation_yoy": 25.1,
+        "rent_region": "Artvin, Giresun, Gümüşhane, Ordu, Rize, Trabzon"
+      },
+      "giresun": {
+        "rent_inflation_yoy": 25.1,
+        "rent_region": "Artvin, Giresun, Gümüşhane, Ordu, Rize, Trabzon"
+      },
+      "gumushane": {
+        "rent_inflation_yoy": 25.1,
+        "rent_region": "Artvin, Giresun, Gümüşhane, Ordu, Rize, Trabzon"
+      },
+      "ordu": {
+        "rent_inflation_yoy": 25.1,
+        "rent_region": "Artvin, Giresun, Gümüşhane, Ordu, Rize, Trabzon"
+      },
+      "rize": {
+        "rent_inflation_yoy": 25.1,
+        "rent_region": "Artvin, Giresun, Gümüşhane, Ordu, Rize, Trabzon"
+      },
+      "trabzon": {
+        "rent_inflation_yoy": 25.1,
+        "rent_region": "Artvin, Giresun, Gümüşhane, Ordu, Rize, Trabzon"
+      },
+      "tr": {
+        "rent_inflation_yoy": 24.9,
+        "rent_region": "Türkiye"
+      },
+      "bingol": {
+        "rent_inflation_yoy": 24.2,
+        "rent_region": "Bingöl, Elazığ, Malatya, Tunceli, Van, Bitlis, Hakkâri, Muş"
+      },
+      "elazig": {
+        "rent_inflation_yoy": 24.2,
+        "rent_region": "Bingöl, Elazığ, Malatya, Tunceli, Van, Bitlis, Hakkâri, Muş"
+      },
+      "malatya": {
+        "rent_inflation_yoy": 24.2,
+        "rent_region": "Bingöl, Elazığ, Malatya, Tunceli, Van, Bitlis, Hakkâri, Muş"
+      },
+      "tunceli": {
+        "rent_inflation_yoy": 24.2,
+        "rent_region": "Bingöl, Elazığ, Malatya, Tunceli, Van, Bitlis, Hakkâri, Muş"
+      },
+      "van": {
+        "rent_inflation_yoy": 24.2,
+        "rent_region": "Bingöl, Elazığ, Malatya, Tunceli, Van, Bitlis, Hakkâri, Muş"
+      },
+      "bitlis": {
+        "rent_inflation_yoy": 24.2,
+        "rent_region": "Bingöl, Elazığ, Malatya, Tunceli, Van, Bitlis, Hakkâri, Muş"
+      },
+      "hakkari": {
+        "rent_inflation_yoy": 24.2,
+        "rent_region": "Bingöl, Elazığ, Malatya, Tunceli, Van, Bitlis, Hakkâri, Muş"
+      },
+      "mus": {
+        "rent_inflation_yoy": 24.2,
+        "rent_region": "Bingöl, Elazığ, Malatya, Tunceli, Van, Bitlis, Hakkâri, Muş"
+      },
+      "antalya": {
+        "rent_inflation_yoy": 23.5,
+        "rent_region": "Antalya, Burdur, Isparta"
+      },
+      "burdur": {
+        "rent_inflation_yoy": 23.5,
+        "rent_region": "Antalya, Burdur, Isparta"
+      },
+      "isparta": {
+        "rent_inflation_yoy": 23.5,
+        "rent_region": "Antalya, Burdur, Isparta"
+      },
+      "bursa": {
+        "rent_inflation_yoy": 23.4,
+        "rent_region": "Bursa, Eskişehir, Bilecik"
+      },
+      "eskisehir": {
+        "rent_inflation_yoy": 23.4,
+        "rent_region": "Bursa, Eskişehir, Bilecik"
+      },
+      "bilecik": {
+        "rent_inflation_yoy": 23.4,
+        "rent_region": "Bursa, Eskişehir, Bilecik"
+      },
+      "ankara": {
+        "rent_inflation_yoy": 23.3,
+        "rent_region": "Ankara"
+      },
+      "aydin": {
+        "rent_inflation_yoy": 22.3,
+        "rent_region": "Aydın, Denizli, Muğla"
+      },
+      "denizli": {
+        "rent_inflation_yoy": 22.3,
+        "rent_region": "Aydın, Denizli, Muğla"
+      },
+      "mugla": {
+        "rent_inflation_yoy": 22.3,
+        "rent_region": "Aydın, Denizli, Muğla"
+      },
+      "bolu": {
+        "rent_inflation_yoy": 21.5,
+        "rent_region": "Bolu, Kocaeli, Sakarya, Yalova, Düzce"
+      },
+      "kocaeli": {
+        "rent_inflation_yoy": 21.5,
+        "rent_region": "Bolu, Kocaeli, Sakarya, Yalova, Düzce"
+      },
+      "sakarya": {
+        "rent_inflation_yoy": 21.5,
+        "rent_region": "Bolu, Kocaeli, Sakarya, Yalova, Düzce"
+      },
+      "yalova": {
+        "rent_inflation_yoy": 21.5,
+        "rent_region": "Bolu, Kocaeli, Sakarya, Yalova, Düzce"
+      },
+      "duzce": {
+        "rent_inflation_yoy": 21.5,
+        "rent_region": "Bolu, Kocaeli, Sakarya, Yalova, Düzce"
+      },
+      "zonguldak": {
+        "rent_inflation_yoy": 20.8,
+        "rent_region": "Zonguldak, Bartın, Karabük, Çankırı, Kastamonu, Sinop, Samsun, Çorum, Amasya, Tokat"
+      },
+      "bartin": {
+        "rent_inflation_yoy": 20.8,
+        "rent_region": "Zonguldak, Bartın, Karabük, Çankırı, Kastamonu, Sinop, Samsun, Çorum, Amasya, Tokat"
+      },
+      "karabuk": {
+        "rent_inflation_yoy": 20.8,
+        "rent_region": "Zonguldak, Bartın, Karabük, Çankırı, Kastamonu, Sinop, Samsun, Çorum, Amasya, Tokat"
+      },
+      "cankiri": {
+        "rent_inflation_yoy": 20.8,
+        "rent_region": "Zonguldak, Bartın, Karabük, Çankırı, Kastamonu, Sinop, Samsun, Çorum, Amasya, Tokat"
+      },
+      "kastamonu": {
+        "rent_inflation_yoy": 20.8,
+        "rent_region": "Zonguldak, Bartın, Karabük, Çankırı, Kastamonu, Sinop, Samsun, Çorum, Amasya, Tokat"
+      },
+      "sinop": {
+        "rent_inflation_yoy": 20.8,
+        "rent_region": "Zonguldak, Bartın, Karabük, Çankırı, Kastamonu, Sinop, Samsun, Çorum, Amasya, Tokat"
+      },
+      "samsun": {
+        "rent_inflation_yoy": 20.8,
+        "rent_region": "Zonguldak, Bartın, Karabük, Çankırı, Kastamonu, Sinop, Samsun, Çorum, Amasya, Tokat"
+      },
+      "corum": {
+        "rent_inflation_yoy": 20.8,
+        "rent_region": "Zonguldak, Bartın, Karabük, Çankırı, Kastamonu, Sinop, Samsun, Çorum, Amasya, Tokat"
+      },
+      "amasya": {
+        "rent_inflation_yoy": 20.8,
+        "rent_region": "Zonguldak, Bartın, Karabük, Çankırı, Kastamonu, Sinop, Samsun, Çorum, Amasya, Tokat"
+      },
+      "tokat": {
+        "rent_inflation_yoy": 20.8,
+        "rent_region": "Zonguldak, Bartın, Karabük, Çankırı, Kastamonu, Sinop, Samsun, Çorum, Amasya, Tokat"
+      },
+      "erzurum": {
+        "rent_inflation_yoy": 20.5,
+        "rent_region": "Erzurum, Erzincan, Bayburt, Ağrı, Ardahan, Kars, Iğdır"
+      },
+      "erzincan": {
+        "rent_inflation_yoy": 20.5,
+        "rent_region": "Erzurum, Erzincan, Bayburt, Ağrı, Ardahan, Kars, Iğdır"
+      },
+      "bayburt": {
+        "rent_inflation_yoy": 20.5,
+        "rent_region": "Erzurum, Erzincan, Bayburt, Ağrı, Ardahan, Kars, Iğdır"
+      },
+      "agri": {
+        "rent_inflation_yoy": 20.5,
+        "rent_region": "Erzurum, Erzincan, Bayburt, Ağrı, Ardahan, Kars, Iğdır"
+      },
+      "ardahan": {
+        "rent_inflation_yoy": 20.5,
+        "rent_region": "Erzurum, Erzincan, Bayburt, Ağrı, Ardahan, Kars, Iğdır"
+      },
+      "kars": {
+        "rent_inflation_yoy": 20.5,
+        "rent_region": "Erzurum, Erzincan, Bayburt, Ağrı, Ardahan, Kars, Iğdır"
+      },
+      "igdir": {
+        "rent_inflation_yoy": 20.5,
+        "rent_region": "Erzurum, Erzincan, Bayburt, Ağrı, Ardahan, Kars, Iğdır"
+      },
+      "hatay": {
+        "rent_inflation_yoy": 20.5,
+        "rent_region": "Hatay, Kahramanmaraş, Osmaniye"
+      },
+      "kahramanmaras": {
+        "rent_inflation_yoy": 20.5,
+        "rent_region": "Hatay, Kahramanmaraş, Osmaniye"
+      },
+      "osmaniye": {
+        "rent_inflation_yoy": 20.5,
+        "rent_region": "Hatay, Kahramanmaraş, Osmaniye"
+      },
+      "izmir": {
+        "rent_inflation_yoy": 20.4,
+        "rent_region": "İzmir"
+      },
+      "afyonkarahisar": {
+        "rent_inflation_yoy": 19.3,
+        "rent_region": "Afyonkarahisar, Kütahya, Manisa, Uşak"
+      },
+      "kutahya": {
+        "rent_inflation_yoy": 19.3,
+        "rent_region": "Afyonkarahisar, Kütahya, Manisa, Uşak"
+      },
+      "manisa": {
+        "rent_inflation_yoy": 19.3,
+        "rent_region": "Afyonkarahisar, Kütahya, Manisa, Uşak"
+      },
+      "usak": {
+        "rent_inflation_yoy": 19.3,
+        "rent_region": "Afyonkarahisar, Kütahya, Manisa, Uşak"
+      },
+      "konya": {
+        "rent_inflation_yoy": 19.3,
+        "rent_region": "Konya, Karaman"
+      },
+      "karaman": {
+        "rent_inflation_yoy": 19.3,
+        "rent_region": "Konya, Karaman"
+      },
+      "adana": {
+        "rent_inflation_yoy": 18.1,
+        "rent_region": "Adana, Mersin"
+      },
+      "mersin": {
+        "rent_inflation_yoy": 18.1,
+        "rent_region": "Adana, Mersin"
+      },
+      "edirne": {
+        "rent_inflation_yoy": 17.0,
+        "rent_region": "Edirne, Kırklareli, Tekirdağ"
+      },
+      "kirklareli": {
+        "rent_inflation_yoy": 17.0,
+        "rent_region": "Edirne, Kırklareli, Tekirdağ"
+      },
+      "tekirdag": {
+        "rent_inflation_yoy": 17.0,
+        "rent_region": "Edirne, Kırklareli, Tekirdağ"
+      },
+      "balikesir": {
+        "rent_inflation_yoy": 16.6,
+        "rent_region": "Balıkesir, Çanakkale"
+      },
+      "canakkale": {
+        "rent_inflation_yoy": 16.6,
+        "rent_region": "Balıkesir, Çanakkale"
+      }
+    },
+    "source": "https://www.tcmb.gov.tr/",
+    "download": "https://www.tcmb.gov.tr/wps/wcm/connect/8bbac42a-c854-4c58-8b0c-e7e55c35ec2d/KFE.pdf?MOD=AJPERES",
+    "ok": true,
+    "fetched_at": "2026-12-28T13:37:42.705219+00:00"
+  },
+  "rent_levels": {
+    "name": "BETAM / sahibindex",
+    "cadence": "monthly",
+    "check_days": 1,
+    "checked_at": "2026-12-28T13:40:36.582169+00:00",
+    "period": "2026-10",
+    "rows": {
+      "tr": {
+        "rent_per_m2": 294.0
+      },
+      "istanbul": {
+        "rent_per_m2": 460.0
+      },
+      "ankara": {
+        "rent_per_m2": 292.3
+      },
+      "izmir": {
+        "rent_per_m2": 327.3
+      }
+    },
+    "source": "https://betam.bahcesehir.edu.tr/2026/11/sahibindex-kiralik-konut-piyasasi-gorunumu-kasim-2026/",
+    "download": "https://betam.bahcesehir.edu.tr/2026/11/sahibindex-kiralik-konut-piyasasi-gorunumu-kasim-2026/",
+    "ok": true,
+    "fetched_at": "2026-12-28T13:37:42.705219+00:00"
+  }
+}

@@ -64,3 +64,20 @@ Belediye kaynağı kesildiğinde son başarılı veri, varsa, zaman damgasıyla 
 - İSPARK, İETT, İzmir ulaşım ve belediye açık veri kaynakları.
 - Trafik/hava kalitesi eşleştirmesi ve hava koşullarına göre betimsel analiz.
 - Kaynak lisans kontrolü.
+
+
+## Yapısal göstergeler (otomatik)
+
+`docs/data/social.json` beş bağımsız kaynağın son doğrulanmış yayınını, dönemini, kapsamasını, bağlantısını, kontrol zamanını ve hata durumunu saklar. Saatlik Actions akışı kira kaynaklarını günde bir, yıllık kaynakları haftada bir kontrol eder; hata olursa 6 saat sonra tekrar denenir. Eski, eksik veya doğrulamadan geçmeyen yeni yayın mevcut verinin üzerine yazılmaz. Dönemler kaynak yayınını ifade eder, kontrol saati yeni bir gözlem anlamına gelmez.
+
+| Kaynak | Ölçüm | Yayın / kontrol |
+|---|---|---|
+| [TÜİK / Europe Mapped](https://europemapped.com/tr/issizlik-orani/illere-gore) ([CSV](https://europemapped.com/data/tr-issizlik-orani/illere-gore.csv), [TÜİK bülteni](https://veriportali.tuik.gov.tr/Bulten/Index?dil=1&p=57996)) | İşsizlik, istihdam, katılım, %95 güven aralığı ve ihtiyat bayrağı; 81 il | Yıllık / haftalık |
+| [Sağlık Bakanlığı](https://sbsgm.saglik.gov.tr/) | Hastane ve yatak sayısı, 10 bin kişiye yatak ve yoğun bakım yatağı, aile hekimliği birimi başına nüfus (yıllık Tablo 7.20) | Yıllık / haftalık |
+| [MEB](https://sgb.meb.gov.tr/web/istatistik2.html) | İlkokul ve ortaokul sayısı (2.5.a/b), kademelere göre okul, öğretmen ve derslik başına öğrenci (1.12) | Eğitim yılı / haftalık |
+| [TCMB](https://www.tcmb.gov.tr/) | Yeni Kiracı Kira Endeksi yıllık yüzde değişimi, 19 istatistik bölgesi (Grafik 8); 81 il bölgeleriyle eşleştirilir | Aylık / günlük |
+| [BETAM / sahibindex](https://betam.bahcesehir.edu.tr/) | Ortalama kiralık konut ilan TL/m²; İstanbul, Ankara, İzmir ve Türkiye geneli | Aylık / günlük |
+
+Yapısal koşullar pilot puanı işsizlik (ters), yatak yoğunluğu, temel eğitim öğrenci/derslik (ters) ve kişi başı GSYH için il yüzdelik sıralamalarının eşit ağırlıklı ortalamasıdır. Kurum kapasitesi doğrudan hizmet kalitesi değildir. Türkiye puanı il sıralamalarının ortalamasıdır. Kira artışı bölgesel bir endeks; kira seviyesi ise yalnız üç ilde bulunduğu için puana dahil değildir. Sağlık/okul/işgücü yılları farklı olabilir. Ulusal değerler ilgili kaynakların Türkiye değerleridir.
+
+`python scripts/social.py --force` tüm kaynakları yeniden kontrol eder (Python 3.11+, `pdftotext` / poppler-utils).
