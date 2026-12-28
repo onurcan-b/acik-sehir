@@ -270,6 +270,96 @@
     "value": 7.458
   },
   {
+    "city": "adana",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 43
+  },
+  {
+    "city": "adana",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 12.9
+  },
+  {
+    "city": "adana",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 31.4
+  },
+  {
+    "city": "adana",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 20.7
+  },
+  {
+    "city": "adana",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "adana",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 95
+  },
+  {
+    "city": "adana",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 9.3
+  },
+  {
+    "city": "adana",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "adana",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 297.0
+  },
+  {
+    "city": "adana",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 2.4
+  },
+  {
     "city": "adiyaman",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -538,6 +628,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 10.742
+  },
+  {
+    "city": "adiyaman",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 39
+  },
+  {
+    "city": "adiyaman",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 9.0
+  },
+  {
+    "city": "adiyaman",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 23.7
+  },
+  {
+    "city": "adiyaman",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 14.7
+  },
+  {
+    "city": "adiyaman",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.3
+  },
+  {
+    "city": "adiyaman",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 90
+  },
+  {
+    "city": "adiyaman",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 7.7
+  },
+  {
+    "city": "adiyaman",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "adiyaman",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 37.0
+  },
+  {
+    "city": "adiyaman",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 3.6
   },
   {
     "city": "afyonkarahisar",
@@ -810,6 +990,96 @@
     "value": 5.192
   },
   {
+    "city": "afyonkarahisar",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 40
+  },
+  {
+    "city": "afyonkarahisar",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 12.8
+  },
+  {
+    "city": "afyonkarahisar",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 20.9
+  },
+  {
+    "city": "afyonkarahisar",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 15.3
+  },
+  {
+    "city": "afyonkarahisar",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "afyonkarahisar",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 94
+  },
+  {
+    "city": "afyonkarahisar",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 1.9
+  },
+  {
+    "city": "afyonkarahisar",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "afyonkarahisar",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 18.0
+  },
+  {
+    "city": "afyonkarahisar",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 2.3
+  },
+  {
     "city": "agri",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -1078,6 +1348,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 3.846
+  },
+  {
+    "city": "agri",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 42
+  },
+  {
+    "city": "agri",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 8.9
+  },
+  {
+    "city": "agri",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 23.2
+  },
+  {
+    "city": "agri",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 18.4
+  },
+  {
+    "city": "agri",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.4
+  },
+  {
+    "city": "agri",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 97
+  },
+  {
+    "city": "agri",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": -2.8
+  },
+  {
+    "city": "agri",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "agri",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 162.0
+  },
+  {
+    "city": "agri",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 2.3
   },
   {
     "city": "aksaray",
@@ -1350,6 +1710,96 @@
     "value": 4.513
   },
   {
+    "city": "aksaray",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 45
+  },
+  {
+    "city": "aksaray",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 9.7
+  },
+  {
+    "city": "aksaray",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 25.1
+  },
+  {
+    "city": "aksaray",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 22.9
+  },
+  {
+    "city": "aksaray",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "aksaray",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 96
+  },
+  {
+    "city": "aksaray",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 4.1
+  },
+  {
+    "city": "aksaray",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "aksaray",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 180.0
+  },
+  {
+    "city": "aksaray",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 2.9
+  },
+  {
     "city": "amasya",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -1618,6 +2068,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 3.842
+  },
+  {
+    "city": "amasya",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 51
+  },
+  {
+    "city": "amasya",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 7.5
+  },
+  {
+    "city": "amasya",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 39.2
+  },
+  {
+    "city": "amasya",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 33.4
+  },
+  {
+    "city": "amasya",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.1
+  },
+  {
+    "city": "amasya",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 92
+  },
+  {
+    "city": "amasya",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 6.7
+  },
+  {
+    "city": "amasya",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "amasya",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 106.0
+  },
+  {
+    "city": "amasya",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 2.6
   },
   {
     "city": "ankara",
@@ -1890,6 +2430,96 @@
     "value": 3.433
   },
   {
+    "city": "ankara",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 64
+  },
+  {
+    "city": "ankara",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 40.3
+  },
+  {
+    "city": "ankara",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 73.1
+  },
+  {
+    "city": "ankara",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 58.9
+  },
+  {
+    "city": "ankara",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "ankara",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 93
+  },
+  {
+    "city": "ankara",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 5.0
+  },
+  {
+    "city": "ankara",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "ankara",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 243.0
+  },
+  {
+    "city": "ankara",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 3.2
+  },
+  {
     "city": "antalya",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -2158,6 +2788,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 8.579
+  },
+  {
+    "city": "antalya",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 45
+  },
+  {
+    "city": "antalya",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 6.3
+  },
+  {
+    "city": "antalya",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 29.0
+  },
+  {
+    "city": "antalya",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 23.4
+  },
+  {
+    "city": "antalya",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "antalya",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 75
+  },
+  {
+    "city": "antalya",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 10.1
+  },
+  {
+    "city": "antalya",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "antalya",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 353.0
+  },
+  {
+    "city": "antalya",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 5.8
   },
   {
     "city": "ardahan",
@@ -2430,6 +3150,96 @@
     "value": 3.3
   },
   {
+    "city": "ardahan",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 44
+  },
+  {
+    "city": "ardahan",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 7.4
+  },
+  {
+    "city": "ardahan",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 31.8
+  },
+  {
+    "city": "ardahan",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 21.9
+  },
+  {
+    "city": "ardahan",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "ardahan",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 92
+  },
+  {
+    "city": "ardahan",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": -6.3
+  },
+  {
+    "city": "ardahan",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "ardahan",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 108.0
+  },
+  {
+    "city": "ardahan",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 2.3
+  },
+  {
     "city": "artvin",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -2698,6 +3508,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 9.317
+  },
+  {
+    "city": "artvin",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 43
+  },
+  {
+    "city": "artvin",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 2.7
+  },
+  {
+    "city": "artvin",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 29.0
+  },
+  {
+    "city": "artvin",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 20.9
+  },
+  {
+    "city": "artvin",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "artvin",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 63
+  },
+  {
+    "city": "artvin",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 8.0
+  },
+  {
+    "city": "artvin",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "artvin",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 151.0
+  },
+  {
+    "city": "artvin",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 6.6
   },
   {
     "city": "aydin",
@@ -2970,6 +3870,96 @@
     "value": 4.333
   },
   {
+    "city": "aydin",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 44
+  },
+  {
+    "city": "aydin",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 12.7
+  },
+  {
+    "city": "aydin",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 26.7
+  },
+  {
+    "city": "aydin",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 21.8
+  },
+  {
+    "city": "aydin",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "aydin",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 90
+  },
+  {
+    "city": "aydin",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 6.4
+  },
+  {
+    "city": "aydin",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "aydin",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 275.0
+  },
+  {
+    "city": "aydin",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 4.3
+  },
+  {
     "city": "balikesir",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -3238,6 +4228,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 11.233
+  },
+  {
+    "city": "balikesir",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 51
+  },
+  {
+    "city": "balikesir",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 26.9
+  },
+  {
+    "city": "balikesir",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 38.0
+  },
+  {
+    "city": "balikesir",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 34.8
+  },
+  {
+    "city": "balikesir",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "balikesir",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 94
+  },
+  {
+    "city": "balikesir",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 3.7
+  },
+  {
+    "city": "balikesir",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "balikesir",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 320.0
+  },
+  {
+    "city": "balikesir",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 2.8
   },
   {
     "city": "bartin",
@@ -3510,6 +4590,96 @@
     "value": 4.792
   },
   {
+    "city": "bartin",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 31
+  },
+  {
+    "city": "bartin",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 4.1
+  },
+  {
+    "city": "bartin",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 14.5
+  },
+  {
+    "city": "bartin",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 10.3
+  },
+  {
+    "city": "bartin",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.3
+  },
+  {
+    "city": "bartin",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 93
+  },
+  {
+    "city": "bartin",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 7.4
+  },
+  {
+    "city": "bartin",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "bartin",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 276.0
+  },
+  {
+    "city": "bartin",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 9.8
+  },
+  {
     "city": "batman",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -3778,6 +4948,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 12.146
+  },
+  {
+    "city": "batman",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 44
+  },
+  {
+    "city": "batman",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 9.1
+  },
+  {
+    "city": "batman",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 31.6
+  },
+  {
+    "city": "batman",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 22.2
+  },
+  {
+    "city": "batman",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.3
+  },
+  {
+    "city": "batman",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 88
+  },
+  {
+    "city": "batman",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 7.0
+  },
+  {
+    "city": "batman",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "batman",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 99.0
+  },
+  {
+    "city": "batman",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 4.4
   },
   {
     "city": "bayburt",
@@ -4050,6 +5310,96 @@
     "value": 8.613
   },
   {
+    "city": "bayburt",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 41
+  },
+  {
+    "city": "bayburt",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 5.0
+  },
+  {
+    "city": "bayburt",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 23.8
+  },
+  {
+    "city": "bayburt",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 17.1
+  },
+  {
+    "city": "bayburt",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "bayburt",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 81
+  },
+  {
+    "city": "bayburt",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": -0.1
+  },
+  {
+    "city": "bayburt",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "bayburt",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 128.0
+  },
+  {
+    "city": "bayburt",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 5.9
+  },
+  {
     "city": "bilecik",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -4318,6 +5668,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 4.792
+  },
+  {
+    "city": "bilecik",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 51
+  },
+  {
+    "city": "bilecik",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 8.5
+  },
+  {
+    "city": "bilecik",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 37.3
+  },
+  {
+    "city": "bilecik",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 33.8
+  },
+  {
+    "city": "bilecik",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "bilecik",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 93
+  },
+  {
+    "city": "bilecik",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 4.2
+  },
+  {
+    "city": "bilecik",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "bilecik",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 34.0
+  },
+  {
+    "city": "bilecik",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 1.3
   },
   {
     "city": "bingol",
@@ -4590,6 +6030,96 @@
     "value": 3.346
   },
   {
+    "city": "bingol",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 45
+  },
+  {
+    "city": "bingol",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 6.6
+  },
+  {
+    "city": "bingol",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 36.6
+  },
+  {
+    "city": "bingol",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 23.2
+  },
+  {
+    "city": "bingol",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "bingol",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 93
+  },
+  {
+    "city": "bingol",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 2.8
+  },
+  {
+    "city": "bingol",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "bingol",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 337.0
+  },
+  {
+    "city": "bingol",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 2.7
+  },
+  {
     "city": "bitlis",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -4858,6 +6388,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 2.792
+  },
+  {
+    "city": "bitlis",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 41
+  },
+  {
+    "city": "bitlis",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 4.4
+  },
+  {
+    "city": "bitlis",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 23.3
+  },
+  {
+    "city": "bitlis",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 16.5
+  },
+  {
+    "city": "bitlis",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "bitlis",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 100
+  },
+  {
+    "city": "bitlis",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 0.8
+  },
+  {
+    "city": "bitlis",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "bitlis",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 191.0
+  },
+  {
+    "city": "bitlis",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 1.8
   },
   {
     "city": "bolu",
@@ -5130,6 +6750,96 @@
     "value": 6.008
   },
   {
+    "city": "bolu",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 41
+  },
+  {
+    "city": "bolu",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 5.9
+  },
+  {
+    "city": "bolu",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 18.0
+  },
+  {
+    "city": "bolu",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 17.0
+  },
+  {
+    "city": "bolu",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "bolu",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 95
+  },
+  {
+    "city": "bolu",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 2.8
+  },
+  {
+    "city": "bolu",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "bolu",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 281.0
+  },
+  {
+    "city": "bolu",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 3.7
+  },
+  {
     "city": "burdur",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -5398,6 +7108,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 3.704
+  },
+  {
+    "city": "burdur",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 29
+  },
+  {
+    "city": "burdur",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 4.7
+  },
+  {
+    "city": "burdur",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 13.0
+  },
+  {
+    "city": "burdur",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 9.6
+  },
+  {
+    "city": "burdur",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "burdur",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 89
+  },
+  {
+    "city": "burdur",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 2.7
+  },
+  {
+    "city": "burdur",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "burdur",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 145.0
+  },
+  {
+    "city": "burdur",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 5.7
   },
   {
     "city": "bursa",
@@ -5670,6 +7470,96 @@
     "value": 3.992
   },
   {
+    "city": "bursa",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 55
+  },
+  {
+    "city": "bursa",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 20.5
+  },
+  {
+    "city": "bursa",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 46.3
+  },
+  {
+    "city": "bursa",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 41.4
+  },
+  {
+    "city": "bursa",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "bursa",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 95
+  },
+  {
+    "city": "bursa",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 4.9
+  },
+  {
+    "city": "bursa",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "bursa",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 306.0
+  },
+  {
+    "city": "bursa",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 3.1
+  },
+  {
     "city": "canakkale",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -5938,6 +7828,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 9.321
+  },
+  {
+    "city": "canakkale",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 53
+  },
+  {
+    "city": "canakkale",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 47.5
+  },
+  {
+    "city": "canakkale",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 21.3
+  },
+  {
+    "city": "canakkale",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 19.9
+  },
+  {
+    "city": "canakkale",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "canakkale",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 84
+  },
+  {
+    "city": "canakkale",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 7.4
+  },
+  {
+    "city": "canakkale",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "canakkale",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 141.0
+  },
+  {
+    "city": "canakkale",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 2.3
   },
   {
     "city": "cankiri",
@@ -6210,6 +8190,96 @@
     "value": 2.95
   },
   {
+    "city": "cankiri",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 32
+  },
+  {
+    "city": "cankiri",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 3.2
+  },
+  {
+    "city": "cankiri",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 14.5
+  },
+  {
+    "city": "cankiri",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 11.0
+  },
+  {
+    "city": "cankiri",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "cankiri",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 91
+  },
+  {
+    "city": "cankiri",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 4.8
+  },
+  {
+    "city": "cankiri",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "cankiri",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 308.0
+  },
+  {
+    "city": "cankiri",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 4.1
+  },
+  {
     "city": "corum",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -6478,6 +8548,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 4.225
+  },
+  {
+    "city": "corum",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 50
+  },
+  {
+    "city": "corum",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 23.6
+  },
+  {
+    "city": "corum",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 48.0
+  },
+  {
+    "city": "corum",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 33.3
+  },
+  {
+    "city": "corum",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "corum",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 95
+  },
+  {
+    "city": "corum",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 4.2
+  },
+  {
+    "city": "corum",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "corum",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 49.0
+  },
+  {
+    "city": "corum",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 3.8
   },
   {
     "city": "denizli",
@@ -6750,6 +8910,96 @@
     "value": 2.704
   },
   {
+    "city": "denizli",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 45
+  },
+  {
+    "city": "denizli",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 18.5
+  },
+  {
+    "city": "denizli",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 28.6
+  },
+  {
+    "city": "denizli",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 24.1
+  },
+  {
+    "city": "denizli",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "denizli",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 88
+  },
+  {
+    "city": "denizli",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 7.3
+  },
+  {
+    "city": "denizli",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "denizli",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 270.0
+  },
+  {
+    "city": "denizli",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 2.2
+  },
+  {
     "city": "diyarbakir",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -7018,6 +9268,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 8.921
+  },
+  {
+    "city": "diyarbakir",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 47
+  },
+  {
+    "city": "diyarbakir",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 15.7
+  },
+  {
+    "city": "diyarbakir",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 36.9
+  },
+  {
+    "city": "diyarbakir",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 26.7
+  },
+  {
+    "city": "diyarbakir",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.8
+  },
+  {
+    "city": "diyarbakir",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 93
+  },
+  {
+    "city": "diyarbakir",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 6.3
+  },
+  {
+    "city": "diyarbakir",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "diyarbakir",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 79.0
+  },
+  {
+    "city": "diyarbakir",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 1.8
   },
   {
     "city": "duzce",
@@ -7290,6 +9630,96 @@
     "value": 3.846
   },
   {
+    "city": "duzce",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 78
+  },
+  {
+    "city": "duzce",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 16.2
+  },
+  {
+    "city": "duzce",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 92.1
+  },
+  {
+    "city": "duzce",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 85.7
+  },
+  {
+    "city": "duzce",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "duzce",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 96
+  },
+  {
+    "city": "duzce",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 6.3
+  },
+  {
+    "city": "duzce",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "duzce",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 262.0
+  },
+  {
+    "city": "duzce",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 2.5
+  },
+  {
     "city": "edirne",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -7558,6 +9988,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 3.975
+  },
+  {
+    "city": "edirne",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 37
+  },
+  {
+    "city": "edirne",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 8.5
+  },
+  {
+    "city": "edirne",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 17.3
+  },
+  {
+    "city": "edirne",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 13.3
+  },
+  {
+    "city": "edirne",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.2
+  },
+  {
+    "city": "edirne",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 86
+  },
+  {
+    "city": "edirne",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 5.0
+  },
+  {
+    "city": "edirne",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "edirne",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 90.0
+  },
+  {
+    "city": "edirne",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 1.8
   },
   {
     "city": "elazig",
@@ -7830,6 +10350,96 @@
     "value": 14.771
   },
   {
+    "city": "elazig",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 46
+  },
+  {
+    "city": "elazig",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 10.2
+  },
+  {
+    "city": "elazig",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 34.8
+  },
+  {
+    "city": "elazig",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 26.2
+  },
+  {
+    "city": "elazig",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "elazig",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 89
+  },
+  {
+    "city": "elazig",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 4.2
+  },
+  {
+    "city": "elazig",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "elazig",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 98.0
+  },
+  {
+    "city": "elazig",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 5.4
+  },
+  {
     "city": "erzincan",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -8098,6 +10708,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 5.879
+  },
+  {
+    "city": "erzincan",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 50
+  },
+  {
+    "city": "erzincan",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 8.5
+  },
+  {
+    "city": "erzincan",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 41.4
+  },
+  {
+    "city": "erzincan",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 31.8
+  },
+  {
+    "city": "erzincan",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "erzincan",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 83
+  },
+  {
+    "city": "erzincan",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 1.7
+  },
+  {
+    "city": "erzincan",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "erzincan",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 10.0
+  },
+  {
+    "city": "erzincan",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 4.0
   },
   {
     "city": "erzurum",
@@ -8370,6 +11070,96 @@
     "value": 7.292
   },
   {
+    "city": "erzurum",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 45
+  },
+  {
+    "city": "erzurum",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 11.3
+  },
+  {
+    "city": "erzurum",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 31.4
+  },
+  {
+    "city": "erzurum",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 24.3
+  },
+  {
+    "city": "erzurum",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "erzurum",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 78
+  },
+  {
+    "city": "erzurum",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": -2.1
+  },
+  {
+    "city": "erzurum",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "erzurum",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 158.0
+  },
+  {
+    "city": "erzurum",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 3.9
+  },
+  {
     "city": "eskisehir",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -8638,6 +11428,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 8.967
+  },
+  {
+    "city": "eskisehir",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 42
+  },
+  {
+    "city": "eskisehir",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 16.0
+  },
+  {
+    "city": "eskisehir",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 22.1
+  },
+  {
+    "city": "eskisehir",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 19.2
+  },
+  {
+    "city": "eskisehir",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "eskisehir",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 93
+  },
+  {
+    "city": "eskisehir",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 2.9
+  },
+  {
+    "city": "eskisehir",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "eskisehir",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 254.0
+  },
+  {
+    "city": "eskisehir",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 6.4
   },
   {
     "city": "gaziantep",
@@ -8910,6 +11790,96 @@
     "value": 9.071
   },
   {
+    "city": "gaziantep",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 57
+  },
+  {
+    "city": "gaziantep",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 36.2
+  },
+  {
+    "city": "gaziantep",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 57.4
+  },
+  {
+    "city": "gaziantep",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 44.1
+  },
+  {
+    "city": "gaziantep",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "gaziantep",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 97
+  },
+  {
+    "city": "gaziantep",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 6.5
+  },
+  {
+    "city": "gaziantep",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "gaziantep",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 27.0
+  },
+  {
+    "city": "gaziantep",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 2.4
+  },
+  {
     "city": "giresun",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -9178,6 +12148,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 3.246
+  },
+  {
+    "city": "giresun",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 43
+  },
+  {
+    "city": "giresun",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 5.1
+  },
+  {
+    "city": "giresun",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 26.7
+  },
+  {
+    "city": "giresun",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 20.6
+  },
+  {
+    "city": "giresun",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "giresun",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 87
+  },
+  {
+    "city": "giresun",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 10.3
+  },
+  {
+    "city": "giresun",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "giresun",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 104.0
+  },
+  {
+    "city": "giresun",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 1.5
   },
   {
     "city": "gumushane",
@@ -9450,6 +12510,96 @@
     "value": 9.421
   },
   {
+    "city": "gumushane",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 42
+  },
+  {
+    "city": "gumushane",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 2.4
+  },
+  {
+    "city": "gumushane",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 23.7
+  },
+  {
+    "city": "gumushane",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 19.1
+  },
+  {
+    "city": "gumushane",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "gumushane",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 83
+  },
+  {
+    "city": "gumushane",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 2.3
+  },
+  {
+    "city": "gumushane",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "gumushane",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 115.0
+  },
+  {
+    "city": "gumushane",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 5.2
+  },
+  {
     "city": "hakkari",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -9718,6 +12868,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 3.896
+  },
+  {
+    "city": "hakkari",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 36
+  },
+  {
+    "city": "hakkari",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 2.6
+  },
+  {
+    "city": "hakkari",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 14.2
+  },
+  {
+    "city": "hakkari",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 13.0
+  },
+  {
+    "city": "hakkari",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "hakkari",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 93
+  },
+  {
+    "city": "hakkari",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": -0.4
+  },
+  {
+    "city": "hakkari",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "hakkari",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 263.0
+  },
+  {
+    "city": "hakkari",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 2.9
   },
   {
     "city": "hatay",
@@ -9990,6 +13230,96 @@
     "value": 5.358
   },
   {
+    "city": "hatay",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 52
+  },
+  {
+    "city": "hatay",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 7.7
+  },
+  {
+    "city": "hatay",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 41.0
+  },
+  {
+    "city": "hatay",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 35.9
+  },
+  {
+    "city": "hatay",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "hatay",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 97
+  },
+  {
+    "city": "hatay",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 9.7
+  },
+  {
+    "city": "hatay",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "hatay",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 135.0
+  },
+  {
+    "city": "hatay",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 1.5
+  },
+  {
     "city": "igdir",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -10260,6 +13590,96 @@
     "value": 2.163
   },
   {
+    "city": "igdir",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 49
+  },
+  {
+    "city": "igdir",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 10.1
+  },
+  {
+    "city": "igdir",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 33.5
+  },
+  {
+    "city": "igdir",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 30.7
+  },
+  {
+    "city": "igdir",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.1
+  },
+  {
+    "city": "igdir",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 93
+  },
+  {
+    "city": "igdir",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": -0.7
+  },
+  {
+    "city": "igdir",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "igdir",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 172.0
+  },
+  {
+    "city": "igdir",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 5.1
+  },
+  {
     "city": "isparta",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -10528,6 +13948,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 4.721
+  },
+  {
+    "city": "isparta",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 47
+  },
+  {
+    "city": "isparta",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 36.6
+  },
+  {
+    "city": "isparta",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 20.9
+  },
+  {
+    "city": "isparta",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 16.1
+  },
+  {
+    "city": "isparta",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "isparta",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 91
+  },
+  {
+    "city": "isparta",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 1.6
+  },
+  {
+    "city": "isparta",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "isparta",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 215.0
+  },
+  {
+    "city": "isparta",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 4.4
   },
   {
     "city": "istanbul",
@@ -10872,6 +14382,96 @@
     "value": 11.654
   },
   {
+    "city": "istanbul",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 85
+  },
+  {
+    "city": "istanbul",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 56.0
+  },
+  {
+    "city": "istanbul",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 130.9
+  },
+  {
+    "city": "istanbul",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 102.7
+  },
+  {
+    "city": "istanbul",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "istanbul",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 87
+  },
+  {
+    "city": "istanbul",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 5.1
+  },
+  {
+    "city": "istanbul",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "istanbul",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 248.0
+  },
+  {
+    "city": "istanbul",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 1.9
+  },
+  {
     "city": "izmir",
     "date": "2026-12-25",
     "metric": "european_aqi",
@@ -11214,6 +14814,96 @@
     "value": 3.525
   },
   {
+    "city": "izmir",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 58
+  },
+  {
+    "city": "izmir",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 46.8
+  },
+  {
+    "city": "izmir",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 55.1
+  },
+  {
+    "city": "izmir",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 47.1
+  },
+  {
+    "city": "izmir",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "izmir",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 94
+  },
+  {
+    "city": "izmir",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 5.3
+  },
+  {
+    "city": "izmir",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "izmir",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 94.0
+  },
+  {
+    "city": "izmir",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 5.8
+  },
+  {
     "city": "kahramanmaras",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -11482,6 +15172,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 7.021
+  },
+  {
+    "city": "kahramanmaras",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 64
+  },
+  {
+    "city": "kahramanmaras",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 24.1
+  },
+  {
+    "city": "kahramanmaras",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 67.6
+  },
+  {
+    "city": "kahramanmaras",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 57.2
+  },
+  {
+    "city": "kahramanmaras",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.1
+  },
+  {
+    "city": "kahramanmaras",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 85
+  },
+  {
+    "city": "kahramanmaras",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 8.2
+  },
+  {
+    "city": "kahramanmaras",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "kahramanmaras",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 360.0
+  },
+  {
+    "city": "kahramanmaras",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 1.4
   },
   {
     "city": "karabuk",
@@ -11754,6 +15534,96 @@
     "value": 3.267
   },
   {
+    "city": "karabuk",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 51
+  },
+  {
+    "city": "karabuk",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 7.1
+  },
+  {
+    "city": "karabuk",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 36.8
+  },
+  {
+    "city": "karabuk",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 34.5
+  },
+  {
+    "city": "karabuk",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "karabuk",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 92
+  },
+  {
+    "city": "karabuk",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 5.9
+  },
+  {
+    "city": "karabuk",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "karabuk",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 207.0
+  },
+  {
+    "city": "karabuk",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 3.2
+  },
+  {
     "city": "karaman",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -12022,6 +15892,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 4.771
+  },
+  {
+    "city": "karaman",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 42
+  },
+  {
+    "city": "karaman",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 7.5
+  },
+  {
+    "city": "karaman",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 20.4
+  },
+  {
+    "city": "karaman",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 18.0
+  },
+  {
+    "city": "karaman",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "karaman",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 95
+  },
+  {
+    "city": "karaman",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 1.1
+  },
+  {
+    "city": "karaman",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "karaman",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 164.0
+  },
+  {
+    "city": "karaman",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 5.2
   },
   {
     "city": "kars",
@@ -12294,6 +16254,96 @@
     "value": 3.317
   },
   {
+    "city": "kars",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 43
+  },
+  {
+    "city": "kars",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 11.0
+  },
+  {
+    "city": "kars",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 25.5
+  },
+  {
+    "city": "kars",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 19.5
+  },
+  {
+    "city": "kars",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.1
+  },
+  {
+    "city": "kars",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 96
+  },
+  {
+    "city": "kars",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": -3.8
+  },
+  {
+    "city": "kars",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "kars",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 186.0
+  },
+  {
+    "city": "kars",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 3.3
+  },
+  {
     "city": "kastamonu",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -12562,6 +16612,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 3.842
+  },
+  {
+    "city": "kastamonu",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 47
+  },
+  {
+    "city": "kastamonu",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 3.4
+  },
+  {
+    "city": "kastamonu",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 28.6
+  },
+  {
+    "city": "kastamonu",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 27.9
+  },
+  {
+    "city": "kastamonu",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "kastamonu",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 88
+  },
+  {
+    "city": "kastamonu",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 4.5
+  },
+  {
+    "city": "kastamonu",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "kastamonu",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 231.0
+  },
+  {
+    "city": "kastamonu",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 6.9
   },
   {
     "city": "kayseri",
@@ -12834,6 +16974,96 @@
     "value": 7.412
   },
   {
+    "city": "kayseri",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 43
+  },
+  {
+    "city": "kayseri",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 14.7
+  },
+  {
+    "city": "kayseri",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 27.1
+  },
+  {
+    "city": "kayseri",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 20.6
+  },
+  {
+    "city": "kayseri",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.3
+  },
+  {
+    "city": "kayseri",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 89
+  },
+  {
+    "city": "kayseri",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 4.9
+  },
+  {
+    "city": "kayseri",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "kayseri",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 281.0
+  },
+  {
+    "city": "kayseri",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 5.5
+  },
+  {
     "city": "kilis",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -13102,6 +17332,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 9.1
+  },
+  {
+    "city": "kilis",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 45
+  },
+  {
+    "city": "kilis",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 7.0
+  },
+  {
+    "city": "kilis",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 26.8
+  },
+  {
+    "city": "kilis",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 23.5
+  },
+  {
+    "city": "kilis",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "kilis",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 96
+  },
+  {
+    "city": "kilis",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 7.6
+  },
+  {
+    "city": "kilis",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "kilis",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 63.0
+  },
+  {
+    "city": "kilis",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 2.4
   },
   {
     "city": "kirikkale",
@@ -13374,6 +17694,96 @@
     "value": 2.233
   },
   {
+    "city": "kirikkale",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 72
+  },
+  {
+    "city": "kirikkale",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 42.6
+  },
+  {
+    "city": "kirikkale",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 80.9
+  },
+  {
+    "city": "kirikkale",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 74.0
+  },
+  {
+    "city": "kirikkale",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.4
+  },
+  {
+    "city": "kirikkale",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 98
+  },
+  {
+    "city": "kirikkale",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 4.6
+  },
+  {
+    "city": "kirikkale",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "kirikkale",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 270.0
+  },
+  {
+    "city": "kirikkale",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 0.4
+  },
+  {
     "city": "kirklareli",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -13642,6 +18052,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 5.158
+  },
+  {
+    "city": "kirklareli",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 42
+  },
+  {
+    "city": "kirklareli",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 8.0
+  },
+  {
+    "city": "kirklareli",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 20.9
+  },
+  {
+    "city": "kirklareli",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 19.3
+  },
+  {
+    "city": "kirklareli",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "kirklareli",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 88
+  },
+  {
+    "city": "kirklareli",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 4.0
+  },
+  {
+    "city": "kirklareli",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "kirklareli",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 79.0
+  },
+  {
+    "city": "kirklareli",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 1.8
   },
   {
     "city": "kirsehir",
@@ -13914,6 +18414,96 @@
     "value": 5.254
   },
   {
+    "city": "kirsehir",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 43
+  },
+  {
+    "city": "kirsehir",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 7.7
+  },
+  {
+    "city": "kirsehir",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 22.8
+  },
+  {
+    "city": "kirsehir",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 19.6
+  },
+  {
+    "city": "kirsehir",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "kirsehir",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 97
+  },
+  {
+    "city": "kirsehir",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 4.1
+  },
+  {
+    "city": "kirsehir",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "kirsehir",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 191.0
+  },
+  {
+    "city": "kirsehir",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 1.8
+  },
+  {
     "city": "kocaeli",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -14182,6 +18772,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 4.542
+  },
+  {
+    "city": "kocaeli",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 82
+  },
+  {
+    "city": "kocaeli",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 44.2
+  },
+  {
+    "city": "kocaeli",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 105.1
+  },
+  {
+    "city": "kocaeli",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 94.1
+  },
+  {
+    "city": "kocaeli",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "kocaeli",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 84
+  },
+  {
+    "city": "kocaeli",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 7.4
+  },
+  {
+    "city": "kocaeli",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "kocaeli",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 281.0
+  },
+  {
+    "city": "kocaeli",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 1.8
   },
   {
     "city": "konya",
@@ -14454,6 +19134,96 @@
     "value": 3.992
   },
   {
+    "city": "konya",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 57
+  },
+  {
+    "city": "konya",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 35.2
+  },
+  {
+    "city": "konya",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 51.2
+  },
+  {
+    "city": "konya",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 44.7
+  },
+  {
+    "city": "konya",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.1
+  },
+  {
+    "city": "konya",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 97
+  },
+  {
+    "city": "konya",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 2.9
+  },
+  {
+    "city": "konya",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "konya",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 9.0
+  },
+  {
+    "city": "konya",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 2.2
+  },
+  {
     "city": "kutahya",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -14722,6 +19492,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 3.7
+  },
+  {
+    "city": "kutahya",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 32
+  },
+  {
+    "city": "kutahya",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 10.8
+  },
+  {
+    "city": "kutahya",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 17.1
+  },
+  {
+    "city": "kutahya",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 11.0
+  },
+  {
+    "city": "kutahya",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "kutahya",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 97
+  },
+  {
+    "city": "kutahya",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 2.7
+  },
+  {
+    "city": "kutahya",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "kutahya",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 360.0
+  },
+  {
+    "city": "kutahya",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 1.4
   },
   {
     "city": "malatya",
@@ -14994,6 +19854,96 @@
     "value": 4.267
   },
   {
+    "city": "malatya",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 52
+  },
+  {
+    "city": "malatya",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 16.0
+  },
+  {
+    "city": "malatya",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 43.5
+  },
+  {
+    "city": "malatya",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 35.8
+  },
+  {
+    "city": "malatya",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.4
+  },
+  {
+    "city": "malatya",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 89
+  },
+  {
+    "city": "malatya",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 5.1
+  },
+  {
+    "city": "malatya",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "malatya",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 204.0
+  },
+  {
+    "city": "malatya",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 3.5
+  },
+  {
     "city": "manisa",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -15262,6 +20212,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 3.258
+  },
+  {
+    "city": "manisa",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 46
+  },
+  {
+    "city": "manisa",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 18.2
+  },
+  {
+    "city": "manisa",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 29.0
+  },
+  {
+    "city": "manisa",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 25.7
+  },
+  {
+    "city": "manisa",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "manisa",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 94
+  },
+  {
+    "city": "manisa",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 5.8
+  },
+  {
+    "city": "manisa",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "manisa",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 162.0
+  },
+  {
+    "city": "manisa",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 2.3
   },
   {
     "city": "mardin",
@@ -15534,6 +20574,96 @@
     "value": 21.379
   },
   {
+    "city": "mardin",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 36
+  },
+  {
+    "city": "mardin",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 10.2
+  },
+  {
+    "city": "mardin",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 18.3
+  },
+  {
+    "city": "mardin",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 13.1
+  },
+  {
+    "city": "mardin",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.2
+  },
+  {
+    "city": "mardin",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 98
+  },
+  {
+    "city": "mardin",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 4.9
+  },
+  {
+    "city": "mardin",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "mardin",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 169.0
+  },
+  {
+    "city": "mardin",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 5.5
+  },
+  {
     "city": "mersin",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -15802,6 +20932,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 11.9
+  },
+  {
+    "city": "mersin",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 40
+  },
+  {
+    "city": "mersin",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 22.8
+  },
+  {
+    "city": "mersin",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 24.0
+  },
+  {
+    "city": "mersin",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 15.7
+  },
+  {
+    "city": "mersin",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "mersin",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 80
+  },
+  {
+    "city": "mersin",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 9.3
+  },
+  {
+    "city": "mersin",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "mersin",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 310.0
+  },
+  {
+    "city": "mersin",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 8.4
   },
   {
     "city": "mugla",
@@ -16074,6 +21294,96 @@
     "value": 6.25
   },
   {
+    "city": "mugla",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 33
+  },
+  {
+    "city": "mugla",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 3.5
+  },
+  {
+    "city": "mugla",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 17.3
+  },
+  {
+    "city": "mugla",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 11.5
+  },
+  {
+    "city": "mugla",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "mugla",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 90
+  },
+  {
+    "city": "mugla",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 5.1
+  },
+  {
+    "city": "mugla",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "mugla",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 306.0
+  },
+  {
+    "city": "mugla",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 6.7
+  },
+  {
     "city": "mus",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -16342,6 +21652,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 3.396
+  },
+  {
+    "city": "mus",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 44
+  },
+  {
+    "city": "mus",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 5.6
+  },
+  {
+    "city": "mus",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 30.7
+  },
+  {
+    "city": "mus",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 22.8
+  },
+  {
+    "city": "mus",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "mus",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 98
+  },
+  {
+    "city": "mus",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 0.2
+  },
+  {
+    "city": "mus",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "mus",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 243.0
+  },
+  {
+    "city": "mus",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 0.8
   },
   {
     "city": "nevsehir",
@@ -16614,6 +22014,96 @@
     "value": 9.379
   },
   {
+    "city": "nevsehir",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 38
+  },
+  {
+    "city": "nevsehir",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 5.4
+  },
+  {
+    "city": "nevsehir",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 18.8
+  },
+  {
+    "city": "nevsehir",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 14.0
+  },
+  {
+    "city": "nevsehir",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "nevsehir",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 88
+  },
+  {
+    "city": "nevsehir",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 4.2
+  },
+  {
+    "city": "nevsehir",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "nevsehir",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 225.0
+  },
+  {
+    "city": "nevsehir",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 6.1
+  },
+  {
     "city": "nigde",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -16882,6 +22372,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 6.279
+  },
+  {
+    "city": "nigde",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 33
+  },
+  {
+    "city": "nigde",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 6.3
+  },
+  {
+    "city": "nigde",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 12.8
+  },
+  {
+    "city": "nigde",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 11.3
+  },
+  {
+    "city": "nigde",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.2
+  },
+  {
+    "city": "nigde",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 100
+  },
+  {
+    "city": "nigde",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 1.2
+  },
+  {
+    "city": "nigde",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "nigde",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 209.0
+  },
+  {
+    "city": "nigde",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 8.2
   },
   {
     "city": "ordu",
@@ -17154,6 +22734,96 @@
     "value": 3.108
   },
   {
+    "city": "ordu",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 52
+  },
+  {
+    "city": "ordu",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 7.4
+  },
+  {
+    "city": "ordu",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 43.8
+  },
+  {
+    "city": "ordu",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 35.7
+  },
+  {
+    "city": "ordu",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "ordu",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 82
+  },
+  {
+    "city": "ordu",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 10.6
+  },
+  {
+    "city": "ordu",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "ordu",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 202.0
+  },
+  {
+    "city": "ordu",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 1.9
+  },
+  {
     "city": "osmaniye",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -17422,6 +23092,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 2.842
+  },
+  {
+    "city": "osmaniye",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 48
+  },
+  {
+    "city": "osmaniye",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 8.9
+  },
+  {
+    "city": "osmaniye",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 39.4
+  },
+  {
+    "city": "osmaniye",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 28.5
+  },
+  {
+    "city": "osmaniye",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "osmaniye",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 91
+  },
+  {
+    "city": "osmaniye",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 9.9
+  },
+  {
+    "city": "osmaniye",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "osmaniye",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 106.0
+  },
+  {
+    "city": "osmaniye",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 2.6
   },
   {
     "city": "rize",
@@ -17694,6 +23454,96 @@
     "value": 5.117
   },
   {
+    "city": "rize",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 47
+  },
+  {
+    "city": "rize",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 5.0
+  },
+  {
+    "city": "rize",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 37.9
+  },
+  {
+    "city": "rize",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 26.8
+  },
+  {
+    "city": "rize",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "rize",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 84
+  },
+  {
+    "city": "rize",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 11.3
+  },
+  {
+    "city": "rize",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "rize",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 218.0
+  },
+  {
+    "city": "rize",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 8.2
+  },
+  {
     "city": "sakarya",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -17962,6 +23812,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 8.579
+  },
+  {
+    "city": "sakarya",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 68
+  },
+  {
+    "city": "sakarya",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 16.6
+  },
+  {
+    "city": "sakarya",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 73.9
+  },
+  {
+    "city": "sakarya",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 65.3
+  },
+  {
+    "city": "sakarya",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "sakarya",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 92
+  },
+  {
+    "city": "sakarya",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 6.4
+  },
+  {
+    "city": "sakarya",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "sakarya",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 149.0
+  },
+  {
+    "city": "sakarya",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 2.1
   },
   {
     "city": "samsun",
@@ -18234,6 +24174,96 @@
     "value": 4.917
   },
   {
+    "city": "samsun",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 57
+  },
+  {
+    "city": "samsun",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 16.6
+  },
+  {
+    "city": "samsun",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 47.3
+  },
+  {
+    "city": "samsun",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 43.1
+  },
+  {
+    "city": "samsun",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "samsun",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 96
+  },
+  {
+    "city": "samsun",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 10.0
+  },
+  {
+    "city": "samsun",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "samsun",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 166.0
+  },
+  {
+    "city": "samsun",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 3.0
+  },
+  {
     "city": "sanliurfa",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -18502,6 +24532,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 11.338
+  },
+  {
+    "city": "sanliurfa",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 65
+  },
+  {
+    "city": "sanliurfa",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 22.7
+  },
+  {
+    "city": "sanliurfa",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 103.6
+  },
+  {
+    "city": "sanliurfa",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 59.3
+  },
+  {
+    "city": "sanliurfa",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "sanliurfa",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 95
+  },
+  {
+    "city": "sanliurfa",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 8.4
+  },
+  {
+    "city": "sanliurfa",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "sanliurfa",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 153.0
+  },
+  {
+    "city": "sanliurfa",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 3.2
   },
   {
     "city": "siirt",
@@ -18774,6 +24894,96 @@
     "value": 4.467
   },
   {
+    "city": "siirt",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 46
+  },
+  {
+    "city": "siirt",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 10.8
+  },
+  {
+    "city": "siirt",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 37.4
+  },
+  {
+    "city": "siirt",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 25.1
+  },
+  {
+    "city": "siirt",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.1
+  },
+  {
+    "city": "siirt",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 90
+  },
+  {
+    "city": "siirt",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 5.0
+  },
+  {
+    "city": "siirt",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "siirt",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 51.0
+  },
+  {
+    "city": "siirt",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 2.3
+  },
+  {
     "city": "sinop",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -19042,6 +25252,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 14.567
+  },
+  {
+    "city": "sinop",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 24
+  },
+  {
+    "city": "sinop",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 1.0
+  },
+  {
+    "city": "sinop",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 10.4
+  },
+  {
+    "city": "sinop",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 7.1
+  },
+  {
+    "city": "sinop",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 1.0
+  },
+  {
+    "city": "sinop",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 91
+  },
+  {
+    "city": "sinop",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 9.6
+  },
+  {
+    "city": "sinop",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "sinop",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 277.0
+  },
+  {
+    "city": "sinop",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 21.4
   },
   {
     "city": "sirnak",
@@ -19314,6 +25614,96 @@
     "value": 10.675
   },
   {
+    "city": "sirnak",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 36
+  },
+  {
+    "city": "sirnak",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 3.0
+  },
+  {
+    "city": "sirnak",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 17.2
+  },
+  {
+    "city": "sirnak",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 12.9
+  },
+  {
+    "city": "sirnak",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.5
+  },
+  {
+    "city": "sirnak",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 93
+  },
+  {
+    "city": "sirnak",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 1.6
+  },
+  {
+    "city": "sirnak",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "sirnak",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 53.0
+  },
+  {
+    "city": "sirnak",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 1.8
+  },
+  {
     "city": "sivas",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -19582,6 +25972,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 4.504
+  },
+  {
+    "city": "sivas",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 46
+  },
+  {
+    "city": "sivas",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 13.6
+  },
+  {
+    "city": "sivas",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 30.2
+  },
+  {
+    "city": "sivas",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 26.3
+  },
+  {
+    "city": "sivas",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.1
+  },
+  {
+    "city": "sivas",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 98
+  },
+  {
+    "city": "sivas",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 0.6
+  },
+  {
+    "city": "sivas",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "sivas",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 41.0
+  },
+  {
+    "city": "sivas",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 3.3
   },
   {
     "city": "tekirdag",
@@ -19854,6 +26334,96 @@
     "value": 8.125
   },
   {
+    "city": "tekirdag",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 28
+  },
+  {
+    "city": "tekirdag",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 15.8
+  },
+  {
+    "city": "tekirdag",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 11.5
+  },
+  {
+    "city": "tekirdag",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 8.9
+  },
+  {
+    "city": "tekirdag",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "tekirdag",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 90
+  },
+  {
+    "city": "tekirdag",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 4.3
+  },
+  {
+    "city": "tekirdag",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "tekirdag",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 265.0
+  },
+  {
+    "city": "tekirdag",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 4.0
+  },
+  {
     "city": "tokat",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -20122,6 +26692,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 6.117
+  },
+  {
+    "city": "tokat",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 46
+  },
+  {
+    "city": "tokat",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 7.0
+  },
+  {
+    "city": "tokat",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 32.5
+  },
+  {
+    "city": "tokat",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 24.9
+  },
+  {
+    "city": "tokat",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "tokat",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 89
+  },
+  {
+    "city": "tokat",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 7.3
+  },
+  {
+    "city": "tokat",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "tokat",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 225.0
+  },
+  {
+    "city": "tokat",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 1.0
   },
   {
     "city": "trabzon",
@@ -20394,6 +27054,96 @@
     "value": 6.517
   },
   {
+    "city": "trabzon",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 50
+  },
+  {
+    "city": "trabzon",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 8.4
+  },
+  {
+    "city": "trabzon",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 44.3
+  },
+  {
+    "city": "trabzon",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 32.3
+  },
+  {
+    "city": "trabzon",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "trabzon",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 83
+  },
+  {
+    "city": "trabzon",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 10.9
+  },
+  {
+    "city": "trabzon",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "trabzon",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 249.0
+  },
+  {
+    "city": "trabzon",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 6.2
+  },
+  {
     "city": "tunceli",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -20662,6 +27412,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 7.033
+  },
+  {
+    "city": "tunceli",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 30
+  },
+  {
+    "city": "tunceli",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 2.8
+  },
+  {
+    "city": "tunceli",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 12.1
+  },
+  {
+    "city": "tunceli",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 10.2
+  },
+  {
+    "city": "tunceli",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "tunceli",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 92
+  },
+  {
+    "city": "tunceli",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 4.4
+  },
+  {
+    "city": "tunceli",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "tunceli",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 45.0
+  },
+  {
+    "city": "tunceli",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 3.6
   },
   {
     "city": "usak",
@@ -20934,6 +27774,96 @@
     "value": 5.208
   },
   {
+    "city": "usak",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 34
+  },
+  {
+    "city": "usak",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 7.6
+  },
+  {
+    "city": "usak",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 13.9
+  },
+  {
+    "city": "usak",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 12.0
+  },
+  {
+    "city": "usak",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "usak",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 94
+  },
+  {
+    "city": "usak",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 3.7
+  },
+  {
+    "city": "usak",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "usak",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 270.0
+  },
+  {
+    "city": "usak",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 7.6
+  },
+  {
     "city": "van",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -21202,6 +28132,96 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 4.708
+  },
+  {
+    "city": "van",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 36
+  },
+  {
+    "city": "van",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 5.3
+  },
+  {
+    "city": "van",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 20.8
+  },
+  {
+    "city": "van",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 12.8
+  },
+  {
+    "city": "van",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.6
+  },
+  {
+    "city": "van",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 96
+  },
+  {
+    "city": "van",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 0.3
+  },
+  {
+    "city": "van",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "van",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 210.0
+  },
+  {
+    "city": "van",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 2.9
   },
   {
     "city": "yalova",
@@ -21474,6 +28494,96 @@
     "value": 7.708
   },
   {
+    "city": "yalova",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 41
+  },
+  {
+    "city": "yalova",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 13.0
+  },
+  {
+    "city": "yalova",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 20.7
+  },
+  {
+    "city": "yalova",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 17.3
+  },
+  {
+    "city": "yalova",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "yalova",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 93
+  },
+  {
+    "city": "yalova",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 6.2
+  },
+  {
+    "city": "yalova",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "yalova",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 143.0
+  },
+  {
+    "city": "yalova",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 1.8
+  },
+  {
     "city": "yozgat",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -21744,6 +28854,96 @@
     "value": 6.346
   },
   {
+    "city": "yozgat",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 40
+  },
+  {
+    "city": "yozgat",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 2.1
+  },
+  {
+    "city": "yozgat",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 19.3
+  },
+  {
+    "city": "yozgat",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 14.8
+  },
+  {
+    "city": "yozgat",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "yozgat",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 99
+  },
+  {
+    "city": "yozgat",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 2.7
+  },
+  {
+    "city": "yozgat",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "yozgat",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 230.0
+  },
+  {
+    "city": "yozgat",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 2.8
+  },
+  {
     "city": "zonguldak",
     "date": "2026-12-26",
     "metric": "european_aqi",
@@ -22012,5 +29212,95 @@
     "unit": "km/h",
     "hour_count": 24,
     "value": 8.033
+  },
+  {
+    "city": "zonguldak",
+    "date": "2026-12-29",
+    "metric": "european_aqi",
+    "source": "open-meteo-cams",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 27
+  },
+  {
+    "city": "zonguldak",
+    "date": "2026-12-29",
+    "metric": "nitrogen_dioxide",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 2.4
+  },
+  {
+    "city": "zonguldak",
+    "date": "2026-12-29",
+    "metric": "pm10",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 12.4
+  },
+  {
+    "city": "zonguldak",
+    "date": "2026-12-29",
+    "metric": "pm2_5",
+    "source": "open-meteo-cams",
+    "unit": "μg/m³",
+    "hour_count": 1,
+    "value": 8.6
+  },
+  {
+    "city": "zonguldak",
+    "date": "2026-12-29",
+    "metric": "precipitation",
+    "source": "open-meteo-weather",
+    "unit": "mm",
+    "hour_count": 1,
+    "value": 0.4
+  },
+  {
+    "city": "zonguldak",
+    "date": "2026-12-29",
+    "metric": "relative_humidity_2m",
+    "source": "open-meteo-weather",
+    "unit": "%",
+    "hour_count": 1,
+    "value": 95
+  },
+  {
+    "city": "zonguldak",
+    "date": "2026-12-29",
+    "metric": "temperature_2m",
+    "source": "open-meteo-weather",
+    "unit": "°C",
+    "hour_count": 1,
+    "value": 6.2
+  },
+  {
+    "city": "zonguldak",
+    "date": "2026-12-29",
+    "metric": "uv_index",
+    "source": "open-meteo-weather",
+    "unit": "index",
+    "hour_count": 1,
+    "value": 0.0
+  },
+  {
+    "city": "zonguldak",
+    "date": "2026-12-29",
+    "metric": "wind_direction_10m",
+    "source": "open-meteo-weather",
+    "unit": "°",
+    "hour_count": 1,
+    "value": 276.0
+  },
+  {
+    "city": "zonguldak",
+    "date": "2026-12-29",
+    "metric": "wind_speed_10m",
+    "source": "open-meteo-weather",
+    "unit": "km/h",
+    "hour_count": 1,
+    "value": 7.2
   }
 ]
