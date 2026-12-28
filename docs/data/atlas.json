@@ -72,6 +72,12 @@
       "lat": 38.285,
       "lon": 27.155
     },
+    "LTCC": {
+      "temp": 8,
+      "time": 1798419000,
+      "lat": 37.894,
+      "lon": 40.201
+    },
     "LTCE": {
       "temp": -5,
       "time": 1798419000,
@@ -107,12 +113,6 @@
       "time": 1798419000,
       "lat": 41.262,
       "lon": 28.74
-    },
-    "LTCC": {
-      "temp": 8,
-      "time": 1798419000,
-      "lat": 37.894,
-      "lon": 40.201
     }
   },
   "quakes": [
@@ -146,7 +146,7 @@
     ]
   ],
   "errors": [],
-  "time": "2026-12-28T01:04:13.265503+00:00",
+  "time": "2026-12-28T01:07:43.270252+00:00",
   "stations": {
     "istanbul": "LTFM",
     "izmir": "LTBJ",
@@ -893,7 +893,7 @@
   "latest": {
     "adana": {
       "european_aqi": {
-        "value": 41,
+        "value": 41.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -918,7 +918,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 86,
+        "value": 86.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -933,7 +933,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 27,
+        "value": 27.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -945,7 +945,7 @@
     },
     "adiyaman": {
       "european_aqi": {
-        "value": 34,
+        "value": 34.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -970,7 +970,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 76,
+        "value": 76.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -985,7 +985,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 68,
+        "value": 68.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -997,7 +997,7 @@
     },
     "afyonkarahisar": {
       "european_aqi": {
-        "value": 24,
+        "value": 24.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1022,7 +1022,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 95,
+        "value": 95.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1037,7 +1037,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 90,
+        "value": 90.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1049,7 +1049,7 @@
     },
     "agri": {
       "european_aqi": {
-        "value": 43,
+        "value": 43.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1074,7 +1074,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 99,
+        "value": 99.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1089,7 +1089,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 28,
+        "value": 28.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1101,7 +1101,7 @@
     },
     "aksaray": {
       "european_aqi": {
-        "value": 40,
+        "value": 40.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1126,7 +1126,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 94,
+        "value": 94.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1141,7 +1141,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 84,
+        "value": 84.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1153,7 +1153,7 @@
     },
     "amasya": {
       "european_aqi": {
-        "value": 42,
+        "value": 42.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1178,7 +1178,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 60,
+        "value": 60.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1193,7 +1193,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 103,
+        "value": 103.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1205,7 +1205,7 @@
     },
     "ankara": {
       "european_aqi": {
-        "value": 40,
+        "value": 40.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1230,7 +1230,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 93,
+        "value": 93.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1245,7 +1245,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 72,
+        "value": 72.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1257,7 +1257,7 @@
     },
     "antalya": {
       "european_aqi": {
-        "value": 21,
+        "value": 21.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1282,7 +1282,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 84,
+        "value": 84.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1297,7 +1297,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 336,
+        "value": 336.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1309,7 +1309,7 @@
     },
     "ardahan": {
       "european_aqi": {
-        "value": 41,
+        "value": 41.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1331,37 +1331,37 @@
       "precipitation": {
         "value": 0.0,
         "unit": "mm",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 88.0,
+        "value": 88,
         "unit": "%",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "temperature_2m": {
-        "value": -8.5,
+        "value": -8.8,
         "unit": "°C",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "uv_index": {
         "value": 0.0,
         "unit": "index",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 39.0,
+        "value": 18,
         "unit": "°",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_speed_10m": {
         "value": 2.3,
         "unit": "km/h",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       }
     },
     "artvin": {
       "european_aqi": {
-        "value": 41,
+        "value": 41.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1386,7 +1386,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 45,
+        "value": 45.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1401,7 +1401,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 137,
+        "value": 137.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1413,7 +1413,7 @@
     },
     "aydin": {
       "european_aqi": {
-        "value": 31,
+        "value": 31.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1438,7 +1438,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 97,
+        "value": 97.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1453,7 +1453,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 217,
+        "value": 217.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1465,7 +1465,7 @@
     },
     "balikesir": {
       "european_aqi": {
-        "value": 15,
+        "value": 15.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1490,7 +1490,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 89,
+        "value": 89.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1505,7 +1505,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 351,
+        "value": 351.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1517,7 +1517,7 @@
     },
     "bartin": {
       "european_aqi": {
-        "value": 55,
+        "value": 55.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1539,37 +1539,37 @@
       "precipitation": {
         "value": 0.0,
         "unit": "mm",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 100.0,
+        "value": 100,
         "unit": "%",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "temperature_2m": {
-        "value": 7.4,
+        "value": 7.1,
         "unit": "°C",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "uv_index": {
         "value": 0.0,
         "unit": "index",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 153.0,
+        "value": 236,
         "unit": "°",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_speed_10m": {
-        "value": 0.8,
+        "value": 1.3,
         "unit": "km/h",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       }
     },
     "batman": {
       "european_aqi": {
-        "value": 43,
+        "value": 43.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1594,7 +1594,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 64,
+        "value": 64.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1609,7 +1609,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 61,
+        "value": 61.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1621,7 +1621,7 @@
     },
     "bayburt": {
       "european_aqi": {
-        "value": 41,
+        "value": 41.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1646,7 +1646,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 60,
+        "value": 60.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1661,7 +1661,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 124,
+        "value": 124.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1673,7 +1673,7 @@
     },
     "bilecik": {
       "european_aqi": {
-        "value": 32,
+        "value": 32.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1698,7 +1698,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 90,
+        "value": 90.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1713,7 +1713,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 309,
+        "value": 309.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1725,7 +1725,7 @@
     },
     "bingol": {
       "european_aqi": {
-        "value": 42,
+        "value": 42.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1750,7 +1750,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 83,
+        "value": 83.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1765,7 +1765,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 337,
+        "value": 337.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1777,7 +1777,7 @@
     },
     "bitlis": {
       "european_aqi": {
-        "value": 37,
+        "value": 37.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1802,7 +1802,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 66,
+        "value": 66.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1817,7 +1817,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 143,
+        "value": 143.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1829,7 +1829,7 @@
     },
     "bolu": {
       "european_aqi": {
-        "value": 28,
+        "value": 28.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1854,7 +1854,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 95,
+        "value": 95.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1869,7 +1869,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 342,
+        "value": 342.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1881,7 +1881,7 @@
     },
     "burdur": {
       "european_aqi": {
-        "value": 20,
+        "value": 20.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1906,7 +1906,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 89,
+        "value": 89.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1921,7 +1921,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 90,
+        "value": 90.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1933,7 +1933,7 @@
     },
     "bursa": {
       "european_aqi": {
-        "value": 33,
+        "value": 33.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1958,7 +1958,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 98,
+        "value": 98.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1973,7 +1973,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 233,
+        "value": 233.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -1985,7 +1985,7 @@
     },
     "canakkale": {
       "european_aqi": {
-        "value": 32,
+        "value": 32.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2010,7 +2010,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 87,
+        "value": 87.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2025,7 +2025,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 35,
+        "value": 35.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2037,7 +2037,7 @@
     },
     "cankiri": {
       "european_aqi": {
-        "value": 40,
+        "value": 40.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2062,7 +2062,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 94,
+        "value": 94.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2077,7 +2077,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 225,
+        "value": 225.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2089,7 +2089,7 @@
     },
     "corum": {
       "european_aqi": {
-        "value": 46,
+        "value": 46.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2114,7 +2114,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 89,
+        "value": 89.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2129,7 +2129,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 68,
+        "value": 68.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2141,7 +2141,7 @@
     },
     "denizli": {
       "european_aqi": {
-        "value": 26,
+        "value": 26.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2166,7 +2166,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 93,
+        "value": 93.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2181,7 +2181,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 220,
+        "value": 220.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2193,7 +2193,7 @@
     },
     "diyarbakir": {
       "european_aqi": {
-        "value": 44,
+        "value": 44.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2218,7 +2218,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 70,
+        "value": 70.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2233,7 +2233,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 83,
+        "value": 83.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2245,24 +2245,24 @@
     },
     "duzce": {
       "european_aqi": {
-        "value": 61.0,
+        "value": 65,
         "unit": "index",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "nitrogen_dioxide": {
-        "value": 17.7,
+        "value": 16.7,
         "unit": "μg/m³",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "pm10": {
-        "value": 58.8,
+        "value": 66.2,
         "unit": "μg/m³",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "pm2_5": {
-        "value": 52.4,
+        "value": 59.6,
         "unit": "μg/m³",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "precipitation": {
         "value": 0.0,
@@ -2270,7 +2270,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 99,
+        "value": 99.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2285,7 +2285,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 180,
+        "value": 180.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2297,7 +2297,7 @@
     },
     "edirne": {
       "european_aqi": {
-        "value": 21,
+        "value": 21.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2322,7 +2322,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 89,
+        "value": 89.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2337,7 +2337,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 339,
+        "value": 339.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2349,7 +2349,7 @@
     },
     "elazig": {
       "european_aqi": {
-        "value": 42,
+        "value": 42.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2374,7 +2374,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 79,
+        "value": 79.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2389,7 +2389,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 88,
+        "value": 88.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2401,7 +2401,7 @@
     },
     "erzincan": {
       "european_aqi": {
-        "value": 42,
+        "value": 42.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2426,7 +2426,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 67,
+        "value": 67.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2441,7 +2441,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 112,
+        "value": 112.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2453,7 +2453,7 @@
     },
     "erzurum": {
       "european_aqi": {
-        "value": 42,
+        "value": 42.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2478,7 +2478,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 72,
+        "value": 72.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2493,7 +2493,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 90,
+        "value": 90.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2505,7 +2505,7 @@
     },
     "eskisehir": {
       "european_aqi": {
-        "value": 32,
+        "value": 32.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2530,7 +2530,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 92,
+        "value": 92.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2545,7 +2545,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 72,
+        "value": 72.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2557,7 +2557,7 @@
     },
     "gaziantep": {
       "european_aqi": {
-        "value": 39,
+        "value": 39.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2582,7 +2582,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 93,
+        "value": 93.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2597,7 +2597,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 63,
+        "value": 63.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2609,7 +2609,7 @@
     },
     "giresun": {
       "european_aqi": {
-        "value": 41,
+        "value": 41.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2634,7 +2634,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 78,
+        "value": 78.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2649,7 +2649,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 222,
+        "value": 222.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2661,7 +2661,7 @@
     },
     "gumushane": {
       "european_aqi": {
-        "value": 37,
+        "value": 37.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2686,7 +2686,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 51,
+        "value": 51.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2701,7 +2701,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 134,
+        "value": 134.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2713,7 +2713,7 @@
     },
     "hakkari": {
       "european_aqi": {
-        "value": 39,
+        "value": 39.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2738,7 +2738,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 59,
+        "value": 59.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2753,7 +2753,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 309,
+        "value": 309.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2765,7 +2765,7 @@
     },
     "hatay": {
       "european_aqi": {
-        "value": 41,
+        "value": 41.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2790,7 +2790,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 88,
+        "value": 88.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2805,7 +2805,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 58,
+        "value": 58.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2817,7 +2817,7 @@
     },
     "igdir": {
       "european_aqi": {
-        "value": 43,
+        "value": 43.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2839,37 +2839,37 @@
       "precipitation": {
         "value": 0.0,
         "unit": "mm",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 93.0,
+        "value": 92,
         "unit": "%",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "temperature_2m": {
         "value": -5.3,
         "unit": "°C",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "uv_index": {
         "value": 0.0,
         "unit": "index",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 270.0,
+        "value": 164,
         "unit": "°",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_speed_10m": {
-        "value": 0.4,
+        "value": 2.6,
         "unit": "km/h",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       }
     },
     "isparta": {
       "european_aqi": {
-        "value": 37,
+        "value": 37.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2894,7 +2894,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 93,
+        "value": 93.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2909,7 +2909,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 72,
+        "value": 72.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2921,7 +2921,7 @@
     },
     "istanbul": {
       "european_aqi": {
-        "value": 21,
+        "value": 21.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2946,7 +2946,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 89,
+        "value": 89.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2966,14 +2966,14 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 6,
+        "value": 6.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       }
     },
     "izmir": {
       "european_aqi": {
-        "value": 41,
+        "value": 41.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -2998,7 +2998,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 84,
+        "value": 84.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3018,14 +3018,14 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 360,
+        "value": 360.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       }
     },
     "kahramanmaras": {
       "european_aqi": {
-        "value": 35,
+        "value": 35.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3050,7 +3050,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 84,
+        "value": 84.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3065,7 +3065,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 151,
+        "value": 151.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3077,7 +3077,7 @@
     },
     "karabuk": {
       "european_aqi": {
-        "value": 44,
+        "value": 44.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3102,7 +3102,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 97,
+        "value": 97.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3117,7 +3117,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 143,
+        "value": 143.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3129,7 +3129,7 @@
     },
     "karaman": {
       "european_aqi": {
-        "value": 26,
+        "value": 26.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3154,7 +3154,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 85,
+        "value": 85.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3169,7 +3169,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 132,
+        "value": 132.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3181,7 +3181,7 @@
     },
     "kars": {
       "european_aqi": {
-        "value": 39,
+        "value": 39.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3206,7 +3206,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 85,
+        "value": 85.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3221,7 +3221,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 195,
+        "value": 195.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3233,7 +3233,7 @@
     },
     "kastamonu": {
       "european_aqi": {
-        "value": 43,
+        "value": 43.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3258,7 +3258,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 96,
+        "value": 96.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3273,7 +3273,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 211,
+        "value": 211.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3285,7 +3285,7 @@
     },
     "kayseri": {
       "european_aqi": {
-        "value": 42,
+        "value": 42.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3310,7 +3310,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 58,
+        "value": 58.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3325,7 +3325,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 105,
+        "value": 105.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3337,7 +3337,7 @@
     },
     "kilis": {
       "european_aqi": {
-        "value": 37,
+        "value": 37.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3362,7 +3362,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 92,
+        "value": 92.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3377,7 +3377,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 85,
+        "value": 85.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3389,7 +3389,7 @@
     },
     "kirikkale": {
       "european_aqi": {
-        "value": 42,
+        "value": 42.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3414,7 +3414,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 94,
+        "value": 94.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3429,7 +3429,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 338,
+        "value": 338.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3441,7 +3441,7 @@
     },
     "kirklareli": {
       "european_aqi": {
-        "value": 20,
+        "value": 20.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3466,7 +3466,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 81,
+        "value": 81.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3481,7 +3481,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 18,
+        "value": 18.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3493,7 +3493,7 @@
     },
     "kirsehir": {
       "european_aqi": {
-        "value": 40,
+        "value": 40.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3518,7 +3518,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 73,
+        "value": 73.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3533,7 +3533,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 151,
+        "value": 151.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3545,7 +3545,7 @@
     },
     "kocaeli": {
       "european_aqi": {
-        "value": 42,
+        "value": 42.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3570,7 +3570,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 87,
+        "value": 87.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3585,7 +3585,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 191,
+        "value": 191.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3597,7 +3597,7 @@
     },
     "konya": {
       "european_aqi": {
-        "value": 37,
+        "value": 37.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3622,7 +3622,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 91,
+        "value": 91.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3637,7 +3637,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 318,
+        "value": 318.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3649,7 +3649,7 @@
     },
     "kutahya": {
       "european_aqi": {
-        "value": 40,
+        "value": 40.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3674,7 +3674,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 99,
+        "value": 99.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3689,7 +3689,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 16,
+        "value": 16.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3701,7 +3701,7 @@
     },
     "malatya": {
       "european_aqi": {
-        "value": 44,
+        "value": 44.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3726,7 +3726,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 88,
+        "value": 88.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3741,7 +3741,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 239,
+        "value": 239.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3753,7 +3753,7 @@
     },
     "manisa": {
       "european_aqi": {
-        "value": 27,
+        "value": 27.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3778,7 +3778,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 87,
+        "value": 87.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3793,7 +3793,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 172,
+        "value": 172.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3805,7 +3805,7 @@
     },
     "mardin": {
       "european_aqi": {
-        "value": 46,
+        "value": 46.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3830,7 +3830,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 80,
+        "value": 80.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3845,7 +3845,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 126,
+        "value": 126.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3857,7 +3857,7 @@
     },
     "mersin": {
       "european_aqi": {
-        "value": 29,
+        "value": 29.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3882,7 +3882,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 66,
+        "value": 66.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3897,7 +3897,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 42,
+        "value": 42.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3909,7 +3909,7 @@
     },
     "mugla": {
       "european_aqi": {
-        "value": 22,
+        "value": 22.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3934,7 +3934,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 85,
+        "value": 85.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3949,7 +3949,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 333,
+        "value": 333.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3961,7 +3961,7 @@
     },
     "mus": {
       "european_aqi": {
-        "value": 41,
+        "value": 41.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -3986,7 +3986,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 77,
+        "value": 77.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4001,7 +4001,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 90,
+        "value": 90.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4013,7 +4013,7 @@
     },
     "nevsehir": {
       "european_aqi": {
-        "value": 35,
+        "value": 35.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4038,7 +4038,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 67,
+        "value": 67.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4053,7 +4053,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 162,
+        "value": 162.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4065,7 +4065,7 @@
     },
     "nigde": {
       "european_aqi": {
-        "value": 30,
+        "value": 30.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4090,7 +4090,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 77,
+        "value": 77.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4105,7 +4105,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 131,
+        "value": 131.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4117,7 +4117,7 @@
     },
     "ordu": {
       "european_aqi": {
-        "value": 40,
+        "value": 40.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4142,7 +4142,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 91,
+        "value": 91.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4157,7 +4157,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 198,
+        "value": 198.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4169,24 +4169,24 @@
     },
     "osmaniye": {
       "european_aqi": {
-        "value": 40.0,
+        "value": 37,
         "unit": "index",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "nitrogen_dioxide": {
-        "value": 4.0,
+        "value": 4.2,
         "unit": "μg/m³",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "pm10": {
-        "value": 25.3,
+        "value": 20.9,
         "unit": "μg/m³",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "pm2_5": {
-        "value": 15.7,
+        "value": 13.7,
         "unit": "μg/m³",
-        "hour_utc": "2026-12-28T00:00:00+00:00"
+        "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "precipitation": {
         "value": 1.7,
@@ -4194,7 +4194,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 90,
+        "value": 90.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4209,7 +4209,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 243,
+        "value": 243.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4221,7 +4221,7 @@
     },
     "rize": {
       "european_aqi": {
-        "value": 37,
+        "value": 37.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4246,7 +4246,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 68,
+        "value": 68.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4261,7 +4261,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 177,
+        "value": 177.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4273,7 +4273,7 @@
     },
     "sakarya": {
       "european_aqi": {
-        "value": 27,
+        "value": 27.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4298,7 +4298,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 92,
+        "value": 92.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4313,7 +4313,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 302,
+        "value": 302.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4325,7 +4325,7 @@
     },
     "samsun": {
       "european_aqi": {
-        "value": 43,
+        "value": 43.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4350,7 +4350,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 87,
+        "value": 87.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4365,7 +4365,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 216,
+        "value": 216.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4377,7 +4377,7 @@
     },
     "sanliurfa": {
       "european_aqi": {
-        "value": 41,
+        "value": 41.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4402,7 +4402,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 83,
+        "value": 83.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4417,7 +4417,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 98,
+        "value": 98.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4429,7 +4429,7 @@
     },
     "siirt": {
       "european_aqi": {
-        "value": 41,
+        "value": 41.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4454,7 +4454,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 61,
+        "value": 61.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4469,7 +4469,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 40,
+        "value": 40.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4481,7 +4481,7 @@
     },
     "sinop": {
       "european_aqi": {
-        "value": 40,
+        "value": 40.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4506,7 +4506,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 95,
+        "value": 95.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4521,7 +4521,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 122,
+        "value": 122.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4533,7 +4533,7 @@
     },
     "sirnak": {
       "european_aqi": {
-        "value": 39,
+        "value": 39.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4558,7 +4558,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 53,
+        "value": 53.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4573,7 +4573,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 123,
+        "value": 123.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4585,7 +4585,7 @@
     },
     "sivas": {
       "european_aqi": {
-        "value": 38,
+        "value": 38.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4610,7 +4610,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 86,
+        "value": 86.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4625,7 +4625,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 61,
+        "value": 61.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4637,7 +4637,7 @@
     },
     "tekirdag": {
       "european_aqi": {
-        "value": 19,
+        "value": 19.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4662,7 +4662,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 89,
+        "value": 89.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4677,7 +4677,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 325,
+        "value": 325.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4689,7 +4689,7 @@
     },
     "tokat": {
       "european_aqi": {
-        "value": 40,
+        "value": 40.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4714,7 +4714,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 49,
+        "value": 49.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4729,7 +4729,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 160,
+        "value": 160.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4741,7 +4741,7 @@
     },
     "trabzon": {
       "european_aqi": {
-        "value": 40,
+        "value": 40.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4766,7 +4766,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 49,
+        "value": 49.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4781,7 +4781,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 185,
+        "value": 185.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4793,7 +4793,7 @@
     },
     "tunceli": {
       "european_aqi": {
-        "value": 37,
+        "value": 37.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4818,7 +4818,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 73,
+        "value": 73.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4833,7 +4833,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 40,
+        "value": 40.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4845,7 +4845,7 @@
     },
     "usak": {
       "european_aqi": {
-        "value": 20,
+        "value": 20.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4870,7 +4870,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 89,
+        "value": 89.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4885,7 +4885,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 346,
+        "value": 346.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4897,7 +4897,7 @@
     },
     "van": {
       "european_aqi": {
-        "value": 41,
+        "value": 41.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4922,7 +4922,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 71,
+        "value": 71.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4937,7 +4937,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 72,
+        "value": 72.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4949,7 +4949,7 @@
     },
     "yalova": {
       "european_aqi": {
-        "value": 25,
+        "value": 25.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4974,7 +4974,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 92,
+        "value": 92.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -4989,7 +4989,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 355,
+        "value": 355.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -5001,7 +5001,7 @@
     },
     "yozgat": {
       "european_aqi": {
-        "value": 36,
+        "value": 36.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -5026,7 +5026,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 76,
+        "value": 76.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -5041,7 +5041,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 84,
+        "value": 84.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -5053,7 +5053,7 @@
     },
     "zonguldak": {
       "european_aqi": {
-        "value": 46,
+        "value": 46.0,
         "unit": "index",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -5078,7 +5078,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 96,
+        "value": 96.0,
         "unit": "%",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
@@ -5093,7 +5093,7 @@
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 176,
+        "value": 176.0,
         "unit": "°",
         "hour_utc": "2026-12-28T01:00:00+00:00"
       },

@@ -2381,7 +2381,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 4,
+    "hour_count": 5,
     "value": 0.0
   },
   {
@@ -2390,8 +2390,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 4,
-    "value": 84.75
+    "hour_count": 5,
+    "value": 85.4
   },
   {
     "city": "ardahan",
@@ -2399,8 +2399,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 4,
-    "value": -7.475
+    "hour_count": 5,
+    "value": -7.74
   },
   {
     "city": "ardahan",
@@ -2408,7 +2408,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 4,
+    "hour_count": 5,
     "value": 0.0
   },
   {
@@ -2417,8 +2417,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 4,
-    "value": 50.0
+    "hour_count": 5,
+    "value": 43.6
   },
   {
     "city": "ardahan",
@@ -2426,8 +2426,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 4,
-    "value": 3.3
+    "hour_count": 5,
+    "value": 3.1
   },
   {
     "city": "artvin",
@@ -3461,7 +3461,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 4,
+    "hour_count": 5,
     "value": 0.4
   },
   {
@@ -3470,7 +3470,7 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 4,
+    "hour_count": 5,
     "value": 100.0
   },
   {
@@ -3479,8 +3479,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 4,
-    "value": 7.55
+    "hour_count": 5,
+    "value": 7.46
   },
   {
     "city": "bartin",
@@ -3488,7 +3488,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 4,
+    "hour_count": 5,
     "value": 0.0
   },
   {
@@ -3497,8 +3497,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 4,
-    "value": 166.5
+    "hour_count": 5,
+    "value": 180.4
   },
   {
     "city": "bartin",
@@ -3506,8 +3506,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 4,
-    "value": 0.9
+    "hour_count": 5,
+    "value": 0.98
   },
   {
     "city": "batman",
@@ -7205,8 +7205,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 4,
-    "value": 63.0
+    "hour_count": 5,
+    "value": 63.4
   },
   {
     "city": "duzce",
@@ -7214,8 +7214,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 4,
-    "value": 17.9
+    "hour_count": 5,
+    "value": 17.66
   },
   {
     "city": "duzce",
@@ -7223,8 +7223,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 4,
-    "value": 58.525
+    "hour_count": 5,
+    "value": 60.06
   },
   {
     "city": "duzce",
@@ -7232,8 +7232,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 4,
-    "value": 55.5
+    "hour_count": 5,
+    "value": 56.32
   },
   {
     "city": "duzce",
@@ -10211,7 +10211,7 @@
     "metric": "precipitation",
     "source": "open-meteo-weather",
     "unit": "mm",
-    "hour_count": 4,
+    "hour_count": 5,
     "value": 0.0
   },
   {
@@ -10220,8 +10220,8 @@
     "metric": "relative_humidity_2m",
     "source": "open-meteo-weather",
     "unit": "%",
-    "hour_count": 4,
-    "value": 91.5
+    "hour_count": 5,
+    "value": 91.6
   },
   {
     "city": "igdir",
@@ -10229,8 +10229,8 @@
     "metric": "temperature_2m",
     "source": "open-meteo-weather",
     "unit": "°C",
-    "hour_count": 4,
-    "value": -4.525
+    "hour_count": 5,
+    "value": -4.68
   },
   {
     "city": "igdir",
@@ -10238,7 +10238,7 @@
     "metric": "uv_index",
     "source": "open-meteo-weather",
     "unit": "index",
-    "hour_count": 4,
+    "hour_count": 5,
     "value": 0.0
   },
   {
@@ -10247,8 +10247,8 @@
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
-    "hour_count": 4,
-    "value": 207.5
+    "hour_count": 5,
+    "value": 198.8
   },
   {
     "city": "igdir",
@@ -10256,8 +10256,8 @@
     "metric": "wind_speed_10m",
     "source": "open-meteo-weather",
     "unit": "km/h",
-    "hour_count": 4,
-    "value": 1.9
+    "hour_count": 5,
+    "value": 2.04
   },
   {
     "city": "isparta",
@@ -17339,8 +17339,8 @@
     "metric": "european_aqi",
     "source": "open-meteo-cams",
     "unit": "index",
-    "hour_count": 4,
-    "value": 43.5
+    "hour_count": 5,
+    "value": 42.2
   },
   {
     "city": "osmaniye",
@@ -17348,8 +17348,8 @@
     "metric": "nitrogen_dioxide",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 4,
-    "value": 4.75
+    "hour_count": 5,
+    "value": 4.64
   },
   {
     "city": "osmaniye",
@@ -17357,8 +17357,8 @@
     "metric": "pm10",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 4,
-    "value": 32.975
+    "hour_count": 5,
+    "value": 30.56
   },
   {
     "city": "osmaniye",
@@ -17366,8 +17366,8 @@
     "metric": "pm2_5",
     "source": "open-meteo-cams",
     "unit": "μg/m³",
-    "hour_count": 4,
-    "value": 21.3
+    "hour_count": 5,
+    "value": 19.78
   },
   {
     "city": "osmaniye",
