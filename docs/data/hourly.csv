@@ -4404,10 +4404,10 @@ ardahan,2026-12-28T01:00:00+00:00,nitrogen_dioxide,3.1,μg/m³,open-meteo-cams,2
 ardahan,2026-12-28T01:00:00+00:00,pm10,25.5,μg/m³,open-meteo-cams,2026-12-28T01:03:35+00:00
 ardahan,2026-12-28T01:00:00+00:00,pm2_5,16.5,μg/m³,open-meteo-cams,2026-12-28T01:03:35+00:00
 ardahan,2026-12-28T01:00:00+00:00,precipitation,0.0,mm,open-meteo-weather,2026-12-28T01:06:35+00:00
-ardahan,2026-12-28T01:00:00+00:00,relative_humidity_2m,88,%,open-meteo-weather,2026-12-28T01:06:35+00:00
+ardahan,2026-12-28T01:00:00+00:00,relative_humidity_2m,88.0,%,open-meteo-weather,2026-12-28T01:06:35+00:00
 ardahan,2026-12-28T01:00:00+00:00,temperature_2m,-8.8,°C,open-meteo-weather,2026-12-28T01:06:35+00:00
 ardahan,2026-12-28T01:00:00+00:00,uv_index,0.0,index,open-meteo-weather,2026-12-28T01:06:35+00:00
-ardahan,2026-12-28T01:00:00+00:00,wind_direction_10m,18,°,open-meteo-weather,2026-12-28T01:06:35+00:00
+ardahan,2026-12-28T01:00:00+00:00,wind_direction_10m,18.0,°,open-meteo-weather,2026-12-28T01:06:35+00:00
 ardahan,2026-12-28T01:00:00+00:00,wind_speed_10m,2.3,km/h,open-meteo-weather,2026-12-28T01:06:35+00:00
 artvin,2026-12-26T01:00:00+00:00,european_aqi,27.0,index,open-meteo-cams,2026-12-28T00:42:52+00:00
 artvin,2026-12-26T01:00:00+00:00,nitrogen_dioxide,2.4,μg/m³,open-meteo-cams,2026-12-28T00:42:52+00:00
@@ -6364,10 +6364,10 @@ bartin,2026-12-28T01:00:00+00:00,nitrogen_dioxide,9.4,μg/m³,open-meteo-cams,20
 bartin,2026-12-28T01:00:00+00:00,pm10,48.1,μg/m³,open-meteo-cams,2026-12-28T01:03:35+00:00
 bartin,2026-12-28T01:00:00+00:00,pm2_5,40.9,μg/m³,open-meteo-cams,2026-12-28T01:03:35+00:00
 bartin,2026-12-28T01:00:00+00:00,precipitation,0.0,mm,open-meteo-weather,2026-12-28T01:06:35+00:00
-bartin,2026-12-28T01:00:00+00:00,relative_humidity_2m,100,%,open-meteo-weather,2026-12-28T01:06:35+00:00
+bartin,2026-12-28T01:00:00+00:00,relative_humidity_2m,100.0,%,open-meteo-weather,2026-12-28T01:06:35+00:00
 bartin,2026-12-28T01:00:00+00:00,temperature_2m,7.1,°C,open-meteo-weather,2026-12-28T01:06:35+00:00
 bartin,2026-12-28T01:00:00+00:00,uv_index,0.0,index,open-meteo-weather,2026-12-28T01:06:35+00:00
-bartin,2026-12-28T01:00:00+00:00,wind_direction_10m,236,°,open-meteo-weather,2026-12-28T01:06:35+00:00
+bartin,2026-12-28T01:00:00+00:00,wind_direction_10m,236.0,°,open-meteo-weather,2026-12-28T01:06:35+00:00
 bartin,2026-12-28T01:00:00+00:00,wind_speed_10m,1.3,km/h,open-meteo-weather,2026-12-28T01:06:35+00:00
 batman,2026-12-26T01:00:00+00:00,european_aqi,42.0,index,open-meteo-cams,2026-12-28T00:42:52+00:00
 batman,2026-12-26T01:00:00+00:00,nitrogen_dioxide,11.5,μg/m³,open-meteo-cams,2026-12-28T00:42:52+00:00
@@ -13219,7 +13219,7 @@ duzce,2026-12-28T00:00:00+00:00,temperature_2m,6.7,°C,open-meteo-weather,2026-1
 duzce,2026-12-28T00:00:00+00:00,uv_index,0.0,index,open-meteo-weather,2026-12-28T00:42:52+00:00
 duzce,2026-12-28T00:00:00+00:00,wind_direction_10m,172.0,°,open-meteo-weather,2026-12-28T00:42:52+00:00
 duzce,2026-12-28T00:00:00+00:00,wind_speed_10m,2.5,km/h,open-meteo-weather,2026-12-28T00:42:52+00:00
-duzce,2026-12-28T01:00:00+00:00,european_aqi,65,index,open-meteo-cams,2026-12-28T01:06:35+00:00
+duzce,2026-12-28T01:00:00+00:00,european_aqi,65.0,index,open-meteo-cams,2026-12-28T01:06:35+00:00
 duzce,2026-12-28T01:00:00+00:00,nitrogen_dioxide,16.7,μg/m³,open-meteo-cams,2026-12-28T01:06:35+00:00
 duzce,2026-12-28T01:00:00+00:00,pm10,66.2,μg/m³,open-meteo-cams,2026-12-28T01:06:35+00:00
 duzce,2026-12-28T01:00:00+00:00,pm2_5,59.6,μg/m³,open-meteo-cams,2026-12-28T01:06:35+00:00
@@ -18614,10 +18614,10 @@ igdir,2026-12-28T01:00:00+00:00,nitrogen_dioxide,5.5,μg/m³,open-meteo-cams,202
 igdir,2026-12-28T01:00:00+00:00,pm10,26.4,μg/m³,open-meteo-cams,2026-12-28T01:03:35+00:00
 igdir,2026-12-28T01:00:00+00:00,pm2_5,20.4,μg/m³,open-meteo-cams,2026-12-28T01:03:35+00:00
 igdir,2026-12-28T01:00:00+00:00,precipitation,0.0,mm,open-meteo-weather,2026-12-28T01:06:35+00:00
-igdir,2026-12-28T01:00:00+00:00,relative_humidity_2m,92,%,open-meteo-weather,2026-12-28T01:06:35+00:00
+igdir,2026-12-28T01:00:00+00:00,relative_humidity_2m,92.0,%,open-meteo-weather,2026-12-28T01:06:35+00:00
 igdir,2026-12-28T01:00:00+00:00,temperature_2m,-5.3,°C,open-meteo-weather,2026-12-28T01:06:35+00:00
 igdir,2026-12-28T01:00:00+00:00,uv_index,0.0,index,open-meteo-weather,2026-12-28T01:06:35+00:00
-igdir,2026-12-28T01:00:00+00:00,wind_direction_10m,164,°,open-meteo-weather,2026-12-28T01:06:35+00:00
+igdir,2026-12-28T01:00:00+00:00,wind_direction_10m,164.0,°,open-meteo-weather,2026-12-28T01:06:35+00:00
 igdir,2026-12-28T01:00:00+00:00,wind_speed_10m,2.6,km/h,open-meteo-weather,2026-12-28T01:06:35+00:00
 isparta,2026-12-26T01:00:00+00:00,european_aqi,20.0,index,open-meteo-cams,2026-12-28T00:42:52+00:00
 isparta,2026-12-26T01:00:00+00:00,nitrogen_dioxide,9.3,μg/m³,open-meteo-cams,2026-12-28T00:42:52+00:00
@@ -31477,7 +31477,7 @@ osmaniye,2026-12-28T00:00:00+00:00,temperature_2m,10.0,°C,open-meteo-weather,20
 osmaniye,2026-12-28T00:00:00+00:00,uv_index,0.0,index,open-meteo-weather,2026-12-28T00:42:52+00:00
 osmaniye,2026-12-28T00:00:00+00:00,wind_direction_10m,189.0,°,open-meteo-weather,2026-12-28T00:42:52+00:00
 osmaniye,2026-12-28T00:00:00+00:00,wind_speed_10m,4.4,km/h,open-meteo-weather,2026-12-28T00:42:52+00:00
-osmaniye,2026-12-28T01:00:00+00:00,european_aqi,37,index,open-meteo-cams,2026-12-28T01:06:35+00:00
+osmaniye,2026-12-28T01:00:00+00:00,european_aqi,37.0,index,open-meteo-cams,2026-12-28T01:06:35+00:00
 osmaniye,2026-12-28T01:00:00+00:00,nitrogen_dioxide,4.2,μg/m³,open-meteo-cams,2026-12-28T01:06:35+00:00
 osmaniye,2026-12-28T01:00:00+00:00,pm10,20.9,μg/m³,open-meteo-cams,2026-12-28T01:06:35+00:00
 osmaniye,2026-12-28T01:00:00+00:00,pm2_5,13.7,μg/m³,open-meteo-cams,2026-12-28T01:06:35+00:00
