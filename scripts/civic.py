@@ -1,127 +1,185 @@
-"""Independent civic feeds; preserve the last successful snapshot on outages."""
-import csv, io, json, math, zipfile, unicodedata
-from datetime import datetime, timezone, timedelta
+"""Weekly refresh of public provincial culture, safety and mapped mobility data."""
+import csv
+import io
+import json
+import re
+import tempfile
+import unicodedata
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+from html.parser import HTMLParser
+from pathlib import Path
 from urllib.request import Request, urlopen
-from scripts.collect import fetch, OUT, atomic
-AFAD="https://servisnet.afad.gov.tr/apigateway/deprem/apiv2/event/filter"
-IZ="https://openapi.izmir.bel.tr/api/"
-DAM="https://acikveriwapi.izmir.bel.tr/AcikVeriIzsuApi/DamWaterStatus"
-CKAN="https://acikveri.bizizmir.com/api/3/action/datastore_search"
-GTFS="https://www.eshot.gov.tr/gtfs/bus-eshot-gtfs.zip"
-def norm(k):
-    return "".join(x for x in unicodedata.normalize("NFD",str(k).lower().replace("ı","i")) if x.isalnum() and not unicodedata.combining(x))
-def num(x):
-    try:
-        n=float(str(x).replace(",","."))
-        return n if math.isfinite(n) else None
-    except (ValueError,TypeError): return None
-def get(r,*keys):
-    m={norm(k):v for k,v in r.items()}
-    return next((m[norm(k)] for k in keys if norm(k) in m),None)
-def records(x):
-    if isinstance(x,list): return [r for r in x if isinstance(r,dict)]
-    if isinstance(x,dict):
-        for v in x.values():
-            if isinstance(v,list): return records(v)
-    raise ValueError("unexpected response")
-def point(r):
-    a=num(get(r,"Enlem","Latitude","lat"));b=num(get(r,"Boylam","Longitude","lon","lng"))
-    if a is None or b is None:
-        raw=str(get(r,"Koordinat") or "")
-        import re
-        m=re.findall(r"-?\d+\.\d+",raw)
-        if len(m)==2:a,b=map(float,m)
-    if a is not None and b is not None:
-        if 25<a<40 and 35<b<43 and not (35<a<43 and 25<b<45):a,b=b,a
-        if 35<a<43 and 25<b<45:return [a,b]
-    return None
-def parking():
-    out=[]
-    for r in records(fetch(IZ+"ibb/izum/otoparklar")):
-        if not out: print("parking fields",list(r),flush=True)
-        free=num(get(r,"Bos","BosAdet","BosSayisi","BosKapasite","BosAracSayisi","BosYerSayisi","BosArac","BosYer","BosParkYeri","BosParkSayisi"))
-        occupied=num(get(r,"Dolu","DoluAdet","DoluSayisi","DoluKapasite","DoluAracSayisi","DoluArac","DoluYerSayisi"))
-        cap=num(get(r,"Kapasite","ToplamKapasite","Toplam","ToplamAdet","OtoparkKapasitesi"))
-        if cap is None and free is not None and occupied is not None: cap=free+occupied
-        if free is None and cap is not None and occupied is not None: free=cap-occupied
-        if free is not None and cap is not None and not 0<=free<=cap:free=cap=None
-        name=get(r,"OtoparkAdi","OtoparkAd","Adi","Ad","Otopark","Name")
-        if name:out.append({"name":str(name),"free":free,"capacity":cap,"point":point(r)})
-    if not out: raise ValueError("no named parking records")
-    return out
-def rail():
-    out=[]
-    for r in records(fetch(IZ+"izban/istasyonlar")):
-        name=get(r,"IstasyonAdi","Ad","Name")
-        cap=num(get(r,"Kapasite"));free=num(get(r,"BisikletSayisi"))
-        if cap is not None and free is not None and not 0<=free<=cap:free=None
-        if name:out.append({"name":str(name),"free":free,"capacity":cap,"point":point(r)})
-    if not out:raise ValueError("no station records")
-    return out
-def dams():
-    out=[]
-    try: raw=records(fetch(DAM))
-    except Exception:
-        raw=fetch(CKAN,{"resource_id":"5c2ad5b0-f681-45a6-b72c-170791ea8f50","limit":100})["result"]["records"]
-    for r in raw:
-        name=get(r,"BarajKuyuAdi");v=num(get(r,"DolulukOrani"))
-        if name and v is not None and 0<=v<=100:out.append({"name":str(name),"percent":v,"date":get(r,"DurumTarihi"),"point":point(r)})
-    if not out:raise ValueError("no dam levels")
-    return out
-def traffic_izmir():
-    raw=fetch(CKAN,{"resource_id":"a3bd880f-dfc6-4f65-bbfd-5fcc998268c3","limit":100,"sort":"TARIH desc"})["result"]["records"]
-    day=max(str(get(r,"TARIH"))[:10] for r in raw)
-    out=[]
-    for r in raw:
-        v=num(get(r,"HIZ"))
-        if str(get(r,"TARIH"))[:10]==day and v is not None and 0<=v<=150:
-            out.append({"name":str(get(r,"BASLAMA"))+" → "+str(get(r,"BITIS")),"speed":v,"date":day,"hour":str(get(r,"SAAT"))})
-    if not out:raise ValueError("no valid road speeds")
-    return out
-def afad():
-    now=datetime.now(timezone.utc)
-    raw=records(fetch(AFAD,{"start":(now-timedelta(days=7)).strftime("%Y-%m-%d %H:%M:%S"),"end":now.strftime("%Y-%m-%d %H:%M:%S"),"limit":1000}))
-    out=[]
-    for r in raw:
-        lat=num(get(r,"latitude"));lon=num(get(r,"longitude"));mag=num(get(r,"magnitude"));dep=num(get(r,"depth"))
-        try:
-            t=datetime.fromisoformat(str(get(r,"date")).replace("Z","+00:00"))
-            if t.tzinfo is None:t=t.replace(tzinfo=timezone.utc)
-        except ValueError:continue
-        if None not in (lat,lon,mag,dep) and 25<lon<45 and 35<lat<43 and now-timedelta(days=7)<=t<=now:
-            out.append([lon,lat,mag,int(t.timestamp()*1000),dep])
-    if not out and raw:raise ValueError("no valid AFAD records")
-    return out
-def gtfs():
-    with urlopen(Request(GTFS,headers={"User-Agent":"AcikSehir/1.0"}),timeout=45) as r:
-        content=r.read(60*1024*1024+1)
-    if len(content)>60*1024*1024:raise ValueError("GTFS too large")
-    with zipfile.ZipFile(io.BytesIO(content)) as z:
-        def rows(name):
-            entry=next(x for x in z.namelist() if x.rsplit("/",1)[-1]==name)
-            with z.open(entry) as f:return list(csv.DictReader(io.TextIOWrapper(f,encoding="utf-8-sig")))
-        result={key:len(rows(name)) for key,name in [("stops","stops.txt"),("routes","routes.txt"),("trips","trips.txt")]}
-        if not all(result.values()):raise ValueError("empty GTFS")
-        try:result["service_end"]=max(r["end_date"] for r in rows("calendar.txt"))
-        except (StopIteration,ValueError,KeyError):pass
-        return result
-def collect():
+
+OUT = Path(__file__).resolve().parents[1] / "docs" / "data"
+VA = "https://veriatlasi.com/kultur-sanat/"
+FM = "https://finansmeydani.com/veri/illere-gore-trafik-kazalari"
+OSM = "https://download.geofabrik.de/europe/turkey-latest.osm.pbf"
+USER_AGENT = "AcikSehir/3.0 (github.com/onurcan-b/acik-sehir)"
+SOURCES = {
+    "cinema": ("TÜİK / Veri Atlası · Sinema", VA+"sinema-salonu-sayisi", "annual"),
+    "theatre": ("TÜİK / Veri Atlası · Tiyatro", VA+"tiyatro-salonu-sayisi", "annual"),
+    "library": ("TÜİK / Veri Atlası · Halk kütüphanesi", VA+"halk-kutuphanesi-kullanici-sayisi", "annual"),
+    "safety": ("TÜİK / Finans Meydanı · Trafik kazaları", FM, "annual"),
+    "osm": ("OpenStreetMap / Geofabrik · Haritalanmış tesisler", "https://download.geofabrik.de/europe/turkey/", "weekly"),
+}
+
+def slug(s):
+    return "".join(c for c in unicodedata.normalize("NFD", str(s).lower().replace("ı","i")) if "a"<=c<="z")
+
+def get(url):
+    with urlopen(Request(url, headers={"User-Agent": USER_AGENT}), timeout=30) as r:
+        data=r.read(3_000_001)
+    if len(data)>3_000_000: raise ValueError("Unexpected response size")
+    return data.decode("utf-8-sig")
+
+class TableParser(HTMLParser):
+    def __init__(self):
+        super().__init__(); self.tables=[]; self.table=None; self.row=None; self.cell=None; self.caption=False
+    def handle_starttag(self,tag,attrs):
+        if tag=="table": self.table={"label":dict(attrs).get("aria-label",""),"rows":[]}
+        elif self.table is not None:
+            if tag=="caption": self.caption=True
+            elif tag=="tr": self.row=[]
+            elif tag in ("td","th") and self.row is not None: self.cell=[]
+    def handle_data(self,data):
+        if self.table is not None:
+            if self.caption: self.table["label"]+=data
+            elif self.cell is not None: self.cell.append(data)
+    def handle_endtag(self,tag):
+        if self.table is None: return
+        if tag=="caption": self.caption=False
+        elif tag in ("td","th") and self.cell is not None:
+            self.row.append("".join(self.cell).strip()); self.cell=None
+        elif tag=="tr" and self.row is not None: self.table["rows"].append(self.row); self.row=None
+        elif tag=="table": self.tables.append(self.table); self.table=None
+
+def culture_parse(body,ids):
+    parser=TableParser(); parser.feed(body); rows={}; periods=set()
+    for table in parser.tables:
+        if not table["label"].startswith("İllere göre"): continue
+        period=re.search(r"20\d{2}(?:/\d{2})?",table["label"])
+        if not period: continue
+        periods.add(period.group())
+        for row in table["rows"]:
+            if len(row)<3 or slug(row[1]) not in ids: continue
+            key=slug(row[1]); val=row[2].replace(".","").replace(" ","")
+            if key in rows or not val.isdigit(): raise ValueError("Invalid province count")
+            rows[key]=int(val)
+    if set(rows)!=ids or len(periods)!=1: raise ValueError("Incomplete provincial table")
+    return periods.pop(),rows
+
+def accident_parse(body,ids):
+    rows={}
+    for r in csv.DictReader(io.StringIO(body)):
+        key=slug(r["İl"])
+        if key not in ids or key in rows: raise ValueError("Invalid provincial accident row")
+        rows[key]={"road_deaths":int(r["Ölü"]), "road_injuries":int(r["Yaralı"]),
+                   "road_deaths_per_100k":float(r["100 bin kişide ölü"])}
+        if min(rows[key].values())<0: raise ValueError("Negative count")
+    if set(rows)!=ids: raise ValueError("Incomplete accident coverage")
+    return rows
+
+def enrich_counts(rows, profiles, key, rate, scale):
+    total_pop=sum(p["population"] for p in profiles.values())
+    result={i:{key:n,rate:round(n*scale/profiles[i]["population"],4)} for i,n in rows.items()}
+    total=sum(rows.values()); result["tr"]={key:total,rate:round(total*scale/total_pop,4)}
+    return result
+
+def culture(key,profiles):
+    period,rows=culture_parse(get(SOURCES[key][1]),set(profiles))
+    fields={"cinema":("cinema_screens","cinema_per_100k",100000),
+            "theatre":("theatre_halls","theatre_per_100k",100000),
+            "library":("library_visits","library_per_1000",1000)}
+    return period,enrich_counts(rows,profiles,*fields[key])
+
+def safety(profiles):
+    page=get(FM); m=re.search(r"(20\d{2}) yılında trafik kazalarında",page)
+    if not m: raise ValueError("Publication year not found")
+    rows=accident_parse(get(FM+".csv"),set(profiles))
+    injury=enrich_counts({i:r["road_injuries"] for i,r in rows.items()},profiles,"road_injuries","road_injuries_per_100k",100000)
+    death=enrich_counts({i:r["road_deaths"] for i,r in rows.items()},profiles,"road_deaths","road_deaths_per_100k",100000)
+    result={i:{**death[i],**injury[i]} for i in death}
+    return m.group(1),result
+
+def osm(profiles):
+    # Bulk public extract, not repeated Overpass requests. Count tagged nodes only;
+    # named places/ways may be absent, and a mapped node is not service frequency.
+    import osmium
+    from shapely.geometry import shape, Point
+    from shapely import make_valid
+    from shapely.strtree import STRtree
+    features=json.loads((OUT/"borders.json").read_text(encoding="utf-8"))["features"]
+    ids=[f["properties"]["id"] for f in features]
+    if set(ids)!=set(profiles): raise ValueError("Boundary mismatch")
+    geoms=[make_valid(shape(f["geometry"])) for f in features]
+    tree=STRtree(geoms); metrics=("osm_bus_stops","osm_rail_stops","osm_bicycle_parking","osm_park_nodes")
+    counts={i:{m:0 for m in metrics} for i in ids}
+    class Handler(osmium.SimpleHandler):
+        def node(self,n):
+            tags=n.tags; keys=[]
+            if tags.get("highway")=="bus_stop" or (tags.get("public_transport")=="platform" and tags.get("bus")=="yes"):
+                keys.append("osm_bus_stops")
+            if tags.get("railway") in ("station","halt","tram_stop"):
+                keys.append("osm_rail_stops")
+            if tags.get("amenity")=="bicycle_parking": keys.append("osm_bicycle_parking")
+            if tags.get("leisure")=="park": keys.append("osm_park_nodes")
+            if not keys or not n.location.valid(): return
+            p=Point(n.location.lon,n.location.lat)
+            found=tree.query(p,predicate="covered_by")
+            if len(found)==0: return
+            i=ids[int(min(found))]
+            for k in keys: counts[i][k]+=1
+    with tempfile.TemporaryDirectory() as tmp:
+        target=Path(tmp)/"turkey.osm.pbf"
+        with urlopen(Request(OSM,headers={"User-Agent":USER_AGENT}),timeout=90) as r, target.open("wb") as file:
+            size=0
+            while chunk:=r.read(1024*1024):
+                size+=len(chunk)
+                if size>2_000_000_000: raise ValueError("OSM extract too large")
+                file.write(chunk)
+        if size<10_000_000: raise ValueError("OSM extract incomplete")
+        Handler().apply_file(str(target),locations=False,filters=[osmium.filter.EntityFilter(osmium.osm.NODE),osmium.filter.KeyFilter("highway","public_transport","railway","amenity","leisure")])
+        # Header date is the extract timestamp if provided; otherwise label download date.
+        reader=osmium.io.Reader(str(target)); header=reader.header()
+        stamp=header.get("osmosis_replication_timestamp"); reader.close()
+    if sum(r["osm_bus_stops"] for r in counts.values())<1000: raise ValueError("Unexpectedly sparse OSM extract")
+    result={i:{} for i in [*ids,"tr"]}
+    for m in metrics:
+        agg=enrich_counts({i:r[m] for i,r in counts.items()},profiles,m,m+"_per_100k",100000)
+        for i,v in agg.items(): result[i].update(v)
+    return (stamp or datetime.now(timezone.utc).isoformat())[:10],result
+
+def due(prev,now):
+    if not prev.get("checked_at"): return True
+    return now-datetime.fromisoformat(prev["checked_at"])>=timedelta(days=7 if prev.get("ok") else 1)
+
+def collect(skip_osm=False):
     path=OUT/"civic.json"
-    try:old=json.loads(path.read_text(encoding="utf-8"))
-    except (OSError,ValueError):old={}
+    old=json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    profiles={p["id"]:p for p in json.loads((OUT/"provinces.json").read_text(encoding="utf-8"))}
     now=datetime.now(timezone.utc)
-    def run(job):
-        key,source,url,fn=job
-        prev=old.get(key,{})
-        if key=="gtfs" and prev.get("checked_at") and now-datetime.fromisoformat(prev["checked_at"])<timedelta(days=1):return key,prev
-        base=dict(prev,source=source,url=url,checked_at=now.isoformat())
+    def run(item):
+        key,(name,source,cadence)=item; prev=old.get(key,{})
+        if (key=="osm" and skip_osm) or not due(prev,now): return key,prev
+        base=dict(prev,name=name,source=source,cadence=cadence,checked_at=now.isoformat())
         try:
-            data=fn();base.update(ok=True,data=data,fetched_at=now.isoformat());base.pop("error",None)
-        except Exception as e:base.update(ok=False,error=str(e)[:160])
-        print("civic",key,base["ok"],len(base.get("data",[])),flush=True)
+            period,rows=(safety(profiles) if key=="safety" else osm(profiles) if key=="osm" else culture(key,profiles))
+            if set(rows)!=set(profiles)|{"tr"} or prev.get("period","")>period: raise ValueError("Incomplete or older data")
+            base.update(period=period,rows=rows,ok=True); base.pop("error",None)
+            if prev.get("period")!=period or prev.get("rows")!=rows: base["fetched_at"]=now.isoformat()
+        except Exception as e:
+            base.update(ok=False,error=str(e)[:200])
+        print("civic",key,base.get("ok"),base.get("period"),len(base.get("rows",{})),base.get("error",""),flush=True)
         return key,base
-    jobs=[("afad","AFAD",AFAD,afad),("parking","İzmir BB / İZUM",IZ+"ibb/izum/otoparklar",parking),("rail","İzmir BB / İZBAN",IZ+"izban/istasyonlar",rail),("dam","İZSU",DAM,dams),("traffic_izmir","İZUM / Ana arterler",CKAN+"?resource_id=a3bd880f-dfc6-4f65-bbfd-5fcc998268c3",traffic_izmir),("gtfs","ESHOT GTFS",GTFS,gtfs)]
-    with ThreadPoolExecutor(max_workers=5) as pool: data=dict(pool.map(run,jobs))
-    atomic(path,json.dumps(data,ensure_ascii=False,indent=2))
-    return data
+    with ThreadPoolExecutor(max_workers=5) as pool: result=dict(pool.map(run,SOURCES.items()))
+    if result!=old:
+        tmp=path.with_suffix(".tmp"); tmp.write_text(json.dumps(result,ensure_ascii=False,indent=2,allow_nan=False)+"\n",encoding="utf-8"); tmp.replace(path)
+    return result
+
+if __name__=="__main__":
+    import sys
+    if "--needs-osm" in sys.argv:
+        path=OUT/"civic.json"; old=json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        print("yes" if due(old.get("osm",{}),datetime.now(timezone.utc)) else "no")
+    else: collect("--skip-osm" in sys.argv)

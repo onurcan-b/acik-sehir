@@ -1,20 +1,49 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
+const {create,themes,specs,civicKeys}=require('../docs/scores.js');
 const read=p=>fs.readFileSync(p,'utf8'),json=p=>JSON.parse(read(p));
-const h=read('docs/index.html');
 const profiles=Object.fromEntries(json('docs/data/provinces.json').map(p=>[p.id,p]));
-const social=json('docs/data/social.json'),data=json('docs/data/basket.json');
-const slice=(a,b)=>h.slice(h.indexOf(a),h.indexOf(b,h.indexOf(a)));
-const code=slice('let basket={rows:[]}, basketDays={};','function renderFit').replace('let basket={rows:[]}, basketDays={};','let basket=data, basketDays=Object.fromEntries(data.rows.map(r=>[r.date,r]));')+'\n'+slice('let social={};','function socialStamp').replace('let social={};','let social=socialData;')+'\n'+slice('function sample(','function stop()');
-const calc=new Function('profiles','socialData','data',`const scores=['pulseScore','environment','comfort'],clip=n=>Math.min(1,Math.max(0,n)),annual=k=>false,frames={'2026-12-28T13:00:00Z':Object.fromEntries(Object.keys(profiles).map(i=>[i,{pm2_5:10,pm10:20,nitrogen_dioxide:15,temperature_2m:20,wind_speed_10m:5,precipitation:0,uv_index:1}]))};${code};return {valueAt,basketAt,setDays:x=>{basketDays=x},basketStats,fitComponents}`);
-test('four themes, equal personal weights, national mean',()=>{
- const x=calc(profiles,social,data),t='2026-12-28T13:00:00Z',a=['living','structural','environment','comfort'].map(k=>x.valueAt('izmir',k,t));
- assert(a.every(Number.isFinite));
- assert.equal(x.valueAt('izmir','pulseScore',t),a.reduce((s,n)=>s+n,0)/4);
- assert.equal(x.valueAt('izmir','pulseScore',t),x.valueAt('izmir','personalFit',t));
- assert.equal(Object.keys(x.fitComponents(t)).length,81);
+const social=json('docs/data/social.json'),civic=json('docs/data/civic.json'),basket=json('docs/data/basket.json');
+const t='2026-12-28T13:00:00Z',weather={pm2_5:10,pm10:20,nitrogen_dioxide:15,temperature_2m:20,relative_humidity_2m:50,wind_speed_10m:5,precipitation:0,uv_index:1};
+const frames={[t]:Object.fromEntries(Object.keys(profiles).map(i=>[i,weather]))};
+test('province source coverage and national controls',()=>{
+ for(const key of ['cinema','theatre','library','safety'])assert.equal(Object.keys(civic[key].rows).length,82,key);
+ for(const [key,val] of [['cinema','cinema_screens'],['theatre','theatre_halls'],['library','library_visits'],['safety','road_deaths']]){
+  assert.equal(civic[key].rows.tr[val],Object.entries(civic[key].rows).filter(([id])=>id!=='tr').reduce((s,[,v])=>s+v[val],0));
+ }
+ if(civic.osm?.period)assert.equal(Object.keys(civic.osm.rows).length,82);
 });
-test('acceleration only and minimum coverage',()=>{
- const x=calc(profiles,social,data),d='2026-12-28',days={[d]:{index:110,coverage:.9},'2026-11-28':{index:103,coverage:.9},'2026-10-29':{index:100,coverage:.9}};
+test('all seven themes, disjoint inputs and weights',()=>{
+ assert.equal(themes.length,7);
+ const keys=themes.flatMap(k=>specs[k].map(a=>a[0]));
+ assert.equal(new Set(keys).size,keys.length);
+ for(const k of themes)assert(Math.abs(specs[k].reduce((s,a)=>s+a[1],0)-1)<1e-10);
+ const model=create({profiles,social,civic,frames});
+ assert(model.active.length>=6);
+ if(civic.osm?.period)assert.equal(model.active.length,7);
+ const values=model.active.map(k=>model.score('izmir',k,t));assert(values.every(Number.isFinite));
+ assert(Math.abs(model.overall('izmir',t)-values.reduce((s,n)=>s+n,0)/values.length)<1e-10);
+ assert.equal(model.overall('izmir',t),model.overall('izmir',t,Object.fromEntries(themes.map(k=>[k,1]))));
+ assert.equal(model.overall('izmir',t,{culture:100}),model.score('izmir','culture',t));
+ assert(Object.keys(profiles).every(i=>Number.isFinite(model.overall(i,t))));
+});
+test('missing source uniformly excluded, missing hourly metric not zero',()=>{
+ const model=create({profiles,social,civic:{...civic,osm:{}},frames});
+ assert(!model.active.includes('mobility'));assert.equal(model.score('izmir','mobility',t),null);
+ assert(Number.isFinite(model.overall('izmir',t)));
+ const missing=create({profiles,social,civic,frames:{[t]:{izmir:{...weather,pm2_5:null}}}});
+ assert.equal(missing.overall('izmir',t),null);
+});
+test('directions and common inflation penalty',()=>{
+ const model=create({profiles,social,civic,frames}),penalized=create({profiles,social,civic,frames,basketPenalty:()=>5});
+ assert.equal(penalized.score('izmir','living',t),Math.max(0,model.score('izmir','living',t)-5));
+ assert.equal(penalized.score('izmir','structural',t),model.score('izmir','structural',t));
+ const env=specs.environment[0][2],temp=specs.comfort[0][2];assert(env(10)>env(30));assert(temp(21)>temp(40));
+});
+test('existing Açık Sepet acceleration calculation',()=>{
+ const h=read('docs/index.html'),a=h.indexOf('let basket={rows:[]}, basketDays={};'),b=h.indexOf('let fitWeights=',a);
+ const code=h.slice(a,b).replace('let basket={rows:[]}, basketDays={};','let basket=data, basketDays=Object.fromEntries(data.rows.map(r=>[r.date,r]));');
+ const x=new Function('data',code+';return {basketStats,basketAt,setDays:x=>{basketDays=x}}')(basket);
+ const d='2026-12-28',days={[d]:{index:110,coverage:.9},'2026-11-28':{index:103,coverage:.9},'2026-10-29':{index:100,coverage:.9}};
  x.setDays(days);assert(x.basketStats(d).penalty>0);
  days[d].index=106;assert.equal(x.basketStats(d).penalty,0);
  days[d].index=110;days[d].coverage=.5;assert.equal(x.basketStats(d).penalty,null);

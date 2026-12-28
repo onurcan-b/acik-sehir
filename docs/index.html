@@ -2,27 +2,28 @@
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Açık Şehir — Türkiye'nin şehir atlası</title><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f0f3f1;color:#172e29;font:14px/1.5 system-ui,sans-serif}main{max-width:1500px;margin:auto;padding:24px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}h1{font-size:38px;letter-spacing:-.06em;margin:0}h2,h3,p{margin:0}h2{font-size:21px;letter-spacing:-.03em}h3{font-size:14px;font-weight:650}p,small{color:#60746d}a{color:#0a755e}button,select{font:inherit;border:1px solid #d5dfd9;background:#fff;color:#173b33;border-radius:8px;padding:8px 12px;cursor:pointer}button:hover,select:hover{border-color:#168768}button.active{background:#176a55;color:white;border-color:#176a55}.updated{font-size:12px;color:#527168}.layout{display:grid;grid-template-columns: minmax(0,1.8fr) minmax(300px,1fr);gap:16px}.box{background:#fff;border:1px solid #dce5df;border-radius:15px;overflow:hidden}.maphead{padding:18px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}.controls{display:flex;gap:10px;flex-wrap:wrap;padding:0 18px 12px;align-items:center;font-size:12px}.controls label{display:flex;gap:4px;align-items:center}#atlas{height:540px;background:#dce7e1}.legend{padding:12px 18px;font-size:12px;color:#456258;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.gradient{display:inline-block;width:90px;height:7px;border-radius:9px;background:linear-gradient(90deg,hsl(220,75%,48%),hsl(115,75%,48%),hsl(10,75%,48%))}.panel{padding:18px;display:flex;flex-direction:column;gap:12px}.city-h{display:flex;align-items:center;justify-content:space-between}.hero{background:#143f35;color:#fff;padding:18px;border-radius:12px}.hero p,.hero small{color:#b6ddd0}.hero .big{font-size:36px;font-weight:700;letter-spacing:-.05em}.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.tile{background:#f2f6f3;padding:11px;border-radius:10px;min-width:0}.tile strong{display:block;font-size:20px;letter-spacing:-.04em}.tile small{font-size:11px;display:block;overflow-wrap:anywhere}.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:12px 0 24px}.pulse{border:1px solid #dce5df;background:white;border-radius:12px;text-align:left;padding:14px;cursor:pointer}.pulse.active{border:2px solid #1e8066;background:#e6f3eb;color:#172e29}.pulse strong{font-size:21px;display:block}.pulse span{display:block;font-size:12px;color:#587265}.section{margin-top:24px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:10px;margin-top:12px}.card{background:white;border:1px solid #dce5df;border-radius:12px;padding:14px}.card strong{display:block;font-size:26px;letter-spacing:-.04em}.card small{display:block;font-size:11px}.row{display:flex;justify-content:space-between;gap:10px;margin:6px 0;align-items:center}.bar{height:7px;background:#e7efeb;border-radius:9px;overflow:hidden}.bar i{display:block;background:#2c9b7a;height:100%}.list{max-height:300px;overflow:auto}.chip{font-size:11px;background:#e3f2e9;color:#256a4c;padding:3px 7px;border-radius:10px;white-space:nowrap}.bad{background:#fff0dc;color:#9a5315}.muted{color:#60746d}.sources{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.spark{width:100%;height:64px;display:block;margin-top:10px}.foot{margin-top:24px;color:#65776e;font-size:12px;border-top:1px solid #dce5df;padding-top:16px}.marker-tag{font-size:12px;font-weight:700;text-shadow:0 1px 3px white;background:white;border-radius:12px;padding:3px 6px;border:1px solid #ccd9d1;white-space:nowrap}.layer-dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#c75428}.empty{color:#777;font-size:12px}@media(max-width:850px){main{padding:12px}.layout{grid-template-columns:1fr}#atlas{height:410px}.five{grid-template-columns:repeat(2,minmax(0,1fr))}h1{font-size:30px}}
-#timeline,details,#leaders{padding:10px 18px;font-size:13px}#time{width:100%;accent-color:#087961}#leaders{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.scale{border-top:9px solid;flex:1;min-width:42px;padding-top:3px}#scoreline{display:grid;grid-template-columns:repeat(2,1fr);margin:12px 0;gap:4px}summary{cursor:pointer;font-weight:650}#moment{font-variant-numeric:tabular-nums}body.dark{background:#121e28;color:#e3eeee}body.dark :is(.box,.card,.pulse,.tile,select,button,.section,.controls,.legend){background:#20323f;color:#e3eeee;border-color:#485864}body.dark :is(p,small,a,.foot,.updated,.tile strong,.card strong,.pulse span){color:#c3dadc}body.dark .leaflet-tile-pane{filter:brightness(.58)}@media(min-width:1050px){.layout{grid-template-columns:7fr minmax(340px,3fr)}} .city-h{flex-wrap:wrap}.city-h select{max-width:100%}.fitbox{padding:18px}.fithead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.fitpresets{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}.fitlayout{display:grid;grid-template-columns:1fr 1.5fr;gap:22px;margin-bottom:10px}#fitWeights label{display:block;font-weight:650;margin-bottom:14px}#fitWeights output{float:right;color:#07866b}#fitWeights input{display:block;width:100%;margin:8px 0;accent-color:#07866b}#fitResults{display:grid;gap:6px}.fitresult{width:100%;display:grid;grid-template-columns:1fr auto;text-align:left;align-items:center;gap:3px;padding:8px 10px}.fittrack{grid-column:1/-1;background:#dce5df;border-radius:4px;height:7px;overflow:hidden}.fittrack span{display:block;height:100%;background:#20a087;border-radius:4px}.fitresult small{grid-column:1/-1;font-size:11px}@media(max-width:700px){.fitlayout{grid-template-columns:1fr;gap:10px}}.socialbox{padding:18px}.socialbox .card{display:flex;flex-direction:column;gap:5px}.socialbox .card a{font-size:12px}.socialbox .card button{font-size:12px;align-self:start;margin-top:auto}.socialrow{display:grid;grid-template-columns:1.2fr .65fr .55fr 1.2fr 1.5fr;gap:8px;padding:8px 0;border-bottom:1px solid #aebdb6;font-size:12px}.socialbox details{padding:12px 0}.socialbox>p{margin-top:6px}@media(max-width:700px){.socialrow{grid-template-columns:1fr 1fr}.socialrow a{grid-column:1/-1}} </style></head>
+#timeline,details,#leaders{padding:10px 18px;font-size:13px}#time{width:100%;accent-color:#087961}#leaders{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.scale{border-top:9px solid;flex:1;min-width:42px;padding-top:3px}#scoreline{display:grid;grid-template-columns:repeat(2,1fr);margin:12px 0;gap:4px}summary{cursor:pointer;font-weight:650}#moment{font-variant-numeric:tabular-nums}body.dark{background:#121e28;color:#e3eeee}body.dark :is(.box,.card,.pulse,.tile,select,button,.section,.controls,.legend){background:#20323f;color:#e3eeee;border-color:#485864}body.dark :is(p,small,a,.foot,.updated,.tile strong,.card strong,.pulse span){color:#c3dadc}body.dark .leaflet-tile-pane{filter:brightness(.58)}@media(min-width:1050px){.layout{grid-template-columns:7fr minmax(340px,3fr)}} .city-h{flex-wrap:wrap}.city-h select{max-width:100%}.fitbox{padding:18px}.fithead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.fitpresets{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}.fitlayout{display:grid;grid-template-columns:1fr 1.5fr;gap:22px;margin-bottom:10px}#fitWeights label{display:block;font-weight:650;margin-bottom:14px}#fitWeights output{float:right;color:#07866b}#fitWeights input{display:block;width:100%;margin:8px 0;accent-color:#07866b}#fitResults{display:grid;gap:6px}.fitresult{width:100%;display:grid;grid-template-columns:1fr auto;text-align:left;align-items:center;gap:3px;padding:8px 10px}.fittrack{grid-column:1/-1;background:#dce5df;border-radius:4px;height:7px;overflow:hidden}.fittrack span{display:block;height:100%;background:#20a087;border-radius:4px}.fitresult small{grid-column:1/-1;font-size:11px}@media(max-width:700px){.fitlayout{grid-template-columns:1fr;gap:10px}}.socialbox{padding:18px}.socialbox .card{display:flex;flex-direction:column;gap:5px}.socialbox .card a{font-size:12px}.socialbox .card button{font-size:12px;align-self:start;margin-top:auto}.socialrow{display:grid;grid-template-columns:1.2fr .65fr .55fr 1.2fr 1.5fr;gap:8px;padding:8px 0;border-bottom:1px solid #aebdb6;font-size:12px}.socialbox details{padding:12px 0}.socialbox>p{margin-top:6px}@media(max-width:700px){.socialrow{grid-template-columns:1fr 1fr}.socialrow a{grid-column:1/-1}} .theme-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-top:12px}.theme-detail{border:1px solid #dce5df;border-radius:10px;padding:12px}.theme-detail summary{display:flex;justify-content:space-between;align-items:center;gap:8px}.theme-detail summary strong{white-space:nowrap}.theme-detail small{display:block;margin:8px 0}.component-row{display:flex;justify-content:space-between;gap:8px;border-top:1px solid #dce5df;padding:6px 0;font-size:12px}.component-row span:last-child{text-align:right;white-space:nowrap}.theme-detail button{margin-top:8px}body.dark .theme-detail,body.dark .component-row{border-color:#485864}#layer{max-width:100%;width:min(100%,290px)}.controls label{max-width:100%;min-width:0}#fitWeights input:disabled{opacity:.5}</style></head>
 <body><main><header><div><h1>Açık Şehir</h1><button onclick="document.body.classList.toggle('dark')">◐ Tema</button><p>Türkiye'nin açık veri atlası · 81 il</p></div><div><div id="updated" class="updated" role="status">Veri yükleniyor…</div><a href="https://github.com/onurcan-b/acik-sehir">GitHub</a> · <a href="data/panel.csv">CSV</a> · <a href="data/atlas.json">JSON</a></div></header>
-<div class="layout"><section class="box"><div class="maphead"><h2>Türkiye haritası</h2><button id="reset">Türkiye'ye dön</button></div><div class="controls"><label>Gösterge <select id="layer" aria-label="Harita göstergesi"></select></label><label><input id="eq" type="checkbox"> Depremler</label><label><input id="airport" type="checkbox"> Havalimanı</label><label><input id="parking" type="checkbox"> Otopark</label><label><input id="rail" type="checkbox"> Banliyö</label><label><input id="dam" type="checkbox"> Baraj</label></div><div id="timeline"><button id="play">▶ Oynat</button> <select id="period" aria-label="Dönem"><option value="24">24 saat</option><option value="168">7 gün</option><option value="720">30 gün</option></select> <output id="moment"></output><input type="range" id="time" aria-label="Harita saati" min="0"></div><div id="atlas"></div><div class="legend" id="legend"></div><div id="leaders"></div><details><summary>Haritayı ve puanları nasıl okumalı?</summary>Şehir nabzı dört temanın eşit ağırlıklı ortalamasıdır: çevre, dışarı çıkma konforu, sağlık ve eğitim kapasitesi, ekonomik yaşanabilirlik. Ekonomik puan, işsizlik (ters) ve kişi başı GSYH il yüzdeliklerinin ortalamasından ulusal Açık Sepet fiyat baskısının çıkarılmasıyla hesaplanır. Kira, güvenlik ve bireysel gelir kapsam dışıdır. Fiyat baskısı: pozitif 30 günlük artışın önceki 30 güne göre hızlandığı ölçüde, yüzde puan başına 2 puan (en fazla 10); azalış veya sabit hızda kesinti yok. Üç tarih için en az %70 kategori kapsamı gerekir. Veri yoksa temel ekonomik puan korunur; kesinti hesaplanamadığı belirtilir. Bu katsayı deneysel olup resmî TÜFE değildir.<br>Türkiye ortalaması, seçilen saatte verisi bulunan illerin eşit ağırlıklı ortalamasıdır. Rüzgâr yönünde dairesel ortalama kullanılır. Deprem ortalaması il merkezlerinin 100 km çevresindeki kayıt sayılarını karşılaştırır, aynı olay birden fazla ilin çevresinde olabilir. Renkler il merkezi model değerlerini veya yıllık il istatistiklerini gösterir. Zaman çizelgesi yalnızca kayıtlı saatleri kapsar. Noktalar ve alt detaylar son derlemeye aittir. Turuncu deprem halkası büyüklükle genişler. Mavi havalimanı, mor otopark, yeşil İZBAN, açık mavi barajdır.<br>Yüksek puan daha iyi. Dört tema da gereklidir. Çevre için 100’den PM2.5, PM10 ve NO₂ düzeylerine göre en çok 50, 25 ve 25 puan düşülür (50, 100 ve 100 µg/m³ değerlerinde tam kesinti). Konforda 21 °C’den sapma, rüzgâr, yağış ve UV için sırasıyla en çok 50, 20, 20 ve 10 puan düşülür (25 °C fark, 50 km/h, 4 mm, UV 10). Kesintiler doğrusaldır. Bunlar deneysel proje puanlarıdır. Eksik bileşende puan yoktur. Deprem katmanı merkezden 100 km içindeki olayları sayar, risk tahmini sunmaz. Sınırlar <a href="https://www.geoboundaries.org/">geoBoundaries gbOpen · CC BY 4.0</a>.</details></section>
+<div class="layout"><section class="box"><div class="maphead"><h2>Türkiye haritası</h2><button id="reset">Türkiye'ye dön</button></div><div class="controls"><label>Gösterge <select id="layer" aria-label="Harita göstergesi"></select></label><label><input id="eq" type="checkbox"> Depremler</label><label><input id="airport" type="checkbox"> Havalimanı</label><label><input id="parking" type="checkbox"> Otopark</label><label><input id="rail" type="checkbox"> Banliyö</label><label><input id="dam" type="checkbox"> Baraj</label></div><div id="timeline"><button id="play">▶ Oynat</button> <select id="period" aria-label="Dönem"><option value="24">24 saat</option><option value="168">7 gün</option><option value="720">30 gün</option></select> <output id="moment"></output><input type="range" id="time" aria-label="Harita saati" min="0"></div><div id="atlas"></div><div class="legend" id="legend"></div><div id="leaders"></div><details><summary>Haritayı ve puanları nasıl okumalı?</summary>Şehir Nabzı v3, yedi temanın eşit ağırlıklı ortalamasıdır: yaşanabilirlik, yapısal koşullar, çevre, dışarı çıkma konforu, ulaşım, kültür ve sosyal yaşam, güvenlik ve afet (pilot). Kişisel uyum aynı temalara farklı ağırlıklar verir. Yalnız tüm iller için ortak yapısal verisi bulunan temalar genel skora girer; eksik tema bütün illerde birlikte dışlanır ve kapsama gösterilir. Seçilen saatin zorunlu bileşeni eksikse ilgili puan boş kalır. Düşük değer daha iyiyse ters puanlanır; göreli il yüzdelikleri ve pilot sabit eşikler kullanılır.<br>Ulusal Açık Sepet hızlanması yaşanabilirliği en çok 10 puan azaltır. Kira artışı bölgeseldir; kira seviyesi ve canlı trafik eşit il kapsaması olmadığı için karşılaştırmalı ana skora dahil değildir. Ulaşım OSM'de haritalanmış noktaların yoğunluğudur, hizmet sıklığı değildir. Güvenlik puanı şimdilik yalnız yol güvenliğidir; yakın deprem sayısı afet riski ölçmez. Türkiye puanı verisi bulunan illerin eşit ağırlıklı ortalamasıdır. Zaman çizelgesinde saatlik hava verileri değişir, yıllık ve haftalık göstergeler son yayın durumunu temsil eder. Ayrıntılı formül ve veri kaynakları <a href="https://github.com/onurcan-b/acik-sehir#bileşik-skorlar-v3">README</a>'de. Sınırlar <a href="https://www.geoboundaries.org/">geoBoundaries gbOpen · CC BY 4.0</a>.</details></section>
 <aside class="box panel"><div class="city-h"><h2 id="cityName">İstanbul</h2><select id="city" aria-label="İl seçimi"></select></div><div id="hero"></div><div id="scoreline"></div><small>Güncel göstergeler</small><div id="tiles" class="tiles"></div><div id="status" class="sources"></div></aside></div>
-<section class="section box fitbox" aria-labelledby="fitTitle"><div class="fithead"><div><h2 id="fitTitle">Benim şehrim</h2><p>Önceliklerine göre 81 ili kendi formülünle sırala.</p></div><button id="fitMap">Haritada göster</button></div><div class="fitpresets"><button data-weights="25,25,25,25">Dengeli</button><button data-weights="70,10,10,10">Temiz hava</button><button data-weights="10,70,10,10">Açık hava</button><button data-weights="10,10,70,10">Ekonomi</button></div><div class="fitlayout"><div id="fitWeights"><label>Hava kalitesi <output id="fw0">25%</output><input id="f0" type="range" min="0" max="100" step="5" value="25"></label><label>Açık hava konforu <output id="fw1">25%</output><input id="f1" type="range" min="0" max="100" step="5" value="25"></label><label>Ekonomik yaşanabilirlik <output id="fw2">25%</output><input id="f2" type="range" min="0" max="100" step="5" value="25"></label><label>Sağlık ve eğitim kapasitesi <output id="fw3">25%</output><input id="f3" type="range" min="0" max="100" step="5" value="25"></label><small id="fitCoverage"></small></div><div id="fitResults" aria-live="polite"></div></div><small>Şehir nabzındaki aynı dört temaya kendi ağırlıklarını ver. Eşit ağırlıklar genel puanı üretir. Dört girdi de gereklidir. Kira seviyeleri ve kişisel gelir henüz ölçülmüyor.</small></section><section class="section"><h2>Türkiye · Market fiyatları</h2><div class="cards" id="basket">Endeks yükleniyor…</div><p id="coverage"></p><a href="https://github.com/onurcan-b/acik-sepet">Açık Sepet</a> · Deneysel market endeksi. TÜFE veya il bazında hayat pahalılığı ölçümü değildir.</section><section class="section"><h2>Beş büyük ilin nabzı</h2><div id="pulse" class="five"></div></section>
-<section class="section box socialbox" aria-labelledby="socialTitle"><h2 id="socialTitle">Ekonomi, sağlık ve eğitim</h2><p>Resmî yayın dönemleriyle ayrı izlenen yapısal göstergeler. Haritada katman seçerek illeri karşılaştır.</p><div class="cards" id="socialCards"></div><details><summary>Sağlık ve eğitim kapasitesi · yöntem ve sınırlar</summary><p>Hastane yatak yoğunluğu (yüksek daha iyi) ve temel eğitim derslik başına öğrenci (düşük daha iyi) eşit ağırlıklı il yüzdelik sıralamalarına çevrilir. Eşit değerler aynı orta sıra puanını alır. İki girdi de bulunmalı. Yıllar farklı olabilir; sağlık ve eğitim göstergeleri hizmet kalitesini doğrudan ölçmez. Bölgesel kira artışı fiyat seviyesi değildir. Kira, veri kapsamı nedeniyle puana dahil edilmedi. Türkiye sağlık ve eğitim kapasitesi puanı il puanlarının basit ortalamasıdır (göreli sıralamada yaklaşık 50); diğer ulusal yapısal göstergeler kaynakların yayımladığı Türkiye değeridir.</p></details><details><summary>Kaynaklar, kapsama ve yenileme takvimi</summary><div id="socialSources"></div></details><p><a href="data/social.json">Verileri JSON olarak indir</a></p></section><section class="section"><h2 id="detailTitle">İl detayları</h2><div id="civic" class="cards"></div></section>
+<section class="section box fitbox"><h2>Şehir nabzı nasıl oluşuyor?</h2><p id="themeCoverage"></p><div id="themeBreakdown" class="theme-grid"></div></section><section class="section box fitbox" aria-labelledby="fitTitle"><div class="fithead"><div><h2 id="fitTitle">Benim şehrim</h2><p>Önceliklerine göre 81 ili kendi formülünle sırala.</p></div><button id="fitMap">Haritada göster</button></div><div class="fitpresets"><button data-weights="25,25,25,25,25,25,25">Dengeli</button><button data-weights="70,10,5,5,5,5,5">Temiz hava</button><button data-weights="10,70,5,5,5,10,5">Açık hava</button><button data-weights="5,5,70,10,5,5,5">Ekonomi</button><button data-weights="5,5,5,10,10,70,5">Kültür</button></div><div class="fitlayout"><div id="fitWeights"></div><div id="fitResults" aria-live="polite"></div></div><small>Şehir nabzındaki aynı yedi temaya kendi ağırlıklarını ver. Eşit ağırlıklar genel puanı üretir. Ortak kapsam olmayan temalar kullanılmaz.</small></section><section class="section"><h2>Türkiye · Market fiyatları</h2><div class="cards" id="basket">Endeks yükleniyor…</div><p id="coverage"></p><a href="https://github.com/onurcan-b/acik-sepet">Açık Sepet</a> · Deneysel market endeksi. TÜFE veya il bazında hayat pahalılığı ölçümü değildir.</section><section class="section"><h2>Beş büyük ilin nabzı</h2><div id="pulse" class="five"></div></section>
+<section class="section box socialbox" aria-labelledby="socialTitle"><h2 id="socialTitle">Ekonomi, sağlık ve eğitim</h2><p>Resmî yayın dönemleriyle ayrı izlenen yapısal göstergeler. Haritada katman seçerek illeri karşılaştır.</p><div class="cards" id="socialCards"></div><details><summary>Verilerin kapsamı ve sınırları</summary><p>Kapasite hizmet kalitesi değildir. Kültür ve ulaşım göstergeleri nüfusa oranlanır; OSM noktaları haritalama kapsamına bağlıdır. İl istatistikleri farklı yayın yıllarından gelebilir. Kira seviyesi yalnız üç ilde olduğundan ana skora girmez. Ulusal değerler ilgili kaynağın Türkiye değeri veya nüfusa oranlı toplamıdır.</p></details><details><summary>Kaynaklar, kapsama ve yenileme takvimi</summary><div id="socialSources"></div></details><p><a href="data/social.json">Sosyoekonomik JSON</a> · <a href="data/civic.json">Kültür, ulaşım ve güvenlik JSON</a></p></section><section class="section"><h2 id="detailTitle">İl detayları</h2><div id="civic" class="cards"></div></section>
 <section class="section"><h2>Son 14 gün</h2><div class="cards" id="charts"></div></section>
 <section class="section"><h2>Veri kaynakları</h2><div id="sources" class="sources"></div><p>Hava ve hava kalitesi şehir merkezi model değerleridir. Trafik yalnızca veri sunan belediyelerde vardır. Deprem listesi bir tahmin veya uyarı sistemi değildir. Nüfus ve ekonomi il geneline aittir.</p></section>
 <footer class="foot">OpenStreetMap · Leaflet · Open-Meteo / CAMS · AFAD / USGS · NOAA · İzBB / İZSU / ESHOT · TÜİK ADNKS ve il GSYH verisi, <a href="https://github.com/brkunver/turkiye-provinces-dataset">Turkish Provinces Dataset</a> (CC BY 4.0). <a href="https://github.com/onurcan-b/acik-sehir">Kaynaklar ve metodoloji</a></footer>
-</main><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>
+</main><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="scores.js"></script>
+<script>
 const $=id=>document.getElementById(id),el=(tag,cls,t)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(t!==undefined)e.textContent=t;return e},fmt=(v,n=1)=>v==null?'—':Number(v).toLocaleString('tr-TR',{maximumFractionDigits:n}),date=t=>t==null?'—':new Date(t).toLocaleString('tr-TR',{timeZone:'Europe/Istanbul'}),json=async p=>{let r=await fetch(p,{cache:'no-store'});if(!r.ok)throw Error(p);return r.json()};
-const fields={basic_schools:['İlkokul + ortaokul sayısı','okul',0,4000],structural:['Sağlık ve eğitim kapasitesi · pilot','/100',0,100],unemployment:['İşsizlik','%',0,18],employment:['İstihdam','%',30,65],participation:['İşgücüne katılım','%',35,70],beds_per_10k:['Hastane yatak yoğunluğu','/10 bin kişi',0,60],icu_beds_per_10k:['Yoğun bakım yatak yoğunluğu','/10 bin kişi',0,12],family_doctor_load:['Aile hekimliği birimi başına nüfus','kişi',1800,4000],basic_students_per_classroom:['İlkokul + ortaokul derslik başına öğrenci','öğrenci',10,40],primary_students_per_teacher:['İlkokul öğretmen başına öğrenci','öğrenci',5,30],middle_students_per_teacher:['Ortaokul öğretmen başına öğrenci','öğrenci',5,30],high_students_per_classroom:['Lise derslik başına öğrenci','öğrenci',10,40],rent_inflation_yoy:['Yeni kiracı kira artışı · bölgesel','%',0,60],rent_per_m2:['Kiralık konut ilan fiyatı','TL/m²',0,600],personalFit:["Kişisel uyum","/100",0,100],living:['Ekonomik yaşanabilirlik · pilot','/100',0,100],pulseScore:['Şehir nabzı','/100',0,100],environment:['Çevre','/100',0,100],comfort:['Dışarı çıkma konforu','/100',0,100],events:['Deprem · 7 gün / 100 km','olay',0,100],temperature_2m:['Sıcaklık','°C',-15,35],european_aqi:['Avrupa AQI','',0,100],pm2_5:['PM2.5','µg/m³',0,75],pm10:['PM10','µg/m³',0,150],nitrogen_dioxide:['NO₂','µg/m³',0,100],traffic_index:['Trafik indeksi','/100',0,100],wind_speed_10m:['Rüzgâr','km/h',0,60],wind_direction_10m:['Rüzgâr yönü','°',0,360],relative_humidity_2m:['Nem','%',0,100],precipitation:['Yağış','mm',0,10],uv_index:['UV indeksi','',0,12],population:['Nüfus','',0,16000000],density:['Nüfus yoğunluğu','kişi/km²',0,3000],gdp_per_capita:['Kişi başı GSYH','₺',0,850000],median_age:['Medyan yaş','',20,50]};
-let d,meta,map,city='tr',markers={},groups={},request=0,quakeList=[],quakeSource='',profiles={};const annual=k=>['population','density','gdp_per_capita','median_age','structural'].includes(k)||Boolean(socialKeys[k]);
-function v(id,k){if(k==='structural')return structureScore(id);if(socialKeys[k])return rawSocial(id,k);return annual(k)?profiles[id]?.[k]:d.latest?.[id]?.[k]?.value}
-function stamp(id,k){if(socialKeys[k]||k==='structural')return socialStamp(id,k);if(id==='tr')return stamp('istanbul',k);const r=d.latest?.[id]?.[k];return annual(k)?String(k==='gdp_per_capita'?profiles[id].gdp_year:profiles[id].year):r?date(r.hour_utc):'Veri yok'}
+const fields={mobility:["Ulaşım · haritalanmış altyapı","/100",0,100],culture:["Kültür ve sosyal yaşam","/100",0,100],safety:["Güvenlik ve afet · yol güvenliği pilotu","/100",0,100],cinema_screens:["Sinema salonu","salon",0,600],cinema_per_100k:["Sinema salonu yoğunluğu","/100 bin kişi",0,8],theatre_halls:["Tiyatro salonu","salon",0,300],theatre_per_100k:["Tiyatro salonu yoğunluğu","/100 bin kişi",0,5],library_visits:["Halk kütüphanesi kullanımı","kayıt",0,7000000],library_per_1000:["Kütüphane kullanım yoğunluğu","/1.000 kişi",0,2000],road_deaths:["Trafik kazası ölümü","kişi",0,300],road_injuries:["Trafik kazası yaralanması","kişi",0,50000],road_deaths_per_100k:["Trafik kazası ölüm oranı","/100 bin kişi",0,20],road_injuries_per_100k:["Trafik kazası yaralanma oranı","/100 bin kişi",0,1000],osm_bus_stops:["Haritalanmış otobüs durağı","nokta",0,15000],osm_rail_stops:["Haritalanmış raylı sistem durağı","nokta",0,1500],osm_bicycle_parking:["Haritalanmış bisiklet parkı","nokta",0,1000],osm_park_nodes:["Haritalanmış park noktası","nokta",0,500],osm_bus_stops_per_100k:["Otobüs durağı yoğunluğu · OSM","/100 bin kişi",0,500],osm_rail_stops_per_100k:["Raylı durak yoğunluğu · OSM","/100 bin kişi",0,30],osm_bicycle_parking_per_100k:["Bisiklet parkı yoğunluğu · OSM","/100 bin kişi",0,30],osm_park_nodes_per_100k:["Park noktası yoğunluğu · OSM","/100 bin kişi",0,60],hospitals:["Hastane sayısı","hastane",0,300],hospital_beds:["Hastane yatak sayısı","yatak",0,50000],primary_schools:["İlkokul sayısı","okul",0,2000],middle_schools:["Ortaokul sayısı","okul",0,2000],primary_students_per_school:["İlkokul başına öğrenci","öğrenci",0,600],middle_students_per_school:["Ortaokul başına öğrenci","öğrenci",0,600],high_students_per_teacher:["Lise öğretmen başına öğrenci","öğrenci",0,30],basic_schools:['İlkokul + ortaokul sayısı','okul',0,4000],structural:['Yapısal koşullar','/100',0,100],unemployment:['İşsizlik','%',0,18],employment:['İstihdam','%',30,65],participation:['İşgücüne katılım','%',35,70],beds_per_10k:['Hastane yatak yoğunluğu','/10 bin kişi',0,60],icu_beds_per_10k:['Yoğun bakım yatak yoğunluğu','/10 bin kişi',0,12],family_doctor_load:['Aile hekimliği birimi başına nüfus','kişi',1800,4000],basic_students_per_classroom:['İlkokul + ortaokul derslik başına öğrenci','öğrenci',10,40],primary_students_per_teacher:['İlkokul öğretmen başına öğrenci','öğrenci',5,30],middle_students_per_teacher:['Ortaokul öğretmen başına öğrenci','öğrenci',5,30],high_students_per_classroom:['Lise derslik başına öğrenci','öğrenci',10,40],rent_inflation_yoy:['Yeni kiracı kira artışı · bölgesel','%',0,60],rent_per_m2:['Kiralık konut ilan fiyatı','TL/m²',0,600],personalFit:["Kişisel uyum","/100",0,100],living:['Yaşanabilirlik','/100',0,100],pulseScore:['Şehir nabzı','/100',0,100],environment:['Çevre','/100',0,100],comfort:['Dışarı çıkma konforu','/100',0,100],events:['Deprem · 7 gün / 100 km','olay',0,100],temperature_2m:['Sıcaklık','°C',-15,35],european_aqi:['Avrupa AQI','',0,100],pm2_5:['PM2.5','µg/m³',0,75],pm10:['PM10','µg/m³',0,150],nitrogen_dioxide:['NO₂','µg/m³',0,100],traffic_index:['Trafik indeksi','/100',0,100],wind_speed_10m:['Rüzgâr','km/h',0,60],wind_direction_10m:['Rüzgâr yönü','°',0,360],relative_humidity_2m:['Nem','%',0,100],precipitation:['Yağış','mm',0,10],uv_index:['UV indeksi','',0,12],population:['Nüfus','',0,16000000],density:['Nüfus yoğunluğu','kişi/km²',0,3000],gdp_per_capita:['Kişi başı GSYH','₺',0,850000],median_age:['Medyan yaş','',20,50]};
+let d,meta,map,city='tr',markers={},groups={},request=0,quakeList=[],quakeSource='',profiles={};const annual=k=>['population','density','gdp_per_capita','median_age','structural','mobility','culture','safety'].includes(k)||Boolean(socialKeys[k]||CityScores.civicKeys[k]);
+function v(id,k){if(CityScores.themes.includes(k))return model?.score(id,k,times.at(-1));if(socialKeys[k])return rawSocial(id,k);if(CityScores.civicKeys[k])return civic[CityScores.civicKeys[k]]?.rows?.[id]?.[k]??null;return annual(k)?profiles[id]?.[k]:d.latest?.[id]?.[k]?.value}
+function stamp(id,k){if(CityScores.themes.includes(k))return 'Pilot · '+themeCoverage(id,k,times.at(-1));if(socialKeys[k]||CityScores.civicKeys[k])return socialStamp(id,k);if(id==='tr')return stamp('istanbul',k);const r=d.latest?.[id]?.[k];return annual(k)?String(k==='gdp_per_capita'?profiles[id].gdp_year:profiles[id].year):r?date(r.hour_utc):'Veri yok'}
 function tile(label,value,detail){let t=el('div','tile');t.append(el('small','',label),el('strong','',value),el('small','',detail));return t}
 function chip(label,ok){return el('span','chip'+(ok?'':' bad'),label)}
 function card(label,value,detail){let c=el('article','card');c.append(el('h3','',label),el('strong','',value),el('small','',detail));return c}
 function setCity(id,zoom=false){if(id!=='tr'&&!profiles[id])return;city=id;$('city').value=id;render();paint();if(id==='tr'&&map)$('reset').click();else if(zoom&&map)map.flyTo([profiles[id].lat,profiles[id].lon],8)}
 let frames={},times=[],shape,timer,quakes={},borders;
-const scores=['pulseScore','environment','comfort'],clip=n=>Math.min(1,Math.max(0,n));
+const scores=['pulseScore',...CityScores.themes],clip=n=>Math.min(1,Math.max(0,n));
 let basket={rows:[]}, basketDays={};
 const dayShift=(day,n)=>new Date(Date.parse(day+'T00:00:00Z')+n*86400000).toISOString().slice(0,10);
 const turkeyDay=t=>new Date(Date.parse(t)+10800000).toISOString().slice(0,10);
@@ -42,84 +43,55 @@ function basketAt(t){
  for(let i=0;i<=2;i++){let x=basketStats(dayShift(day,-i));if(x)return x}
  return null;
 }
-let economyCache=null;
-function living(id,t){
- economyCache??=rankScores([['unemployment',-1],['gdp_per_capita',1]]);
- const base=economyCache[id];if(!Number.isFinite(base))return null;
- return Math.max(0,base-(basketAt(t)?.penalty??0));
-}
-const fitCache=new Map();let fitWeights=[.25,.25,.25,.25];
-function fitComponents(t){
- if(fitCache.has(t))return fitCache.get(t);
- const result={};
- for(const id of Object.keys(profiles)){
-  const a=['environment','comfort','living','structural'].map(k=>valueAt(id,k,t));
-  if(a.every(Number.isFinite))result[id]=a;
- }
- fitCache.set(t,result);return result
-}
-function fitScore(id,t){
- const a=fitComponents(t)[id];return a&&fitWeights.some(x=>x>0)?a.reduce((s,x,i)=>s+x*fitWeights[i],0):null
-}
+let fitWeights=Object.fromEntries(CityScores.themes.map(k=>[k,1]));
+function fitScore(id,t){return model.overall(id,t,fitWeights)}
 function renderFit(t){
- const list=Object.keys(fitComponents(t)).map(id=>[id,fitScore(id,t)]).filter(([,n])=>Number.isFinite(n)).sort((a,b)=>b[1]-a[1]);
- $('fitCoverage').textContent=list.length+'/81 il · '+date(t)+' TSİ';
+ const list=Object.keys(profiles).map(id=>[id,fitScore(id,t)]).filter(([,n])=>Number.isFinite(n)).sort((a,b)=>b[1]-a[1]);
+ $('fitCoverage').textContent=list.length+'/81 il · '+model.active.length+'/7 ortak tema · '+date(t)+' TSİ';
  const box=$('fitResults');box.replaceChildren();
  if(!list.length){box.append(el('p','','Puan için yeterli kayıt ve en az bir pozitif ağırlık gerekiyor.'));return}
  for(const [id,n] of list.slice(0,5)){
   const b=el('button','fitresult');b.type='button';b.append(el('b','',profiles[id].name),el('strong','',fmt(n,1)));
   const track=el('div','fittrack'),bar=el('span','');bar.style.width=n+'%';track.append(bar);b.append(track);
-  const a=fitComponents(t)[id];b.append(el('small','','Hava '+fmt(a[0],0)+' · Konfor '+fmt(a[1],0)+' · Ekonomi '+fmt(a[2],0)+' · Hizmetler '+fmt(a[3],0)));
+  b.append(el('small','',model.active.map(k=>CityScores.names[k].split(' · ')[0]+' '+fmt(model.score(id,k,t),0)).join(' · ')));
   b.onclick=()=>{$('layer').value='personalFit';setCity(id,true)};box.append(b)
  }
 }
 function initFit(){
- function update(){
-  const raw=[0,1,2,3].map(i=>Number($('f'+i).value)),sum=raw.reduce((a,b)=>a+b,0);
-  fitWeights=raw.map(x=>sum?x/sum:0);
-  raw.forEach((_,i)=>{$('fw'+i).textContent=Math.round(100*fitWeights[i])+'%'});
-  if(map){$('layer').value='personalFit';paint()}else renderFit(times.at(-1))
+ const host=$('fitWeights');host.replaceChildren();
+ for(const k of CityScores.themes){
+  const label=el('label','',CityScores.names[k]),out=el('output','',''),input=el('input');out.id='fw_'+k;input.id='f_'+k;input.type='range';input.min=0;input.max=100;input.step=5;input.value=25;input.disabled=!model.active.includes(k);
+  label.append(out,input);if(input.disabled)label.append(el('small','','Ortak veri henüz yok'));host.append(label);
+  input.oninput=()=>update(true);
  }
- for(let i=0;i<4;i++)$('f'+i).oninput=update;
- document.querySelectorAll('[data-weights]').forEach(b=>b.onclick=()=>{b.dataset.weights.split(',').forEach((w,i)=>{$('f'+i).value=w});update()});
+ const coverage=el('small');coverage.id='fitCoverage';host.append(coverage);
+ function update(show){
+  fitWeights=Object.fromEntries(CityScores.themes.map(k=>[k,model.active.includes(k)?Number($('f_'+k).value):0]));
+  const sum=Object.values(fitWeights).reduce((a,b)=>a+b,0);
+  for(const k of CityScores.themes)$('fw_'+k).textContent=(sum?Math.round(fitWeights[k]*100/sum):0)+'%';
+  if(show&&map){$('layer').value='personalFit';paint()}else renderFit(times.at(-1))
+ }
+ document.querySelectorAll('[data-weights]').forEach(b=>b.onclick=()=>{b.dataset.weights.split(',').forEach((w,i)=>{$('f_'+CityScores.themes[i]).value=w});update(true)});
  $('fitMap').onclick=()=>{$('layer').value='personalFit';paint();$('atlas').scrollIntoView({behavior:'smooth',block:'center'})};
- renderFit(times.at(-1))
+ update(false)
 }
-let social={};
-const socialKeys={basic_schools:'schools',unemployment:'labor',employment:'labor',participation:'labor',beds_per_10k:'health',icu_beds_per_10k:'health',family_doctor_load:'health',basic_students_per_classroom:'schools',primary_students_per_teacher:'schools',middle_students_per_teacher:'schools',high_students_per_classroom:'schools',rent_inflation_yoy:'rent_regions',rent_per_m2:'rent_levels'};
+let social={},civic={},model;
+const socialKeys={hospitals:'health',hospital_beds:'health',primary_schools:'schools',middle_schools:'schools',primary_students_per_school:'schools',middle_students_per_school:'schools',high_students_per_teacher:'schools',basic_schools:'schools',unemployment:'labor',employment:'labor',participation:'labor',beds_per_10k:'health',icu_beds_per_10k:'health',family_doctor_load:'health',basic_students_per_classroom:'schools',primary_students_per_teacher:'schools',middle_students_per_teacher:'schools',high_students_per_classroom:'schools',rent_inflation_yoy:'rent_regions',rent_per_m2:'rent_levels'};
 const rawSocial=(id,k)=>social[socialKeys[k]]?.rows?.[id]?.[k]??null;
-const structureMetrics=[['beds_per_10k',1],['basic_students_per_classroom',-1]];
-function rankScores(metrics){
- const result={};
- const get=(i,k)=>k==='gdp_per_capita'?profiles[i]?.gdp_per_capita:rawSocial(i,k);
- const ids=Object.keys(profiles).filter(i=>metrics.every(([k])=>Number.isFinite(get(i,k))));
- if(ids.length<2)return result;
- for(const i of ids)result[i]=metrics.reduce((s,[k,sign])=>{
-  const x=get(i,k)*sign,others=ids.filter(j=>j!==i).map(j=>get(j,k)*sign);
-  return s+(100/metrics.length)*others.reduce((a,b)=>a+(b<x?1:b===x?.5:0),0)/others.length
- },0);
- return result;
-}
-let structureCache=null;
-function structureScore(id){
- structureCache??=rankScores(structureMetrics);
- if(id==='tr'){const values=Object.values(structureCache);return values.length?values.reduce((a,b)=>a+b,0)/values.length:null}
- return structureCache[id]??null
-}
 function socialStamp(id,k){
- const s=social[socialKeys[k]];
- if(k==='structural')return 'İl sıralamaları · farklı yıllar · pilot';
+ const s=social[socialKeys[k]]||civic[CityScores.civicKeys[k]];
+ if(CityScores.themes.includes(k))return 'İl sıralamaları / pilot · '+themeCoverage(id,k,times.at(-1));
  if(!s?.period)return 'Kaynak henüz alınamadı';
  const r=s.rows?.[id],scope=k==='rent_inflation_yoy'?(id==='tr'?'Türkiye geneli':r?.rent_region||'Bölgesel'):id==='tr'?'Türkiye geneli':'İl';
  return s.period+' · '+scope+(s.ok===false?' · Son kontrol başarısız':'')+(k==='unemployment'&&r?.labor_caution?' · İhtiyatlı kullanılmalı':'')
 }
 function renderSocial(){
  const root=$('socialCards');if(!root)return;
- $('socialTitle').textContent=(profiles[city]?.name||'Türkiye')+' · Ekonomi, sağlık ve eğitim';
+ $('socialTitle').textContent=(profiles[city]?.name||'Türkiye')+' · Ekonomi, hizmetler, kültür ve ulaşım';
  root.replaceChildren();
- const keys=['structural','unemployment','employment','rent_inflation_yoy','rent_per_m2','beds_per_10k','icu_beds_per_10k','family_doctor_load','basic_schools','basic_students_per_classroom','primary_students_per_teacher','middle_students_per_teacher','high_students_per_classroom'];
+ const keys=['unemployment','employment','rent_inflation_yoy','rent_per_m2','beds_per_10k','icu_beds_per_10k','family_doctor_load','basic_schools','basic_students_per_classroom','primary_students_per_teacher','middle_students_per_teacher','high_students_per_classroom','high_students_per_teacher','cinema_screens','cinema_per_100k','theatre_halls','theatre_per_100k','library_visits','library_per_1000','road_deaths','road_injuries','road_deaths_per_100k','road_injuries_per_100k','osm_bus_stops_per_100k','osm_rail_stops_per_100k','osm_bicycle_parking_per_100k','osm_park_nodes_per_100k'];
  for(const k of keys){
-  const [label,unit]=fields[k],x=valueAt(city,k,times.at(-1)),s=social[socialKeys[k]],r=s?.rows?.[city];
+  const [label,unit]=fields[k],x=valueAt(city,k,times.at(-1)),s=social[socialKeys[k]]||civic[CityScores.civicKeys[k]],r=s?.rows?.[city];
   const c=card(label,x==null?'Veri yok':fmt(x)+' '+unit,socialStamp(city,k));
   if(k==='unemployment'&&r)c.append(el('small','','%95 güven aralığı '+fmt(r.unemployment_low)+'–'+fmt(r.unemployment_high)));
   if(k==='basic_schools'&&r)c.append(el('small','',fmt(r.primary_schools,0)+' ilkokul · '+fmt(r.middle_schools,0)+' ortaokul'));
@@ -133,10 +105,10 @@ function renderSocial(){
 }
 function sourceTable(){
  const root=$('socialSources');root.replaceChildren();
- for(const [key,s] of Object.entries(social)){
+ for(const [key,s] of Object.entries({...social,...civic})){if(!s?.name)continue;
   const a=el('a','',s.name);a.href=s.source||s.download||'#';a.target='_blank';a.rel='noopener';
   const n=Object.keys(s.rows||{}).filter(i=>i!=='tr').length, row=el('div','socialrow');
-  row.append(a,el('span','',s.period||'Veri yok'),el('span','',n+'/81 il'),el('span','',s.cadence==='monthly'?'Aylık yayın · günlük kontrol':'Yıllık yayın · haftalık kontrol'),el('span','',s.ok?'Son kontrol '+date(s.checked_at):'Son kontrol başarısız · '+date(s.checked_at)));
+  row.append(a,el('span','',s.period||'Veri yok'),el('span','',n+'/81 il'),el('span','',s.cadence==='monthly'?'Aylık yayın · günlük kontrol':s.cadence==='weekly'?'Haftalık derleme':'Yıllık yayın · haftalık kontrol'),el('span','',s.ok?'Son kontrol '+date(s.checked_at):'Son kontrol başarısız · '+date(s.checked_at)));
   root.append(row)
  }
 }
@@ -145,26 +117,39 @@ function sample(k,t){
  return Object.keys(profiles).map(i=>valueAt(i,k,t)).filter(Number.isFinite)
 }
 function valueAt(id,k,t){
- if(k==='structural')return structureScore(id);if(socialKeys[k])return rawSocial(id,k);
+ if(k==='pulseScore')return model.overall(id,t);
+ if(k==='personalFit')return fitScore(id,t);
+ if(CityScores.themes.includes(k))return model.score(id,k,t);
+ if(socialKeys[k])return rawSocial(id,k);
+ if(CityScores.civicKeys[k])return civic[CityScores.civicKeys[k]]?.rows?.[id]?.[k]??null;
  if(id==='tr'){
   let a=sample(k,t);if(!a.length)return null;
   let m=a.reduce((s,n)=>s+n,0)/a.length;
   if(k!=='wind_direction_10m')return m;
-  let sum=fn=>a.reduce((s,n)=>s+fn(n*Math.PI/180),0);
+  let sum=fn=>a.reduce((s,n)=>s+n,0);
   return (360+Math.atan2(sum(Math.sin),sum(Math.cos))*180/Math.PI)%360
  }
- if(k==='personalFit')return fitScore(id,t);
- if(k==='living')return living(id,t);
- if(k==='pulseScore'){const a=['environment','comfort','living','structural'].map(s=>valueAt(id,s,t));return a.every(Number.isFinite)?a.reduce((x,y)=>x+y,0)/4:null}
  if(annual(k))return v(id,k);
  if(k==='events')return quakes[id];
- let r=frames[t]?.[id]||{};
- if(!scores.includes(k))return r[k];
- let {pm2_5:a,pm10:b,nitrogen_dioxide:c,temperature_2m:x,wind_speed_10m:w,precipitation:y,uv_index:u}=r;
- let air=100-50*clip(a/50)-25*clip(b/100)-25*clip(c/100);
- let comfort=100-50*clip(Math.abs(x-21)/25)-20*clip(w/50)-20*clip(y/4)-10*clip(u/10);
- let s=k==='environment'?air:comfort;
- return Number.isFinite(s)?Math.round(s):null
+ return frames[t]?.[id]?.[k]??null;
+}
+function themeCoverage(id,k,t){
+ if(!model.active.includes(k))return 'Ortak veri bekleniyor';
+ if(id==='tr')return sample(k,t).length+'/81 il';
+ const a=model.breakdown(id,k,t);return a.filter(p=>Number.isFinite(p.score)).length+'/'+a.length+' gösterge';
+}
+function renderBreakdown(t){
+ const root=$('themeBreakdown'),opened=new Set([...root.querySelectorAll('details[open]')].map(e=>e.dataset.theme));root.replaceChildren();
+ $('themeCoverage').textContent=model.active.length+'/7 ortak tema · '+sample('pulseScore',t).length+'/81 il · v'+CityScores.VERSION;
+ for(const k of CityScores.themes){
+  const n=valueAt(city,k,t),d=el('details','theme-detail');d.dataset.theme=k;d.open=opened.has(k);
+  const title=el('summary','');title.append(el('span','',CityScores.names[k]),el('strong','',n==null?'—':fmt(n,1)+' / 100'));d.append(title);
+  d.append(el('small','',themeCoverage(city,k,t)+(k==='safety'?' · Şimdilik yalnız yol güvenliği':k==='mobility'?' · OSM haritalama kapsaması; canlı trafik hariç':'')+(k==='living'?' · Açık Sepet kesintisi '+(basketAt(t)?.penalty==null?'hesaplanamadı':fmt(basketAt(t).penalty,2)):'') ));
+  if(city!=='tr'){for(const p of model.breakdown(city,k,t)){
+   const r=el('div','component-row');r.append(el('span','',fields[p.key][0]+' · '+(p.value==null?'—':fmt(p.value)+' '+fields[p.key][1])),el('span','',p.score==null?'—':fmt(p.score,1)+' /100 · %'+fmt(p.weight*100,0)));d.append(r)
+  }}else{for(const [key,weight] of CityScores.specs[k]){const r=el('div','component-row');r.append(el('span','',fields[key][0]),el('span','','%'+fmt(weight*100,0)));d.append(r)}}
+  const btn=el('button','','Haritada göster');btn.onclick=()=>{$('layer').value=k;paint();$('atlas').scrollIntoView({behavior:'smooth',block:'center'})};d.append(btn);root.append(d);
+ }
 }
 function stop(){clearInterval(timer);timer=null;$('play').textContent='▶ Oynat'}
 function range(){
@@ -179,21 +164,22 @@ function paint(){
  $('moment').textContent=date(t)+' TSİ';
  const ranked=Object.keys(profiles).filter(i=>get(i)!=null).sort((a,b)=>get(b)-get(a));
  const green=['#b43e50','#e67845','#f5bd59','#a4cc79','#36a683','#006456'],blue=['#e1f3f6','#b0dce8','#76bed6','#398dbd','#315c99','#242e69'];
- const colors=(k==="personalFit"||k==="living"||k==="structural"||scores.includes(k))?green:['unemployment','family_doctor_load','basic_students_per_classroom','primary_students_per_teacher','middle_students_per_teacher','high_students_per_classroom','rent_inflation_yoy','rent_per_m2'].includes(k)?green.reverse():['employment','participation','beds_per_10k','icu_beds_per_10k'].includes(k)?blue:k==='temperature_2m'?['#35559e','#65a5d6','#b4ded9','#ffdb83','#ef8752','#bf3546']:k==='events'?['#fff2ca','#ffd185','#f8a450','#ed6c38','#c53535','#831639']:['traffic_index','european_aqi','pm2_5','pm10','nitrogen_dioxide','uv_index'].includes(k)?green.reverse():k==='gdp_per_capita'?['#eff4cf','#cce59e','#92d17d','#4eb57c','#168261','#004b43']:blue;
+ const colors=(k==='personalFit'||scores.includes(k))?green:['unemployment','family_doctor_load','basic_students_per_classroom','primary_students_per_teacher','middle_students_per_teacher','high_students_per_classroom','rent_inflation_yoy','rent_per_m2','road_deaths_per_100k','road_injuries_per_100k','road_deaths','road_injuries'].includes(k)?green.reverse():['employment','participation','beds_per_10k','icu_beds_per_10k'].includes(k)?blue:k==='temperature_2m'?['#35559e','#65a5d6','#b4ded9','#ffdb83','#ef8752','#bf3546']:k==='events'?['#fff2ca','#ffd185','#f8a450','#ed6c38','#c53535','#831639']:['traffic_index','european_aqi','pm2_5','pm10','nitrogen_dioxide','uv_index'].includes(k)?green.reverse():k==='gdp_per_capita'?['#eff4cf','#cce59e','#92d17d','#4eb57c','#168261','#004b43']:blue;
  const cuts=({population:[250000,500000,1000000,2000000,5000000],density:[30,60,100,200,500],events:[1,5,10,25,100],precipitation:[.1,.5,1,2,5],gdp_per_capita:[200000,300000,400000,500000,600000],basic_schools:[100,200,400,800,1500]})[k]||[1,2,3,4,5].map(i=>Math.round(min+(max-min)*i/6));
  const color=x=>x==null?'#aab4bb':colors[cuts.filter(c=>x>=c).length];
  if(!shape)shape=L.geoJSON(borders,{pane:'regions',onEachFeature:(f,l)=>{
  let id=f.properties.id;l.on('click',()=>setCity(id));l.bindTooltip(()=>profiles[id].name+' · '+fields[$('layer').value][0]+' '+fmt(valueAt(id,$('layer').value,times[+$('time').value]))+' '+fields[$('layer').value][1],{sticky:true})
  }}).addTo(groups.cities);
  shape.setStyle(f=>({color:f.properties.id===city?'#142839':'#ffffff',weight:f.properties.id===city?3:1,fillColor:color(get(f.properties.id)),fillOpacity:.86}));
- let legend=$('legend');legend.replaceChildren(el('b','',label+' '+unit+' · '+ranked.length+'/81'));
+ let legend=$('legend');legend.replaceChildren(el('b','',label+' '+unit+' · '+ranked.length+'/81'+(k==='pulseScore'||k==='personalFit'?' · '+model.active.length+'/7 tema':'')));
  colors.forEach((c,i)=>{let item=el('span','scale',i?fmt(cuts[i-1])+'+':'< '+fmt(cuts[0]));item.style.borderColor=c;legend.append(item)});
  legend.append(el('span','','Gri · veri yok'));
  const x=get(city);const country=city==='tr';
  let before=times.find(s=>Date.parse(s)===Date.parse(t)-86400000)||Object.keys(frames).find(s=>Date.parse(s)===Date.parse(t)-86400000),old=valueAt(city,k,before);
- let hero=el('div','hero');hero.append(el('p','',label+(country?(socialKeys[k]?' · Türkiye geneli':' · '+sample(k,t).length+'/81 il') :'')),el('div','big',x==null?'Veri yok':fmt(x)+' '+unit),el('small','',fixed?(k==='events'?quakeSource+' · son 7 gün':stamp(city,k)):date(t)+(old!=null&&x!=null?' · 24 saatte '+(x>old?'+':'')+fmt(x-old):'')));
+ let hero=el('div','hero');hero.append(el('p','',label+(country?((socialKeys[k]||CityScores.civicKeys[k])?' · Türkiye geneli':' · '+sample(k,t).length+'/81 il') :'')),el('div','big',x==null?'Veri yok':fmt(x)+' '+unit),el('small','',fixed?(k==='events'?quakeSource+' · son 7 gün':stamp(city,k)):date(t)+(old!=null&&x!=null?' · 24 saatte '+(x>old?'+':'')+fmt(x-old):'')));
  $('hero').replaceChildren(hero);
- $('scoreline').replaceChildren(...['pulseScore','living','structural','environment','comfort'].map(s=>tile(fields[s][0],fmt(valueAt(city,s,t)),s==='living'?(basketAt(t)?.penalty==null?'Sepet düzeltmesi yok · /100':'Sepet kesintisi −'+fmt(basketAt(t).penalty)+' · /100'):(country?sample(s,t).length+' il · /100':'/100'))));
+ $('scoreline').replaceChildren(...['pulseScore',...CityScores.themes].map(s=>tile(fields[s][0],fmt(valueAt(city,s,t)),s==='pulseScore'?model.active.length+'/7 tema · /100':themeCoverage(city,s,t))));
+ renderBreakdown(t);
  renderFit(t);
  $('leaders').replaceChildren(el('b','','En yüksek değerler'),...ranked.slice(0,3).map(i=>{let b=el('button','',profiles[i].name+' '+fmt(get(i)));b.onclick=()=>setCity(i);return b}));
 }
@@ -233,11 +219,11 @@ function render(){renderSocial();
 }
 async function renderCharts(){let id=city,rev=++request,root=$('charts');root.replaceChildren(el('p','','Seriler yükleniyor…'));let rows;try{rows=await json('data/cities/'+id+'.json')}catch{rows=(meta?.recent||[]).filter(r=>r.city===id)}if(rev!==request)return;root.replaceChildren();for(const [k,[label,unit]] of Object.entries(fields)){if(k==="personalFit"||k==="living"||scores.includes(k)||k==='events'||annual(k)||k==='traffic_index'&&id!=='istanbul')continue;let series=rows.filter(r=>r.metric===k).sort((a,b)=>a.hour_utc.localeCompare(b.hour_utc));let c=card(label,fmt(v(id,k))+' '+unit,stamp(id,k));if(series.length>1){let canvas=el('canvas','spark');canvas.width=280;canvas.height=64;let ctx=canvas.getContext('2d'),lo=Math.min(...series.map(r=>r.value)),hi=Math.max(...series.map(r=>r.value)),t0=Date.parse(series[0].hour_utc),t1=Date.parse(series.at(-1).hour_utc);ctx.strokeStyle='#2c9b7a';ctx.lineWidth=2;ctx.beginPath();let last=null;for(const r of series){let t=Date.parse(r.hour_utc),x=3+274*(t-t0)/Math.max(1,t1-t0),y=60-55*(r.value-lo)/Math.max(.001,hi-lo);if(last==null||t-last>3600000)ctx.moveTo(x,y);else ctx.lineTo(x,y);last=t}ctx.stroke();c.append(canvas)}root.append(c)}}
 async function init(){
- [d,meta,borders,frames,social,basket]=await Promise.all([json('data/atlas.json'),json('data/latest.json'),json('data/borders.json'),json('data/frames.json'),json('data/social.json').catch(()=>({})),json('data/basket.json').catch(()=>({rows:[]}))]);basketDays=Object.fromEntries((basket.rows||[]).map(r=>[r.date,r]));market();profiles=d.profiles||{};if(!Object.keys(profiles).length)throw Error('İl verisi yok')
+ [d,meta,borders,frames,social,basket,civic]=await Promise.all([json('data/atlas.json'),json('data/latest.json'),json('data/borders.json'),json('data/frames.json'),json('data/social.json').catch(()=>({})),json('data/basket.json').catch(()=>({rows:[]})),json('data/civic.json').catch(()=>({}))]);basketDays=Object.fromEntries((basket.rows||[]).map(r=>[r.date,r]));market();profiles=d.profiles||{};if(!Object.keys(profiles).length)throw Error('İl verisi yok');model=CityScores.create({profiles,social,civic,frames,basketPenalty:t=>basketAt(t)?.penalty??null})
  let af=feed('afad');const afFresh=af.ok&&Array.isArray(af.data);quakeList=afFresh?af.data:(d.quakes||[]);quakeSource=afFresh?'AFAD':d.errors?.includes('USGS')?'':'USGS';if(!quakeSource)quakeList=[];
  $('updated').textContent='Son toplama '+date(meta.generated_at_utc)+' · '+fmt(meta.total_observations,0)+' saatlik kayıt';
  $('city').add(new Option('Türkiye ortalaması','tr'));
- for(const p of Object.values(profiles).sort((a,b)=>a.name.localeCompare(b.name,'tr'))){let o=el('option','',p.name);o.value=p.id;$('city').append(o)}const primaryKeys=['pulseScore','personalFit'],secondaryKeys=['living','structural','environment','comfort'];
+ for(const p of Object.values(profiles).sort((a,b)=>a.name.localeCompare(b.name,'tr'))){let o=el('option','',p.name);o.value=p.id;$('city').append(o)}const primaryKeys=['pulseScore','personalFit'],secondaryKeys=['living','structural','environment','comfort','mobility','culture','safety'];
  const layerGroups=[
   ['Genel bileşik skorlar',primaryKeys],
   ['Alt bileşik skorlar',secondaryKeys],
