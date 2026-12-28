@@ -49,3 +49,8 @@ test('existing Açık Sepet acceleration calculation',()=>{
  days[d].index=110;days[d].coverage=.5;assert.equal(x.basketStats(d).penalty,null);
  assert.equal(x.basketAt('2027-01-03T13:00:00Z'),null);
 });
+
+test('temperature range is symmetric and personal preference does not mutate public score',()=>{
+ const {temperatureScore}=require('../docs/scores.js');assert.equal(temperatureScore(19),100);assert.equal(temperatureScore(23),100);assert.equal(temperatureScore(14),80);assert.equal(temperatureScore(28),80);assert.equal(temperatureScore(48),0);assert.equal(temperatureScore(17,'cool'),100);assert.equal(temperatureScore(25,'warm'),100);
+ const model=create({profiles,social,civic,frames});const baseline=model.overall('izmir',t);const weighted={comfort:1};assert.equal(model.overall('izmir',t,weighted,'balanced'),model.score('izmir','comfort',t));assert(model.overall('izmir',t,weighted,'balanced')>model.overall('izmir',t,weighted,'warm'));assert.equal(model.overall('izmir',t),baseline);assert(Number.isFinite(model.overall('tr',t,weighted,'cool')));
+});

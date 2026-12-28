@@ -87,12 +87,14 @@ Belediye kaynağı kesildiğinde son başarılı veri, varsa, zaman damgasıyla 
 | Yaşanabilirlik | İşsizlik (ters, %20), istihdam (%20), kişi başı GSYH (%30), bölgesel yeni kiracı kira artışı (ters, %30); ulusal Açık Sepet baskısı sonrası 0–100 sınırı |
 | Yapısal koşullar | Yatak yoğunluğu %15, yoğun bakım yatağı %10, aile hekimliği yükü (ters) %25, temel eğitim derslik öğrenci (ters) %20, ilkokul/ortaokul öğretmen öğrenci ve lise derslik öğrenci (ters) %10'ar |
 | Çevre | PM2.5 %50, PM10 %25, NO₂ %25 (ters) |
-| Dışarı çıkma konforu | 21°C sıcaklık hedefi %40, %50 nem hedefi %15, rüzgâr %15, yağış %20, UV %10 (ters) |
+| Dışarı çıkma konforu | 19–23°C ideal sıcaklık aralığı %40, aralığın iki yanında eşit ceza, %50 nem hedefi %15, rüzgâr %15, yağış %20, UV %10 (ters) |
 | Ulaşım | Haritalanmış otobüs durağı %50, raylı durak %30, bisiklet parkı %20; 100 bin kişi başına OSM etiketli nokta |
 | Kültür ve sosyal yaşam | Sinema ve tiyatro salonu / 100 bin kişi, halk kütüphanesi kullanımı / 1.000 kişi (eşit) |
 | Güvenlik ve afet (pilot) | Trafik kazası ölüm (%60) ve yaralanma (%40) /100 bin kişi (ters); **yalnız yol güvenliği**, suç ve deprem tehlikesi henüz yok |
 
-Sağlık, eğitim, işgücü, GSYH, kültür, ulaşım ve yol güvenliği göstergeleri (kira hariç) 81 il yüzdelik sıralamasına çevrilir; düşük değer daha iyiyse sıra ters çevrilir. Eşit değerler orta sıra alır. Kira artışı 0–%60 arasında ters doğrusal ölçeklenir. Çevre ve konfor sabit pilot eşiklerle normalize edilir (PM2.5 50, PM10 ve NO₂ 100 µg/m³; sıcaklık hedefinden 25°C, nem hedefinden 50 yüzde puan sapma; 50 km/sa rüzgâr, 4 mm/saat yağış, UV 10). Göstergeler sağlıklı yaşamın klinik veya nedensel ölçümü değildir.
+Sağlık, eğitim, işgücü, GSYH, kültür, ulaşım ve yol güvenliği göstergeleri (kira hariç) 81 il yüzdelik sıralamasına çevrilir; düşük değer daha iyiyse sıra ters çevrilir. Eşit değerler orta sıra alır. Kira artışı 0–%60 arasında ters doğrusal ölçeklenir. Çevre ve konfor sabit pilot eşiklerle normalize edilir (PM2.5 50, PM10 ve NO₂ 100 µg/m³; ideal sıcaklık aralığının en yakın sınırından 25°C, nem hedefinden 50 yüzde puan sapma; 50 km/sa rüzgâr, 4 mm/saat yağış, UV 10). Göstergeler sağlıklı yaşamın klinik veya nedensel ölçümü değildir.
+
+v3.1 sıcaklık: standart 19–23°C aralığında tam puan; altına veya üstüne her 1°C sapma sıcaklık bileşeninden 4 puan düşürür (0–100). Kişisel uyumda serin (15–19°C), ılıman (19–23°C) veya sıcak (23–27°C) seçilir. Genel şehir nabzı tüm kullanıcılar için aynı standartta kalır; geçmiş saatler de v3.1 ile hesaplanır.
 
 Eksik statik gösterge varsa ilgili tema tüm illerde genel skordan ortak olarak çıkarılır; seçilen saatin kalan zorunlu girdileri eksikse ilin puanı yoktur. Tema kapsaması ve il sayısı görünür. Türkiye skorları mevcut il skorlarının eşit ağırlıklı ortalamasıdır. Tesis sayısı nüfusa oranlanır; OSM nokta envanteri haritalama kapsamına bağlıdır ve durak sıklığı, hizmet kalitesi veya yeşil alan yüzölçümü değildir. İstanbul canlı trafik, İzmir yerel arter hızı ve yerel ulaşım bilgisi, üç il için kira fiyat seviyesi ve son 7 gün deprem adedi tekil göstergelerdir; karşılaştırılabilir tüm-il ölçümleri bulunmadan ana skorda kullanılmaz. Nüfus, yoğunluk, yön ve yaş gibi tek yönlü iyi/kötü olmayan değerler bağlam göstergeleridir. Zaman çizelgesinde yıllık/haftalık veriler son yayını temsil eder, geçmiş durumun tam rekonstrüksiyonu değildir.
 
@@ -107,3 +109,9 @@ Eksik statik gösterge varsa ilgili tema tüm illerde genel skordan ortak olarak
 - [Geofabrik Türkiye](https://download.geofabrik.de/europe/turkey/): OpenStreetMap katkıcıları, ODbL. İllere atanan etiketli düğüm sayıları (veri eksikliği ve nokta çift sayımı mümkün); OSM verisi ve OSM türev envanteri ODbL kapsamında, diğer kaynakların lisansları ayrı. Haftalık tek toplu PBF indirmesi; kamu Overpass servisine tekrarlı istek yapılmaz.
 
 `python scripts/social.py --force` tüm kaynakları yeniden kontrol eder (Python 3.11+, `pdftotext` / poppler-utils).
+
+
+### Günlük trafik verisi — geliştirme hedefi
+
+- [TYAP – Bakanlık](https://cbs.csb.gov.tr/trafik-yogunlugu-analiz-platformu-i-112418): 81 il için güncel ve geçmiş hareketli araç verisi tabanlı sıkışıklık; kamuya açık makine-okunabilir erişim ve yeniden dağıtım lisansı doğrulanmadan eklenmez.
+- İBB indeks ve İzmir arter hızı mevcut yerel kaynaklardır; birbirine veya ulusal puana doğrudan eşitlenmez. Ortak ölçüm olarak serbest akışa göre gecikme yüzdesi, aynı örnekleme saatleri ve yeterli il kapsamı hedeflenir.
