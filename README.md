@@ -115,3 +115,19 @@ Eksik statik gösterge varsa ilgili tema tüm illerde genel skordan ortak olarak
 
 - [TYAP – Bakanlık](https://cbs.csb.gov.tr/trafik-yogunlugu-analiz-platformu-i-112418): 81 il için güncel ve geçmiş hareketli araç verisi tabanlı sıkışıklık; kamuya açık makine-okunabilir erişim ve yeniden dağıtım lisansı doğrulanmadan eklenmez.
 - İBB indeks ve İzmir arter hızı mevcut yerel kaynaklardır; birbirine veya ulusal puana doğrudan eşitlenmez. Ortak ölçüm olarak serbest akışa göre gecikme yüzdesi, aynı örnekleme saatleri ve yeterli il kapsamı hedeflenir.
+
+## Canlı ve günlük açık veri katmanları
+
+[Canlı veri JSON](docs/data/live.json) · [Toplayıcı](scripts/live.py)
+
+| Kaynak | Gösterge | Kontrol aralığı |
+|---|---|---|
+| [Güncel Akaryakıt Fiyatları](https://guncelakaryakitfiyatlari.com/veri/iller.csv) | 81 il benzin, motorin, LPG medyan fiyatı; İstanbul iki yaka eşit ortalaması | 24 saat |
+| [Eczane Adresi](https://eczaneadresi.com/api-docs) (CC BY 4.0, TİTCK) | Yayımlanmış günlük nöbet listesi sayısı, 100 bin kişi başına; anlık açık eczane sayısı değildir | Günlük, eksikse 3 saat sonra |
+| [UHKİA](https://sim.csb.gov.tr/Services/AirQuality) | Son 6 saat içinde veri veren istasyonların il bazında PM2.5, PM10, NO₂ medyanı; CAMS modelinden ayrı | Saatlik |
+| [NASA FIRMS](https://firms.modaps.eosdis.nasa.gov/) | NOAA-20 VIIRS nominal/yüksek güvenli son 24 saat termal tespitleri, il sınırları kullanılarak sayılır | 3 saat |
+| [İZSU](https://openapi.izmir.bel.tr/api/izsu/arizakaynaklisukesintileri) | İzmir arıza kaynaklı su kesintisi bildirim sayısı (pilot) | Saatlik |
+
+Başarısız kaynaklar 3 saat sonra tekrar kontrol edilir; son başarılı veri korunur, güncelliği aşan istasyon, uydu, nöbet ve kesinti değerleri haritada gösterilmez. Akaryakıt yürürlük tarihi kontrol tarihinden ayrıdır. Uydu tespitleri yangın sayısı değildir; bulut, yörünge ve endüstriyel ısı kaynakları sonucu etkiler. İl ölçeğinde doğrulanmış trafik hâlâ sınırlıdır: İBB tarihsel endpoint başarısızsa alternatif canlı endpoint denenir, sadece kaynak zaman damgalı geçerli gözlemler kabul edilir.
+
+Yeni göstergeler önce bağımsız katman olarak yayımlanır. Fiyatın yaşam maliyetine dönüşümü, eczane erişimi ve kesintilerin süre/nüfus etkisi için ortak ölçüm gerekir; eksik veya karşılaştırılamayan veriler Şehir Nabzı'nı değiştirmez. Planlı elektrik kesintileri için yeniden kullanım izni ve makine okunabilir kaynak henüz doğrulanmadı.

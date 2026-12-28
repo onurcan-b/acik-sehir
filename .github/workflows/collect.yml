@@ -48,6 +48,10 @@ jobs:
             python -m pip install --quiet "osmium>=4.0,<5" "shapely>=2.0,<3" || true
             python scripts/civic.py
           fi
+      - name: Keyless live sources
+        timeout-minutes: 5
+        continue-on-error: true
+        run: python scripts/live.py
       - name: Collect
         run: |
           python scripts/collect.py

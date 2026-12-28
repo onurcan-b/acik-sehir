@@ -18,6 +18,7 @@ CITIES = {p["id"]: (p["lat"],p["lon"]) for p in PROVINCES}
 WEATHER = "temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,uv_index"
 AIR = "pm2_5,pm10,nitrogen_dioxide,european_aqi"
 TRAFFIC = "https://api.ibb.gov.tr/tkmservices/api/TrafficData/v1/TrafficIndexHistory/48/H"
+TRAFFIC_LIVE = "https://api.ibb.gov.tr/tkmservices/api/TrafficData/v1/TrafficIndex_Sc1_Cont"
 FIELDS = ["city", "hour_utc", "metric", "value", "unit", "source", "collected_at_utc"]
 UNITS = {"temperature_2m":"°C", "relative_humidity_2m":"%", "precipitation":"mm",
          "wind_speed_10m":"km/h", "pm2_5":"μg/m³", "pm10":"μg/m³",
@@ -57,17 +58,27 @@ def parse_model(city,kind,now,data):
     if not rows: raise ValueError("empty series")
     return rows
 def traffic_rows(now, requester=fetch):
-    payload = requester(TRAFFIC)
-    if not isinstance(payload,list): raise ValueError("expected IBB list")
-    result=[]
-    for row in payload:
-        value=row.get("TrafficIndex")
-        if valid(value) and 0<=value<=100:
-            t=hour(row["TrafficIndexDate"],TR)
-            if now-timedelta(days=2)<=t<=hour(iso(now)):
-                result.append(observation("istanbul",t,"traffic_index",value,"ibb-traffic",now))
-    if not result: raise ValueError("no recent IBB observations")
-    return result
+    def parse(payload):
+        if isinstance(payload,dict) and "TrafficIndex" in payload:
+            payload=[payload]
+        if not isinstance(payload,list): raise ValueError("expected IBB observations")
+        result=[]
+        for row in payload:
+            if not isinstance(row,dict): continue
+            value=row.get("TrafficIndex")
+            if valid(value) and 0<=value<=100 and row.get("TrafficIndexDate"):
+                t=hour(row["TrafficIndexDate"],TR)
+                if now-timedelta(days=2)<=t<=hour(iso(now)):
+                    result.append(observation("istanbul",t,"traffic_index",value,"ibb-traffic",now))
+        if not result: raise ValueError("no recent timestamped IBB observations")
+        return result
+    try:
+        return parse(requester(TRAFFIC))
+    except Exception as history_error:
+        try:
+            return parse(requester(TRAFFIC_LIVE))
+        except Exception as live_error:
+            raise ValueError(f"IBB history: {history_error}; live: {live_error}") from live_error
 def atomic(path, content):
     temp=path.with_suffix(path.suffix+".tmp")
     temp.write_text(content,encoding="utf-8")
