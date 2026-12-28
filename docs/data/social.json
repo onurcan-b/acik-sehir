@@ -672,7 +672,7 @@
     "name": "Sağlık Bakanlığı",
     "cadence": "annual",
     "check_days": 7,
-    "checked_at": "2026-12-28T13:40:36.582169+00:00",
+    "checked_at": "2026-12-28T20:50:31.804038+00:00",
     "period": "2024",
     "rows": {
       "adana": {
@@ -1252,9 +1252,8 @@
     },
     "source": "https://sbsgm.saglik.gov.tr/TR-114956/saglik-istatistikleri-yilligi-2024-yayinlanmistir.html",
     "download": "https://dosyamerkez.saglik.gov.tr/Eklenti/52859/0/siy2024tr31122025pdf.pdf",
-    "ok": false,
-    "fetched_at": "2026-12-28T13:37:42.705219+00:00",
-    "error": "The read operation timed out"
+    "ok": true,
+    "fetched_at": "2026-12-28T13:37:42.705219+00:00"
   },
   "schools": {
     "name": "Millî Eğitim Bakanlığı",
