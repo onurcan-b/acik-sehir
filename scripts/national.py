@@ -13,6 +13,8 @@ OUT = Path(__file__).resolve().parents[1] / "docs/data/national.json"
 EMBER = "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_lower.csv"
 EVDS = "https://evds3.tcmb.gov.tr/igmevdsmis-dis/"
 CARD_SERIES = "TP.KKHARTUT.KT1"
+CARD_CSV = "https://finansmeydani.com/veri/kart-harcamalari.csv"
+MONTHS = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
 FUELS = {"Coal": "coal", "Gas": "gas", "Hydro": "hydro", "Wind": "wind", "Solar": "solar",
          "Bioenergy": "bioenergy", "Other renewables": "otherRenewables", "Other fossil": "otherFossil"}
 
@@ -71,11 +73,24 @@ def cards(key):
     return [{"period": period, "spending": value} for period, value in sorted(values.items())]
 
 
-def update(state, name, loader, now, force):
+def public_cards():
+    rows = {}
+    headers = {"User-Agent": "AcikSehir/1.0 (github.com/onurcan-b/acik-sehir)", "Accept": "text/csv"}
+    for row in csv.DictReader(io.StringIO(download(CARD_CSV, headers))):
+        day, month, year = row["Hafta"].split()
+        period = date(int(year), MONTHS.index(month) + 1, int(day))
+        value = number(row["Milyar TL"])
+        if row["Kaynak"] != "TCMB" or period > date.today() or value is None or value <= 0:
+            continue
+        rows[period.isoformat()] = {"period": period.isoformat(), "spending": value}
+    return [entry for _, entry in sorted(rows.items())][-60:]
+
+
+def update(state, name, loader, now, force, provider=None):
     source = state.setdefault(name, {})
     checked = source.get("checked")
     interval = timedelta(hours=24 if source.get("status") == "ok" else 6)
-    if not force and checked and now - datetime.fromisoformat(checked) < interval:
+    if not force and checked and source.get("provider") == provider and now - datetime.fromisoformat(checked) < interval:
         return
     try:
         rows = loader()
@@ -85,6 +100,8 @@ def update(state, name, loader, now, force):
         if previous and rows[-1]["period"] < previous[-1]["period"]:
             raise ValueError("Source returned older data")
         source.update(rows=rows, status="ok", successful=now.isoformat())
+        if provider:
+            source["provider"] = provider
     except (OSError, ValueError, KeyError) as error:
         source["status"] = "unavailable"
         print(f"{name}: source refresh failed ({type(error).__name__})")
@@ -100,9 +117,9 @@ def main():
     update(state, "electricity", electricity, now, args.force)
     key = os.getenv("EVDS_API_KEY")
     if key:
-        update(state, "cards", lambda: cards(key), now, args.force)
+        update(state, "cards", lambda: cards(key), now, args.force, "evds")
     else:
-        state.setdefault("cards", {})["status"] = "unconfigured"
+        update(state, "cards", public_cards, now, args.force, "finansmeydani")
     content = json.dumps(state, ensure_ascii=False, indent=2, allow_nan=False) + "\n"
     temporary = OUT.with_suffix(".tmp")
     temporary.write_text(content, encoding="utf-8", newline="\n")

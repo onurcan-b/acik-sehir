@@ -579,10 +579,255 @@
       }
     ],
     "status": "ok",
-    "successful": "2026-12-29T03:16:44+00:00",
-    "checked": "2026-12-29T03:16:44+00:00"
+    "successful": "2026-12-29T03:23:41+00:00",
+    "checked": "2026-12-29T03:23:41+00:00"
   },
   "cards": {
-    "status": "unconfigured"
+    "status": "ok",
+    "checked": "2026-12-29T03:23:41+00:00",
+    "rows": [
+      {
+        "period": "2025-10-31",
+        "spending": 503.58
+      },
+      {
+        "period": "2025-11-07",
+        "spending": 490.75
+      },
+      {
+        "period": "2025-11-14",
+        "spending": 489.02
+      },
+      {
+        "period": "2025-11-21",
+        "spending": 517.51
+      },
+      {
+        "period": "2025-11-28",
+        "spending": 541.31
+      },
+      {
+        "period": "2025-12-05",
+        "spending": 530.45
+      },
+      {
+        "period": "2025-12-12",
+        "spending": 491.45
+      },
+      {
+        "period": "2025-12-19",
+        "spending": 521.03
+      },
+      {
+        "period": "2025-12-26",
+        "spending": 552.48
+      },
+      {
+        "period": "2026-01-02",
+        "spending": 573.89
+      },
+      {
+        "period": "2026-01-09",
+        "spending": 478.53
+      },
+      {
+        "period": "2026-01-16",
+        "spending": 475.75
+      },
+      {
+        "period": "2026-01-23",
+        "spending": 482.1
+      },
+      {
+        "period": "2026-01-30",
+        "spending": 581.57
+      },
+      {
+        "period": "2026-02-06",
+        "spending": 542.32
+      },
+      {
+        "period": "2026-02-13",
+        "spending": 514.28
+      },
+      {
+        "period": "2026-02-20",
+        "spending": 568.71
+      },
+      {
+        "period": "2026-02-27",
+        "spending": 503.95
+      },
+      {
+        "period": "2026-03-06",
+        "spending": 579.38
+      },
+      {
+        "period": "2026-03-13",
+        "spending": 527.82
+      },
+      {
+        "period": "2026-03-20",
+        "spending": 545.04
+      },
+      {
+        "period": "2026-03-27",
+        "spending": 537.39
+      },
+      {
+        "period": "2026-04-03",
+        "spending": 618.96
+      },
+      {
+        "period": "2026-04-10",
+        "spending": 538.5
+      },
+      {
+        "period": "2026-04-17",
+        "spending": 546.31
+      },
+      {
+        "period": "2026-04-24",
+        "spending": 528.92
+      },
+      {
+        "period": "2026-05-01",
+        "spending": 628.51
+      },
+      {
+        "period": "2026-05-08",
+        "spending": 593.64
+      },
+      {
+        "period": "2026-05-15",
+        "spending": 602.0
+      },
+      {
+        "period": "2026-05-22",
+        "spending": 648.96
+      },
+      {
+        "period": "2026-05-29",
+        "spending": 494.5
+      },
+      {
+        "period": "2026-06-05",
+        "spending": 651.57
+      },
+      {
+        "period": "2026-06-12",
+        "spending": 596.47
+      },
+      {
+        "period": "2026-06-19",
+        "spending": 602.42
+      },
+      {
+        "period": "2026-06-26",
+        "spending": 627.11
+      },
+      {
+        "period": "2026-07-03",
+        "spending": 677.42
+      },
+      {
+        "period": "2026-07-10",
+        "spending": 610.51
+      },
+      {
+        "period": "2026-07-17",
+        "spending": 611.03
+      },
+      {
+        "period": "2026-07-24",
+        "spending": 614.54
+      },
+      {
+        "period": "2026-07-31",
+        "spending": 737.09
+      },
+      {
+        "period": "2026-08-07",
+        "spending": 630.31
+      },
+      {
+        "period": "2026-08-14",
+        "spending": 626.51
+      },
+      {
+        "period": "2026-08-21",
+        "spending": 675.74
+      },
+      {
+        "period": "2026-08-28",
+        "spending": 695.49
+      },
+      {
+        "period": "2026-09-04",
+        "spending": 675.97
+      },
+      {
+        "period": "2026-09-11",
+        "spending": 648.03
+      },
+      {
+        "period": "2026-09-18",
+        "spending": 664.66
+      },
+      {
+        "period": "2026-09-25",
+        "spending": 628.47
+      },
+      {
+        "period": "2026-10-02",
+        "spending": 708.56
+      },
+      {
+        "period": "2026-10-09",
+        "spending": 633.33
+      },
+      {
+        "period": "2026-10-16",
+        "spending": 621.89
+      },
+      {
+        "period": "2026-10-23",
+        "spending": 616.61
+      },
+      {
+        "period": "2026-10-30",
+        "spending": 634.44
+      },
+      {
+        "period": "2026-11-06",
+        "spending": 660.72
+      },
+      {
+        "period": "2026-11-13",
+        "spending": 650.94
+      },
+      {
+        "period": "2026-11-20",
+        "spending": 687.57
+      },
+      {
+        "period": "2026-11-27",
+        "spending": 681.16
+      },
+      {
+        "period": "2026-12-04",
+        "spending": 701.17
+      },
+      {
+        "period": "2026-12-11",
+        "spending": 610.94
+      },
+      {
+        "period": "2026-12-18",
+        "spending": 646.05
+      }
+    ],
+    "successful": "2026-12-29T03:23:41+00:00",
+    "provider": "finansmeydani"
   }
 }

@@ -135,8 +135,8 @@ Yeni göstergeler önce bağımsız katman olarak yayımlanır. Fiyatın yaşam 
 
 ## Açık Nabız ve Açık Enerji
 
-Ekonomi sekmesindeki Açık Nabız, Türkiye elektrik talebini ve erişim
-yapılandırıldığında TCMB'nin haftalık nominal kart harcamalarını gösterir.
+Ekonomi sekmesindeki Açık Nabız, Türkiye elektrik talebini ve TCMB'nin
+haftalık nominal kart harcamalarını gösterir.
 Enerji sekmesi aynı elektrik serisini üretim, kaynak karması ve karbon
 yoğunluğuyla birlikte sunar. Veriler ulusal kapsamdadır.
 
@@ -146,7 +146,9 @@ yoğunluğuyla birlikte sunar. Veriler ulusal kapsamdadır.
 kontrol edilir. Başarısız kaynaklar altı saat sonra yeniden denenir.
 Son doğrulanmış seri, yayın dönemi ve kaynak kontrol durumu
 [`national.json`](docs/data/national.json) içinde tutulur.
-TCMB çekimi için repoda `EVDS_API_KEY` Actions secret'ı tanımlanır.
-Ember'in aylık CSV'si API anahtarı gerektirmez.
+Kart harcamaları varsayılan olarak TCMB serisini derleyen
+[Finans Meydanı CSV'sinden](https://finansmeydani.com/veri/kart-harcamalari)
+(CC BY 4.0) alınır. `EVDS_API_KEY` Actions secret'ı tanımlanırsa
+doğrudan EVDS kullanılır. Ember ve Finans Meydanı CSV'leri anahtarsızdır.
 
 Elle yenileme: `python scripts/national.py --force`.

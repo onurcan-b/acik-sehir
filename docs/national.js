@@ -93,13 +93,31 @@
     const period = energyLatest ? month.format(new Date(energyLatest.period)) : '';
     if (energyLatest) economyCards.append(demand(energyLatest, period));
     if (cardsLatest) {
-      economyCards.append(card('Kart harcamaları', cardsLatest.spending, 'milyar TL',
-        day.format(new Date(cardsLatest.period)) + ' · haftalık, nominal'));
+      const current = new Date(cardsLatest.period);
+      const compare = offset => {
+        const period = new Date(current.getTime() - offset * 86400000).toISOString().slice(0, 10);
+        const previous = cards.rows.find(row => row.period === period);
+        return previous?.spending > 0 ? 100 * (cardsLatest.spending / previous.spending - 1) : null;
+      };
+      const spending = card('Kart harcamaları', cardsLatest.spending, 'milyar TL',
+        day.format(current) + ' · haftalık, nominal');
+      const changes = ['Haftalık ' + value(compare(7), '%'), 'Yıllık ' + value(compare(364), '%')];
+      spending.append(node('small', changes.join(' · ')));
+      economyCards.append(spending);
     } else {
-      economyCards.append(card('Kart harcamaları', null, '', 'TCMB EVDS bağlantısı bekleniyor'));
+      economyCards.append(card('Kart harcamaları', null, '', 'İlk haftalık veri bekleniyor'));
     }
     economy.append(economyCards);
-    if (cardsLatest) economy.append(chart('Haftalık kart harcamaları', cards.rows, 'spending', 'milyar TL', day));
+    if (cardsLatest) {
+      economy.append(chart('Haftalık kart harcamaları · milyar TL', cards.rows, 'spending', 'milyar TL', day));
+      if (cards.provider === 'finansmeydani') {
+        const credit = node('p', 'TCMB EVDS verisini derleyen ', 'national-source');
+        const link = node('a', 'Finans Meydanı');
+        link.href = 'https://finansmeydani.com/veri/kart-harcamalari';
+        credit.append(link, ' · CC BY 4.0');
+        economy.append(credit);
+      }
+    }
     if (cards.status === 'unavailable') economy.append(node('p', 'TCMB erişimi kesintili. Son başarılı yayın gösteriliyor.'));
     if (!energyLatest) {
       energy.append(node('p', 'İlk elektrik verisi bekleniyor.'));
