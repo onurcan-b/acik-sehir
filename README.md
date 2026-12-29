@@ -131,3 +131,22 @@ Eksik statik gösterge varsa ilgili tema tüm illerde genel skordan ortak olarak
 Başarısız kaynaklar 3 saat sonra tekrar kontrol edilir; son başarılı veri korunur, güncelliği aşan istasyon, uydu, nöbet ve kesinti değerleri haritada gösterilmez. Akaryakıt yürürlük tarihi kontrol tarihinden ayrıdır. Uydu tespitleri yangın sayısı değildir; bulut, yörünge ve endüstriyel ısı kaynakları sonucu etkiler. İl ölçeğinde doğrulanmış trafik hâlâ sınırlıdır: İBB tarihsel endpoint başarısızsa alternatif canlı endpoint denenir, sadece kaynak zaman damgalı geçerli gözlemler kabul edilir.
 
 Yeni göstergeler önce bağımsız katman olarak yayımlanır. Fiyatın yaşam maliyetine dönüşümü, eczane erişimi ve kesintilerin süre/nüfus etkisi için ortak ölçüm gerekir; eksik veya karşılaştırılamayan veriler Şehir Nabzı'nı değiştirmez. Planlı elektrik kesintileri için yeniden kullanım izni ve makine okunabilir kaynak henüz doğrulanmadı.
+
+
+## Açık Nabız ve Açık Enerji
+
+Ekonomi sekmesindeki Açık Nabız, Türkiye elektrik talebini ve erişim
+yapılandırıldığında TCMB'nin haftalık nominal kart harcamalarını gösterir.
+Enerji sekmesi aynı elektrik serisini üretim, kaynak karması ve karbon
+yoğunluğuyla birlikte sunar. Veriler ulusal kapsamdadır.
+
+[Ember aylık elektrik verisi](https://ember-energy.org/data/monthly-electricity-data/)
+(CC BY 4.0) ve TCMB EVDS haftalık toplam kart harcaması
+(`TP.KKHARTUT.KT1`, bin TL'den milyar TL'ye dönüştürülür) günlük
+kontrol edilir. Başarısız kaynaklar altı saat sonra yeniden denenir.
+Son doğrulanmış seri, yayın dönemi ve kaynak kontrol durumu
+[`national.json`](docs/data/national.json) içinde tutulur.
+TCMB çekimi için repoda `EVDS_API_KEY` Actions secret'ı tanımlanır.
+Ember'in aylık CSV'si API anahtarı gerektirmez.
+
+Elle yenileme: `python scripts/national.py --force`.

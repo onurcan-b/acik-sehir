@@ -8,6 +8,7 @@ on:
     paths:
       - 'docs/index.html'
       - 'docs/scores.js'
+      - 'docs/national.js'
       - 'scripts/**'
       - 'tests/**'
       - 'atlas_build.py'
@@ -39,6 +40,12 @@ jobs:
           if ! command -v pdftotext >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y poppler-utils; fi
           python scripts/social.py
           python scripts/basket.py
+      - name: Periodic national indicators
+        timeout-minutes: 3
+        continue-on-error: true
+        env:
+          EVDS_API_KEY: ${{ secrets.EVDS_API_KEY }}
+        run: python scripts/national.py
       - name: Periodic cultural, safety and mobility sources
         timeout-minutes: 12
         continue-on-error: true
