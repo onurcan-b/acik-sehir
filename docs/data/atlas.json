@@ -435,7 +435,7 @@
     },
     "LTCE": {
       "temp": -4,
-      "time": 1798660200,
+      "time": 1798662000,
       "lat": 39.956,
       "lon": 41.17
     },
@@ -522,7 +522,7 @@
     ]
   ],
   "errors": [],
-  "time": "2026-12-30T20:27:15.180312+00:00",
+  "time": "2026-12-30T20:46:00.107323+00:00",
   "stations": {
     "istanbul": "LTFM",
     "izmir": "LTBJ",
@@ -3286,7 +3286,11 @@
           "osm_bicycle_parking": 2,
           "osm_bicycle_parking_per_100k": 0.0876,
           "osm_park_nodes": 20,
-          "osm_park_nodes_per_100k": 0.8758
+          "osm_park_nodes_per_100k": 0.8758,
+          "osm_health_nodes": 995,
+          "osm_health_nodes_per_100k": 43.5714,
+          "osm_culture_nodes": 13,
+          "osm_culture_nodes_per_100k": 0.5693
         },
         "adiyaman": {
           "osm_bus_stops": 16,
@@ -3296,7 +3300,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 1,
-          "osm_park_nodes_per_100k": 0.1619
+          "osm_park_nodes_per_100k": 0.1619,
+          "osm_health_nodes": 219,
+          "osm_health_nodes_per_100k": 35.4472,
+          "osm_culture_nodes": 2,
+          "osm_culture_nodes_per_100k": 0.3237
         },
         "afyonkarahisar": {
           "osm_bus_stops": 10,
@@ -3306,7 +3314,11 @@
           "osm_bicycle_parking": 1,
           "osm_bicycle_parking_per_100k": 0.133,
           "osm_park_nodes": 5,
-          "osm_park_nodes_per_100k": 0.6651
+          "osm_park_nodes_per_100k": 0.6651,
+          "osm_health_nodes": 200,
+          "osm_health_nodes_per_100k": 26.6025,
+          "osm_culture_nodes": 3,
+          "osm_culture_nodes_per_100k": 0.399
         },
         "agri": {
           "osm_bus_stops": 6,
@@ -3316,7 +3328,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 1,
-          "osm_park_nodes_per_100k": 0.2035
+          "osm_park_nodes_per_100k": 0.2035,
+          "osm_health_nodes": 78,
+          "osm_health_nodes_per_100k": 15.8701,
+          "osm_culture_nodes": 0,
+          "osm_culture_nodes_per_100k": 0.0
         },
         "amasya": {
           "osm_bus_stops": 26,
@@ -3326,7 +3342,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 7,
-          "osm_park_nodes_per_100k": 2.0453
+          "osm_park_nodes_per_100k": 2.0453,
+          "osm_health_nodes": 83,
+          "osm_health_nodes_per_100k": 24.2518,
+          "osm_culture_nodes": 7,
+          "osm_culture_nodes_per_100k": 2.0453
         },
         "antalya": {
           "osm_bus_stops": 4691,
@@ -3336,7 +3356,11 @@
           "osm_bicycle_parking": 48,
           "osm_bicycle_parking_per_100k": 1.7281,
           "osm_park_nodes": 23,
-          "osm_park_nodes_per_100k": 0.828
+          "osm_park_nodes_per_100k": 0.828,
+          "osm_health_nodes": 1211,
+          "osm_health_nodes_per_100k": 43.5976,
+          "osm_culture_nodes": 75,
+          "osm_culture_nodes_per_100k": 2.7001
         },
         "artvin": {
           "osm_bus_stops": 18,
@@ -3346,7 +3370,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 3,
-          "osm_park_nodes_per_100k": 1.7907
+          "osm_park_nodes_per_100k": 1.7907,
+          "osm_health_nodes": 46,
+          "osm_health_nodes_per_100k": 27.4576,
+          "osm_culture_nodes": 3,
+          "osm_culture_nodes_per_100k": 1.7907
         },
         "aydin": {
           "osm_bus_stops": 146,
@@ -3356,7 +3384,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 28,
-          "osm_park_nodes_per_100k": 2.3889
+          "osm_park_nodes_per_100k": 2.3889,
+          "osm_health_nodes": 340,
+          "osm_health_nodes_per_100k": 29.0076,
+          "osm_culture_nodes": 13,
+          "osm_culture_nodes_per_100k": 1.1091
         },
         "balikesir": {
           "osm_bus_stops": 513,
@@ -3366,17 +3398,25 @@
           "osm_bicycle_parking": 4,
           "osm_bicycle_parking_per_100k": 0.3114,
           "osm_park_nodes": 13,
-          "osm_park_nodes_per_100k": 1.0121
+          "osm_park_nodes_per_100k": 1.0121,
+          "osm_health_nodes": 452,
+          "osm_health_nodes_per_100k": 35.1883,
+          "osm_culture_nodes": 30,
+          "osm_culture_nodes_per_100k": 2.3355
         },
         "ankara": {
-          "osm_bus_stops": 7022,
-          "osm_bus_stops_per_100k": 118.8091,
+          "osm_bus_stops": 7025,
+          "osm_bus_stops_per_100k": 118.8599,
           "osm_rail_stops": 108,
           "osm_rail_stops_per_100k": 1.8273,
           "osm_bicycle_parking": 49,
           "osm_bicycle_parking_per_100k": 0.8291,
           "osm_park_nodes": 49,
-          "osm_park_nodes_per_100k": 0.8291
+          "osm_park_nodes_per_100k": 0.8291,
+          "osm_health_nodes": 1947,
+          "osm_health_nodes_per_100k": 32.9424,
+          "osm_culture_nodes": 94,
+          "osm_culture_nodes_per_100k": 1.5904
         },
         "aksaray": {
           "osm_bus_stops": 38,
@@ -3386,7 +3426,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 0,
-          "osm_park_nodes_per_100k": 0.0
+          "osm_park_nodes_per_100k": 0.0,
+          "osm_health_nodes": 92,
+          "osm_health_nodes_per_100k": 20.8552,
+          "osm_culture_nodes": 0,
+          "osm_culture_nodes_per_100k": 0.0
         },
         "ardahan": {
           "osm_bus_stops": 5,
@@ -3396,7 +3440,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 0,
-          "osm_park_nodes_per_100k": 0.0
+          "osm_park_nodes_per_100k": 0.0,
+          "osm_health_nodes": 22,
+          "osm_health_nodes_per_100k": 24.3384,
+          "osm_culture_nodes": 0,
+          "osm_culture_nodes_per_100k": 0.0
         },
         "bartin": {
           "osm_bus_stops": 98,
@@ -3406,7 +3454,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 3,
-          "osm_park_nodes_per_100k": 1.4516
+          "osm_park_nodes_per_100k": 1.4516,
+          "osm_health_nodes": 65,
+          "osm_health_nodes_per_100k": 31.4522,
+          "osm_culture_nodes": 6,
+          "osm_culture_nodes_per_100k": 2.9033
         },
         "batman": {
           "osm_bus_stops": 555,
@@ -3416,7 +3468,11 @@
           "osm_bicycle_parking": 5,
           "osm_bicycle_parking_per_100k": 0.7546,
           "osm_park_nodes": 0,
-          "osm_park_nodes_per_100k": 0.0
+          "osm_park_nodes_per_100k": 0.0,
+          "osm_health_nodes": 219,
+          "osm_health_nodes_per_100k": 33.0503,
+          "osm_culture_nodes": 6,
+          "osm_culture_nodes_per_100k": 0.9055
         },
         "bayburt": {
           "osm_bus_stops": 0,
@@ -3426,7 +3482,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 0,
-          "osm_park_nodes_per_100k": 0.0
+          "osm_park_nodes_per_100k": 0.0,
+          "osm_health_nodes": 20,
+          "osm_health_nodes_per_100k": 24.1441,
+          "osm_culture_nodes": 0,
+          "osm_culture_nodes_per_100k": 0.0
         },
         "bilecik": {
           "osm_bus_stops": 1,
@@ -3436,7 +3496,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 0,
-          "osm_park_nodes_per_100k": 0.0
+          "osm_park_nodes_per_100k": 0.0,
+          "osm_health_nodes": 71,
+          "osm_health_nodes_per_100k": 31.005,
+          "osm_culture_nodes": 1,
+          "osm_culture_nodes_per_100k": 0.4367
         },
         "bingol": {
           "osm_bus_stops": 1,
@@ -3446,7 +3510,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 0,
-          "osm_park_nodes_per_100k": 0.0
+          "osm_park_nodes_per_100k": 0.0,
+          "osm_health_nodes": 68,
+          "osm_health_nodes_per_100k": 24.0879,
+          "osm_culture_nodes": 0,
+          "osm_culture_nodes_per_100k": 0.0
         },
         "bitlis": {
           "osm_bus_stops": 9,
@@ -3456,7 +3524,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 0,
-          "osm_park_nodes_per_100k": 0.0
+          "osm_park_nodes_per_100k": 0.0,
+          "osm_health_nodes": 73,
+          "osm_health_nodes_per_100k": 20.254,
+          "osm_culture_nodes": 0,
+          "osm_culture_nodes_per_100k": 0.0
         },
         "bolu": {
           "osm_bus_stops": 20,
@@ -3466,7 +3538,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 2,
-          "osm_park_nodes_per_100k": 0.6113
+          "osm_park_nodes_per_100k": 0.6113,
+          "osm_health_nodes": 116,
+          "osm_health_nodes_per_100k": 35.4552,
+          "osm_culture_nodes": 6,
+          "osm_culture_nodes_per_100k": 1.8339
         },
         "burdur": {
           "osm_bus_stops": 24,
@@ -3476,7 +3552,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 2,
-          "osm_park_nodes_per_100k": 0.7214
+          "osm_park_nodes_per_100k": 0.7214,
+          "osm_health_nodes": 84,
+          "osm_health_nodes_per_100k": 30.3002,
+          "osm_culture_nodes": 4,
+          "osm_culture_nodes_per_100k": 1.4429
         },
         "bursa": {
           "osm_bus_stops": 680,
@@ -3486,7 +3566,11 @@
           "osm_bicycle_parking": 7,
           "osm_bicycle_parking_per_100k": 0.2145,
           "osm_park_nodes": 11,
-          "osm_park_nodes_per_100k": 0.3371
+          "osm_park_nodes_per_100k": 0.3371,
+          "osm_health_nodes": 790,
+          "osm_health_nodes_per_100k": 24.2108,
+          "osm_culture_nodes": 29,
+          "osm_culture_nodes_per_100k": 0.8887
         },
         "canakkale": {
           "osm_bus_stops": 55,
@@ -3496,7 +3580,11 @@
           "osm_bicycle_parking": 2,
           "osm_bicycle_parking_per_100k": 0.3484,
           "osm_park_nodes": 3,
-          "osm_park_nodes_per_100k": 0.5227
+          "osm_park_nodes_per_100k": 0.5227,
+          "osm_health_nodes": 210,
+          "osm_health_nodes_per_100k": 36.5869,
+          "osm_culture_nodes": 18,
+          "osm_culture_nodes_per_100k": 3.136
         },
         "cankiri": {
           "osm_bus_stops": 13,
@@ -3506,7 +3594,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 1,
-          "osm_park_nodes_per_100k": 0.4986
+          "osm_park_nodes_per_100k": 0.4986,
+          "osm_health_nodes": 54,
+          "osm_health_nodes_per_100k": 26.9261,
+          "osm_culture_nodes": 1,
+          "osm_culture_nodes_per_100k": 0.4986
         },
         "corum": {
           "osm_bus_stops": 16,
@@ -3516,7 +3608,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 3,
-          "osm_park_nodes_per_100k": 0.5774
+          "osm_park_nodes_per_100k": 0.5774,
+          "osm_health_nodes": 118,
+          "osm_health_nodes_per_100k": 22.7102,
+          "osm_culture_nodes": 6,
+          "osm_culture_nodes_per_100k": 1.1548
         },
         "denizli": {
           "osm_bus_stops": 160,
@@ -3526,7 +3622,11 @@
           "osm_bicycle_parking": 4,
           "osm_bicycle_parking_per_100k": 0.377,
           "osm_park_nodes": 9,
-          "osm_park_nodes_per_100k": 0.8483
+          "osm_park_nodes_per_100k": 0.8483,
+          "osm_health_nodes": 349,
+          "osm_health_nodes_per_100k": 32.8943,
+          "osm_culture_nodes": 10,
+          "osm_culture_nodes_per_100k": 0.9425
         },
         "diyarbakir": {
           "osm_bus_stops": 83,
@@ -3536,17 +3636,25 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 2,
-          "osm_park_nodes_per_100k": 0.108
+          "osm_park_nodes_per_100k": 0.108,
+          "osm_health_nodes": 493,
+          "osm_health_nodes_per_100k": 26.6148,
+          "osm_culture_nodes": 8,
+          "osm_culture_nodes_per_100k": 0.4319
         },
         "duzce": {
-          "osm_bus_stops": 104,
-          "osm_bus_stops_per_100k": 25.0227,
+          "osm_bus_stops": 105,
+          "osm_bus_stops_per_100k": 25.2633,
           "osm_rail_stops": 0,
           "osm_rail_stops_per_100k": 0.0,
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 21,
-          "osm_park_nodes_per_100k": 5.0527
+          "osm_park_nodes_per_100k": 5.0527,
+          "osm_health_nodes": 146,
+          "osm_health_nodes_per_100k": 35.1281,
+          "osm_culture_nodes": 8,
+          "osm_culture_nodes_per_100k": 1.9248
         },
         "edirne": {
           "osm_bus_stops": 445,
@@ -3556,7 +3664,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 4,
-          "osm_park_nodes_per_100k": 0.9469
+          "osm_park_nodes_per_100k": 0.9469,
+          "osm_health_nodes": 179,
+          "osm_health_nodes_per_100k": 42.3731,
+          "osm_culture_nodes": 10,
+          "osm_culture_nodes_per_100k": 2.3672
         },
         "elazig": {
           "osm_bus_stops": 87,
@@ -3566,7 +3678,11 @@
           "osm_bicycle_parking": 1,
           "osm_bicycle_parking_per_100k": 0.1651,
           "osm_park_nodes": 0,
-          "osm_park_nodes_per_100k": 0.0
+          "osm_park_nodes_per_100k": 0.0,
+          "osm_health_nodes": 163,
+          "osm_health_nodes_per_100k": 26.912,
+          "osm_culture_nodes": 6,
+          "osm_culture_nodes_per_100k": 0.9906
         },
         "erzincan": {
           "osm_bus_stops": 2,
@@ -3576,7 +3692,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 3,
-          "osm_park_nodes_per_100k": 1.252
+          "osm_park_nodes_per_100k": 1.252,
+          "osm_health_nodes": 68,
+          "osm_health_nodes_per_100k": 28.3777,
+          "osm_culture_nodes": 2,
+          "osm_culture_nodes_per_100k": 0.8346
         },
         "erzurum": {
           "osm_bus_stops": 95,
@@ -3586,7 +3706,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 3,
-          "osm_park_nodes_per_100k": 0.4071
+          "osm_park_nodes_per_100k": 0.4071,
+          "osm_health_nodes": 185,
+          "osm_health_nodes_per_100k": 25.106,
+          "osm_culture_nodes": 6,
+          "osm_culture_nodes_per_100k": 0.8142
         },
         "eskisehir": {
           "osm_bus_stops": 128,
@@ -3596,7 +3720,11 @@
           "osm_bicycle_parking": 9,
           "osm_bicycle_parking_per_100k": 0.9699,
           "osm_park_nodes": 5,
-          "osm_park_nodes_per_100k": 0.5388
+          "osm_park_nodes_per_100k": 0.5388,
+          "osm_health_nodes": 315,
+          "osm_health_nodes_per_100k": 33.9456,
+          "osm_culture_nodes": 20,
+          "osm_culture_nodes_per_100k": 2.1553
         },
         "gaziantep": {
           "osm_bus_stops": 20,
@@ -3606,7 +3734,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 6,
-          "osm_park_nodes_per_100k": 0.27
+          "osm_park_nodes_per_100k": 0.27,
+          "osm_health_nodes": 777,
+          "osm_health_nodes_per_100k": 34.962,
+          "osm_culture_nodes": 16,
+          "osm_culture_nodes_per_100k": 0.7199
         },
         "giresun": {
           "osm_bus_stops": 109,
@@ -3616,7 +3748,11 @@
           "osm_bicycle_parking": 1,
           "osm_bicycle_parking_per_100k": 0.2197,
           "osm_park_nodes": 1,
-          "osm_park_nodes_per_100k": 0.2197
+          "osm_park_nodes_per_100k": 0.2197,
+          "osm_health_nodes": 162,
+          "osm_health_nodes_per_100k": 35.5986,
+          "osm_culture_nodes": 0,
+          "osm_culture_nodes_per_100k": 0.0
         },
         "gumushane": {
           "osm_bus_stops": 1,
@@ -3626,7 +3762,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 0,
-          "osm_park_nodes_per_100k": 0.0
+          "osm_park_nodes_per_100k": 0.0,
+          "osm_health_nodes": 29,
+          "osm_health_nodes_per_100k": 20.8923,
+          "osm_culture_nodes": 1,
+          "osm_culture_nodes_per_100k": 0.7204
         },
         "hakkari": {
           "osm_bus_stops": 8,
@@ -3636,7 +3776,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 0,
-          "osm_park_nodes_per_100k": 0.0
+          "osm_park_nodes_per_100k": 0.0,
+          "osm_health_nodes": 38,
+          "osm_health_nodes_per_100k": 13.5869,
+          "osm_culture_nodes": 1,
+          "osm_culture_nodes_per_100k": 0.3576
         },
         "hatay": {
           "osm_bus_stops": 35,
@@ -3646,7 +3790,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 10,
-          "osm_park_nodes_per_100k": 0.6339
+          "osm_park_nodes_per_100k": 0.6339,
+          "osm_health_nodes": 601,
+          "osm_health_nodes_per_100k": 38.0975,
+          "osm_culture_nodes": 6,
+          "osm_culture_nodes_per_100k": 0.3803
         },
         "igdir": {
           "osm_bus_stops": 3,
@@ -3656,7 +3804,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 0,
-          "osm_park_nodes_per_100k": 0.0
+          "osm_park_nodes_per_100k": 0.0,
+          "osm_health_nodes": 54,
+          "osm_health_nodes_per_100k": 26.3323,
+          "osm_culture_nodes": 1,
+          "osm_culture_nodes_per_100k": 0.4876
         },
         "isparta": {
           "osm_bus_stops": 269,
@@ -3666,17 +3818,25 @@
           "osm_bicycle_parking": 1,
           "osm_bicycle_parking_per_100k": 0.2246,
           "osm_park_nodes": 1,
-          "osm_park_nodes_per_100k": 0.2246
+          "osm_park_nodes_per_100k": 0.2246,
+          "osm_health_nodes": 182,
+          "osm_health_nodes_per_100k": 40.871,
+          "osm_culture_nodes": 5,
+          "osm_culture_nodes_per_100k": 1.1228
         },
         "istanbul": {
           "osm_bus_stops": 14859,
           "osm_bus_stops_per_100k": 94.3186,
-          "osm_rail_stops": 397,
-          "osm_rail_stops_per_100k": 2.52,
+          "osm_rail_stops": 393,
+          "osm_rail_stops_per_100k": 2.4946,
           "osm_bicycle_parking": 144,
           "osm_bicycle_parking_per_100k": 0.9141,
           "osm_park_nodes": 145,
-          "osm_park_nodes_per_100k": 0.9204
+          "osm_park_nodes_per_100k": 0.9204,
+          "osm_health_nodes": 5695,
+          "osm_health_nodes_per_100k": 36.1494,
+          "osm_culture_nodes": 445,
+          "osm_culture_nodes_per_100k": 2.8247
         },
         "izmir": {
           "osm_bus_stops": 3718,
@@ -3686,7 +3846,11 @@
           "osm_bicycle_parking": 32,
           "osm_bicycle_parking_per_100k": 0.7105,
           "osm_park_nodes": 30,
-          "osm_park_nodes_per_100k": 0.666
+          "osm_park_nodes_per_100k": 0.666,
+          "osm_health_nodes": 1512,
+          "osm_health_nodes_per_100k": 33.5688,
+          "osm_culture_nodes": 86,
+          "osm_culture_nodes_per_100k": 1.9093
         },
         "kahramanmaras": {
           "osm_bus_stops": 70,
@@ -3696,7 +3860,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 2,
-          "osm_park_nodes_per_100k": 0.1745
+          "osm_park_nodes_per_100k": 0.1745,
+          "osm_health_nodes": 309,
+          "osm_health_nodes_per_100k": 26.9568,
+          "osm_culture_nodes": 5,
+          "osm_culture_nodes_per_100k": 0.4362
         },
         "karabuk": {
           "osm_bus_stops": 25,
@@ -3706,7 +3874,11 @@
           "osm_bicycle_parking": 1,
           "osm_bicycle_parking_per_100k": 0.4006,
           "osm_park_nodes": 1,
-          "osm_park_nodes_per_100k": 0.4006
+          "osm_park_nodes_per_100k": 0.4006,
+          "osm_health_nodes": 47,
+          "osm_health_nodes_per_100k": 18.8291,
+          "osm_culture_nodes": 8,
+          "osm_culture_nodes_per_100k": 3.2049
         },
         "karaman": {
           "osm_bus_stops": 5,
@@ -3716,7 +3888,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 0,
-          "osm_park_nodes_per_100k": 0.0
+          "osm_park_nodes_per_100k": 0.0,
+          "osm_health_nodes": 96,
+          "osm_health_nodes_per_100k": 36.5916,
+          "osm_culture_nodes": 2,
+          "osm_culture_nodes_per_100k": 0.7623
         },
         "kars": {
           "osm_bus_stops": 4,
@@ -3726,7 +3902,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 1,
-          "osm_park_nodes_per_100k": 0.3718
+          "osm_park_nodes_per_100k": 0.3718,
+          "osm_health_nodes": 25,
+          "osm_health_nodes_per_100k": 9.294,
+          "osm_culture_nodes": 2,
+          "osm_culture_nodes_per_100k": 0.7435
         },
         "kastamonu": {
           "osm_bus_stops": 99,
@@ -3736,7 +3916,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 3,
-          "osm_park_nodes_per_100k": 0.7896
+          "osm_park_nodes_per_100k": 0.7896,
+          "osm_health_nodes": 90,
+          "osm_health_nodes_per_100k": 23.6883,
+          "osm_culture_nodes": 7,
+          "osm_culture_nodes_per_100k": 1.8424
         },
         "kayseri": {
           "osm_bus_stops": 2825,
@@ -3746,7 +3930,11 @@
           "osm_bicycle_parking": 3,
           "osm_bicycle_parking_per_100k": 0.2056,
           "osm_park_nodes": 11,
-          "osm_park_nodes_per_100k": 0.7539
+          "osm_park_nodes_per_100k": 0.7539,
+          "osm_health_nodes": 441,
+          "osm_health_nodes_per_100k": 30.2264,
+          "osm_culture_nodes": 15,
+          "osm_culture_nodes_per_100k": 1.0281
         },
         "kilis": {
           "osm_bus_stops": 0,
@@ -3756,7 +3944,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 1,
-          "osm_park_nodes_per_100k": 0.6355
+          "osm_park_nodes_per_100k": 0.6355,
+          "osm_health_nodes": 60,
+          "osm_health_nodes_per_100k": 38.1284,
+          "osm_culture_nodes": 0,
+          "osm_culture_nodes_per_100k": 0.0
         },
         "kirikkale": {
           "osm_bus_stops": 5,
@@ -3766,7 +3958,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 3,
-          "osm_park_nodes_per_100k": 1.0607
+          "osm_park_nodes_per_100k": 1.0607,
+          "osm_health_nodes": 92,
+          "osm_health_nodes_per_100k": 32.5284,
+          "osm_culture_nodes": 2,
+          "osm_culture_nodes_per_100k": 0.7071
         },
         "kirklareli": {
           "osm_bus_stops": 187,
@@ -3776,7 +3972,11 @@
           "osm_bicycle_parking": 16,
           "osm_bicycle_parking_per_100k": 4.215,
           "osm_park_nodes": 7,
-          "osm_park_nodes_per_100k": 1.8441
+          "osm_park_nodes_per_100k": 1.8441,
+          "osm_health_nodes": 170,
+          "osm_health_nodes_per_100k": 44.7846,
+          "osm_culture_nodes": 6,
+          "osm_culture_nodes_per_100k": 1.5806
         },
         "kirsehir": {
           "osm_bus_stops": 1,
@@ -3786,17 +3986,25 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 8,
-          "osm_park_nodes_per_100k": 3.2952
+          "osm_park_nodes_per_100k": 3.2952,
+          "osm_health_nodes": 75,
+          "osm_health_nodes_per_100k": 30.8925,
+          "osm_culture_nodes": 2,
+          "osm_culture_nodes_per_100k": 0.8238
         },
         "kocaeli": {
-          "osm_bus_stops": 2404,
-          "osm_bus_stops_per_100k": 111.236,
+          "osm_bus_stops": 2409,
+          "osm_bus_stops_per_100k": 111.4673,
           "osm_rail_stops": 75,
           "osm_rail_stops_per_100k": 3.4703,
           "osm_bicycle_parking": 4,
           "osm_bicycle_parking_per_100k": 0.1851,
-          "osm_park_nodes": 14,
-          "osm_park_nodes_per_100k": 0.6478
+          "osm_park_nodes": 15,
+          "osm_park_nodes_per_100k": 0.6941,
+          "osm_health_nodes": 427,
+          "osm_health_nodes_per_100k": 19.7578,
+          "osm_culture_nodes": 127,
+          "osm_culture_nodes_per_100k": 5.8764
         },
         "konya": {
           "osm_bus_stops": 876,
@@ -3806,7 +4014,11 @@
           "osm_bicycle_parking": 46,
           "osm_bicycle_parking_per_100k": 1.963,
           "osm_park_nodes": 13,
-          "osm_park_nodes_per_100k": 0.5547
+          "osm_park_nodes_per_100k": 0.5547,
+          "osm_health_nodes": 762,
+          "osm_health_nodes_per_100k": 32.5167,
+          "osm_culture_nodes": 14,
+          "osm_culture_nodes_per_100k": 0.5974
         },
         "kutahya": {
           "osm_bus_stops": 35,
@@ -3816,7 +4028,11 @@
           "osm_bicycle_parking": 1,
           "osm_bicycle_parking_per_100k": 0.1753,
           "osm_park_nodes": 3,
-          "osm_park_nodes_per_100k": 0.5259
+          "osm_park_nodes_per_100k": 0.5259,
+          "osm_health_nodes": 186,
+          "osm_health_nodes_per_100k": 32.6042,
+          "osm_culture_nodes": 6,
+          "osm_culture_nodes_per_100k": 1.0517
         },
         "malatya": {
           "osm_bus_stops": 175,
@@ -3826,7 +4042,11 @@
           "osm_bicycle_parking": 2,
           "osm_bicycle_parking_per_100k": 0.2646,
           "osm_park_nodes": 3,
-          "osm_park_nodes_per_100k": 0.3969
+          "osm_park_nodes_per_100k": 0.3969,
+          "osm_health_nodes": 285,
+          "osm_health_nodes_per_100k": 37.7057,
+          "osm_culture_nodes": 6,
+          "osm_culture_nodes_per_100k": 0.7938
         },
         "manisa": {
           "osm_bus_stops": 748,
@@ -3836,7 +4056,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 6,
-          "osm_park_nodes_per_100k": 0.406
+          "osm_park_nodes_per_100k": 0.406,
+          "osm_health_nodes": 478,
+          "osm_health_nodes_per_100k": 32.3463,
+          "osm_culture_nodes": 7,
+          "osm_culture_nodes_per_100k": 0.4737
         },
         "mardin": {
           "osm_bus_stops": 22,
@@ -3846,7 +4070,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 3,
-          "osm_park_nodes_per_100k": 0.332
+          "osm_park_nodes_per_100k": 0.332,
+          "osm_health_nodes": 247,
+          "osm_health_nodes_per_100k": 27.3358,
+          "osm_culture_nodes": 9,
+          "osm_culture_nodes_per_100k": 0.996
         },
         "mersin": {
           "osm_bus_stops": 397,
@@ -3856,7 +4084,11 @@
           "osm_bicycle_parking": 58,
           "osm_bicycle_parking_per_100k": 2.9646,
           "osm_park_nodes": 23,
-          "osm_park_nodes_per_100k": 1.1756
+          "osm_park_nodes_per_100k": 1.1756,
+          "osm_health_nodes": 676,
+          "osm_health_nodes_per_100k": 34.5528,
+          "osm_culture_nodes": 17,
+          "osm_culture_nodes_per_100k": 0.8689
         },
         "mugla": {
           "osm_bus_stops": 867,
@@ -3866,7 +4098,11 @@
           "osm_bicycle_parking": 5,
           "osm_bicycle_parking_per_100k": 0.4547,
           "osm_park_nodes": 13,
-          "osm_park_nodes_per_100k": 1.1823
+          "osm_park_nodes_per_100k": 1.1823,
+          "osm_health_nodes": 386,
+          "osm_health_nodes_per_100k": 35.1054,
+          "osm_culture_nodes": 30,
+          "osm_culture_nodes_per_100k": 2.7284
         },
         "mus": {
           "osm_bus_stops": 14,
@@ -3876,7 +4112,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 1,
-          "osm_park_nodes_per_100k": 0.257
+          "osm_park_nodes_per_100k": 0.257,
+          "osm_health_nodes": 66,
+          "osm_health_nodes_per_100k": 16.961,
+          "osm_culture_nodes": 1,
+          "osm_culture_nodes_per_100k": 0.257
         },
         "nevsehir": {
           "osm_bus_stops": 105,
@@ -3886,7 +4126,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 1,
-          "osm_park_nodes_per_100k": 0.3124
+          "osm_park_nodes_per_100k": 0.3124,
+          "osm_health_nodes": 90,
+          "osm_health_nodes_per_100k": 28.1118,
+          "osm_culture_nodes": 16,
+          "osm_culture_nodes_per_100k": 4.9977
         },
         "nigde": {
           "osm_bus_stops": 0,
@@ -3896,7 +4140,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 1,
-          "osm_park_nodes_per_100k": 0.267
+          "osm_park_nodes_per_100k": 0.267,
+          "osm_health_nodes": 85,
+          "osm_health_nodes_per_100k": 22.6974,
+          "osm_culture_nodes": 4,
+          "osm_culture_nodes_per_100k": 1.0681
         },
         "ordu": {
           "osm_bus_stops": 37,
@@ -3906,7 +4154,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 9,
-          "osm_park_nodes_per_100k": 1.1717
+          "osm_park_nodes_per_100k": 1.1717,
+          "osm_health_nodes": 236,
+          "osm_health_nodes_per_100k": 30.7257,
+          "osm_culture_nodes": 7,
+          "osm_culture_nodes_per_100k": 0.9114
         },
         "osmaniye": {
           "osm_bus_stops": 1,
@@ -3916,7 +4168,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 1,
-          "osm_park_nodes_per_100k": 0.1773
+          "osm_park_nodes_per_100k": 0.1773,
+          "osm_health_nodes": 228,
+          "osm_health_nodes_per_100k": 40.4167,
+          "osm_culture_nodes": 3,
+          "osm_culture_nodes_per_100k": 0.5318
         },
         "rize": {
           "osm_bus_stops": 153,
@@ -3926,17 +4182,25 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 0,
-          "osm_park_nodes_per_100k": 0.0
+          "osm_park_nodes_per_100k": 0.0,
+          "osm_health_nodes": 93,
+          "osm_health_nodes_per_100k": 26.8052,
+          "osm_culture_nodes": 1,
+          "osm_culture_nodes_per_100k": 0.2882
         },
         "sakarya": {
-          "osm_bus_stops": 138,
-          "osm_bus_stops_per_100k": 12.2809,
+          "osm_bus_stops": 143,
+          "osm_bus_stops_per_100k": 12.7259,
           "osm_rail_stops": 16,
           "osm_rail_stops_per_100k": 1.4239,
           "osm_bicycle_parking": 26,
           "osm_bicycle_parking_per_100k": 2.3138,
           "osm_park_nodes": 3,
-          "osm_park_nodes_per_100k": 0.267
+          "osm_park_nodes_per_100k": 0.267,
+          "osm_health_nodes": 350,
+          "osm_health_nodes_per_100k": 31.1473,
+          "osm_culture_nodes": 6,
+          "osm_culture_nodes_per_100k": 0.534
         },
         "samsun": {
           "osm_bus_stops": 113,
@@ -3946,7 +4210,11 @@
           "osm_bicycle_parking": 11,
           "osm_bicycle_parking_per_100k": 0.79,
           "osm_park_nodes": 8,
-          "osm_park_nodes_per_100k": 0.5745
+          "osm_park_nodes_per_100k": 0.5745,
+          "osm_health_nodes": 424,
+          "osm_health_nodes_per_100k": 30.451,
+          "osm_culture_nodes": 10,
+          "osm_culture_nodes_per_100k": 0.7182
         },
         "siirt": {
           "osm_bus_stops": 2,
@@ -3956,7 +4224,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 0,
-          "osm_park_nodes_per_100k": 0.0
+          "osm_park_nodes_per_100k": 0.0,
+          "osm_health_nodes": 76,
+          "osm_health_nodes_per_100k": 22.8662,
+          "osm_culture_nodes": 0,
+          "osm_culture_nodes_per_100k": 0.0
         },
         "sinop": {
           "osm_bus_stops": 15,
@@ -3966,7 +4238,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 6,
-          "osm_park_nodes_per_100k": 2.6567
+          "osm_park_nodes_per_100k": 2.6567,
+          "osm_health_nodes": 68,
+          "osm_health_nodes_per_100k": 30.1087,
+          "osm_culture_nodes": 5,
+          "osm_culture_nodes_per_100k": 2.2139
         },
         "sivas": {
           "osm_bus_stops": 719,
@@ -3976,7 +4252,11 @@
           "osm_bicycle_parking": 1,
           "osm_bicycle_parking_per_100k": 0.1584,
           "osm_park_nodes": 2,
-          "osm_park_nodes_per_100k": 0.3168
+          "osm_park_nodes_per_100k": 0.3168,
+          "osm_health_nodes": 191,
+          "osm_health_nodes_per_100k": 30.2502,
+          "osm_culture_nodes": 4,
+          "osm_culture_nodes_per_100k": 0.6335
         },
         "tekirdag": {
           "osm_bus_stops": 682,
@@ -3986,7 +4266,11 @@
           "osm_bicycle_parking": 22,
           "osm_bicycle_parking_per_100k": 1.8205,
           "osm_park_nodes": 10,
-          "osm_park_nodes_per_100k": 0.8275
+          "osm_park_nodes_per_100k": 0.8275,
+          "osm_health_nodes": 407,
+          "osm_health_nodes_per_100k": 33.6798,
+          "osm_culture_nodes": 23,
+          "osm_culture_nodes_per_100k": 1.9033
         },
         "tokat": {
           "osm_bus_stops": 27,
@@ -3996,7 +4280,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 6,
-          "osm_park_nodes_per_100k": 0.977
+          "osm_park_nodes_per_100k": 0.977,
+          "osm_health_nodes": 165,
+          "osm_health_nodes_per_100k": 26.8668,
+          "osm_culture_nodes": 1,
+          "osm_culture_nodes_per_100k": 0.1628
         },
         "trabzon": {
           "osm_bus_stops": 173,
@@ -4006,7 +4294,11 @@
           "osm_bicycle_parking": 4,
           "osm_bicycle_parking_per_100k": 0.4858,
           "osm_park_nodes": 7,
-          "osm_park_nodes_per_100k": 0.8502
+          "osm_park_nodes_per_100k": 0.8502,
+          "osm_health_nodes": 284,
+          "osm_health_nodes_per_100k": 34.4944,
+          "osm_culture_nodes": 8,
+          "osm_culture_nodes_per_100k": 0.9717
         },
         "tunceli": {
           "osm_bus_stops": 4,
@@ -4016,7 +4308,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 0,
-          "osm_park_nodes_per_100k": 0.0
+          "osm_park_nodes_per_100k": 0.0,
+          "osm_health_nodes": 18,
+          "osm_health_nodes_per_100k": 21.1558,
+          "osm_culture_nodes": 0,
+          "osm_culture_nodes_per_100k": 0.0
         },
         "usak": {
           "osm_bus_stops": 85,
@@ -4026,7 +4322,11 @@
           "osm_bicycle_parking": 1,
           "osm_bicycle_parking_per_100k": 0.2671,
           "osm_park_nodes": 1,
-          "osm_park_nodes_per_100k": 0.2671
+          "osm_park_nodes_per_100k": 0.2671,
+          "osm_health_nodes": 133,
+          "osm_health_nodes_per_100k": 35.523,
+          "osm_culture_nodes": 2,
+          "osm_culture_nodes_per_100k": 0.5342
         },
         "van": {
           "osm_bus_stops": 50,
@@ -4036,7 +4336,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 8,
-          "osm_park_nodes_per_100k": 0.7194
+          "osm_park_nodes_per_100k": 0.7194,
+          "osm_health_nodes": 229,
+          "osm_health_nodes_per_100k": 20.5933,
+          "osm_culture_nodes": 3,
+          "osm_culture_nodes_per_100k": 0.2698
         },
         "yalova": {
           "osm_bus_stops": 340,
@@ -4046,7 +4350,11 @@
           "osm_bicycle_parking": 1,
           "osm_bicycle_parking_per_100k": 0.3209,
           "osm_park_nodes": 3,
-          "osm_park_nodes_per_100k": 0.9627
+          "osm_park_nodes_per_100k": 0.9627,
+          "osm_health_nodes": 70,
+          "osm_health_nodes_per_100k": 22.4622,
+          "osm_culture_nodes": 2,
+          "osm_culture_nodes_per_100k": 0.6418
         },
         "yozgat": {
           "osm_bus_stops": 40,
@@ -4056,7 +4364,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 1,
-          "osm_park_nodes_per_100k": 0.242
+          "osm_park_nodes_per_100k": 0.242,
+          "osm_health_nodes": 102,
+          "osm_health_nodes_per_100k": 24.6849,
+          "osm_culture_nodes": 1,
+          "osm_culture_nodes_per_100k": 0.242
         },
         "zonguldak": {
           "osm_bus_stops": 179,
@@ -4066,7 +4378,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 4,
-          "osm_park_nodes_per_100k": 0.6835
+          "osm_park_nodes_per_100k": 0.6835,
+          "osm_health_nodes": 174,
+          "osm_health_nodes_per_100k": 29.7333,
+          "osm_culture_nodes": 7,
+          "osm_culture_nodes_per_100k": 1.1962
         },
         "sirnak": {
           "osm_bus_stops": 1,
@@ -4076,7 +4392,11 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 2,
-          "osm_park_nodes_per_100k": 0.3486
+          "osm_park_nodes_per_100k": 0.3486,
+          "osm_health_nodes": 111,
+          "osm_health_nodes_per_100k": 19.3492,
+          "osm_culture_nodes": 0,
+          "osm_culture_nodes_per_100k": 0.0
         },
         "sanliurfa": {
           "osm_bus_stops": 37,
@@ -4086,29 +4406,37 @@
           "osm_bicycle_parking": 0,
           "osm_bicycle_parking_per_100k": 0.0,
           "osm_park_nodes": 2,
-          "osm_park_nodes_per_100k": 0.0883
+          "osm_park_nodes_per_100k": 0.0883,
+          "osm_health_nodes": 685,
+          "osm_health_nodes_per_100k": 30.2321,
+          "osm_culture_nodes": 10,
+          "osm_culture_nodes_per_100k": 0.4413
         },
         "tr": {
-          "osm_bus_stops": 46271,
-          "osm_bus_stops_per_100k": 53.7459,
-          "osm_rail_stops": 2364,
-          "osm_rail_stops_per_100k": 2.7459,
+          "osm_bus_stops": 46285,
+          "osm_bus_stops_per_100k": 53.7621,
+          "osm_rail_stops": 2360,
+          "osm_rail_stops_per_100k": 2.7412,
           "osm_bicycle_parking": 512,
           "osm_bicycle_parking_per_100k": 0.5947,
-          "osm_park_nodes": 606,
-          "osm_park_nodes_per_100k": 0.7039
+          "osm_park_nodes": 607,
+          "osm_park_nodes_per_100k": 0.7051,
+          "osm_health_nodes": 27658,
+          "osm_health_nodes_per_100k": 32.126,
+          "osm_culture_nodes": 1327,
+          "osm_culture_nodes_per_100k": 1.5414
         }
       },
       "ok": true,
-      "checked_at": "2026-12-28T17:44:49.699354+00:00",
-      "period": "2026-12-27",
-      "fetched_at": "2026-12-28T17:44:49.699354+00:00"
+      "checked_at": "2026-12-30T20:43:37.931779+00:00",
+      "period": "2026-12-29",
+      "fetched_at": "2026-12-30T20:43:37.931779+00:00"
     }
   },
   "latest": {
     "adana": {
       "european_aqi": {
-        "value": 40,
+        "value": 40.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4133,7 +4461,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 76,
+        "value": 76.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4148,7 +4476,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 66,
+        "value": 66.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4156,11 +4484,16 @@
         "value": 7.1,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 43860.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "adiyaman": {
       "european_aqi": {
-        "value": 31,
+        "value": 31.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4185,7 +4518,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 60,
+        "value": 60.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4200,7 +4533,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 328,
+        "value": 328.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4208,11 +4541,16 @@
         "value": 4.7,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 36460.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "afyonkarahisar": {
       "european_aqi": {
-        "value": 42,
+        "value": 42.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4237,7 +4575,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 84,
+        "value": 84.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4252,7 +4590,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 124,
+        "value": 124.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4260,11 +4598,16 @@
         "value": 2.6,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 42320.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "agri": {
       "european_aqi": {
-        "value": 38,
+        "value": 38.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4289,7 +4632,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 98,
+        "value": 98.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4304,7 +4647,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 312,
+        "value": 312.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4312,11 +4655,16 @@
         "value": 4.3,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 4020.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "aksaray": {
       "european_aqi": {
-        "value": 35,
+        "value": 35.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4341,7 +4689,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 94,
+        "value": 94.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4356,7 +4704,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 79,
+        "value": 79.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4364,11 +4712,16 @@
         "value": 3.7,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 35160.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "amasya": {
       "european_aqi": {
-        "value": 41,
+        "value": 41.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4393,7 +4746,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 80,
+        "value": 80.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4408,7 +4761,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 90,
+        "value": 90.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4416,11 +4769,16 @@
         "value": 4.7,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 18100.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "ankara": {
       "european_aqi": {
-        "value": 88,
+        "value": 88.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4445,7 +4803,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 86,
+        "value": 86.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4460,7 +4818,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 153,
+        "value": 153.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4468,11 +4826,16 @@
         "value": 4.8,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 34300.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "antalya": {
       "european_aqi": {
-        "value": 44,
+        "value": 44.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4497,7 +4860,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 37,
+        "value": 37.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4512,7 +4875,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 358,
+        "value": 358.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4520,11 +4883,16 @@
         "value": 12.6,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 46020.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "ardahan": {
       "european_aqi": {
-        "value": 23,
+        "value": 23.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4549,7 +4917,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 95,
+        "value": 95.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4564,7 +4932,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 169,
+        "value": 169.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4572,11 +4940,16 @@
         "value": 3.7,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 18340.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "artvin": {
       "european_aqi": {
-        "value": 27,
+        "value": 27.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4601,7 +4974,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 92,
+        "value": 92.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4616,7 +4989,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 321,
+        "value": 321.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4624,11 +4997,16 @@
         "value": 4.6,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 8860.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "aydin": {
       "european_aqi": {
-        "value": 45,
+        "value": 45.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4653,7 +5031,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 61,
+        "value": 61.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4668,7 +5046,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 352,
+        "value": 352.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4676,11 +5054,16 @@
         "value": 5.4,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 46080.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "balikesir": {
       "european_aqi": {
-        "value": 61,
+        "value": 61.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4705,7 +5088,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 97,
+        "value": 97.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4720,7 +5103,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 360,
+        "value": 360.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4728,11 +5111,16 @@
         "value": 1.4,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 37880.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "bartin": {
       "european_aqi": {
-        "value": 74,
+        "value": 74.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4757,7 +5145,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 96,
+        "value": 96.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4772,7 +5160,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 56,
+        "value": 56.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4780,11 +5168,16 @@
         "value": 3.9,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 3220.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "batman": {
       "european_aqi": {
-        "value": 34,
+        "value": 34.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4809,7 +5202,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 90,
+        "value": 90.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4824,7 +5217,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 331,
+        "value": 331.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4832,11 +5225,16 @@
         "value": 4.5,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 3440.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "bayburt": {
       "european_aqi": {
-        "value": 17,
+        "value": 17.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4861,7 +5259,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 86,
+        "value": 86.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4876,7 +5274,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 245,
+        "value": 245.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4884,11 +5282,16 @@
         "value": 5.2,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 15300.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "bilecik": {
       "european_aqi": {
-        "value": 43,
+        "value": 43.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4913,7 +5316,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 81,
+        "value": 81.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4928,7 +5331,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 233,
+        "value": 233.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4936,11 +5339,16 @@
         "value": 7.7,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 30500.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "bingol": {
       "european_aqi": {
-        "value": 18,
+        "value": 18.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4965,7 +5373,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 73,
+        "value": 73.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4980,7 +5388,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 315,
+        "value": 315.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -4988,11 +5396,16 @@
         "value": 8.1,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 32600.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "bitlis": {
       "european_aqi": {
-        "value": 34,
+        "value": 34.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5017,7 +5430,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 91,
+        "value": 91.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5032,7 +5445,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 360,
+        "value": 360.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5040,11 +5453,16 @@
         "value": 6.1,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 3100.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "bolu": {
       "european_aqi": {
-        "value": 42,
+        "value": 42.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5069,7 +5487,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 91,
+        "value": 91.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5084,7 +5502,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 270,
+        "value": 270.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5092,11 +5510,16 @@
         "value": 3.6,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 45500.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "burdur": {
       "european_aqi": {
-        "value": 34,
+        "value": 34.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5121,7 +5544,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 68,
+        "value": 68.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5136,7 +5559,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 144,
+        "value": 144.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5144,11 +5567,16 @@
         "value": 6.2,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 50000.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "bursa": {
       "european_aqi": {
-        "value": 47,
+        "value": 47.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5173,7 +5601,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 70,
+        "value": 70.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5188,7 +5616,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 130,
+        "value": 130.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5196,11 +5624,16 @@
         "value": 5.6,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 4240.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "canakkale": {
       "european_aqi": {
-        "value": 54,
+        "value": 54.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5225,7 +5658,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 95,
+        "value": 95.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5240,7 +5673,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 150,
+        "value": 150.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5248,11 +5681,16 @@
         "value": 2.9,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 40720.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "cankiri": {
       "european_aqi": {
-        "value": 39,
+        "value": 39.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5277,7 +5715,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 95,
+        "value": 95.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5292,7 +5730,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 308,
+        "value": 308.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5300,11 +5738,16 @@
         "value": 4.1,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 37980.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "corum": {
       "european_aqi": {
-        "value": 44,
+        "value": 44.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5329,7 +5772,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 82,
+        "value": 82.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5344,7 +5787,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 61,
+        "value": 61.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5352,11 +5795,16 @@
         "value": 4.5,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 41540.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "denizli": {
       "european_aqi": {
-        "value": 50,
+        "value": 50.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5381,7 +5829,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 81,
+        "value": 81.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5396,7 +5844,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 186,
+        "value": 186.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5404,11 +5852,16 @@
         "value": 7.2,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 49340.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "diyarbakir": {
       "european_aqi": {
-        "value": 27,
+        "value": 27.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5433,7 +5886,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 82,
+        "value": 82.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5448,7 +5901,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 296,
+        "value": 296.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5456,11 +5909,16 @@
         "value": 9.2,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 10440.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "duzce": {
       "european_aqi": {
-        "value": 85,
+        "value": 85.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5485,7 +5943,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 99,
+        "value": 99.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5500,7 +5958,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 82,
+        "value": 82.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5508,11 +5966,16 @@
         "value": 5.1,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 36060.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "edirne": {
       "european_aqi": {
-        "value": 41,
+        "value": 41.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5537,7 +6000,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 90,
+        "value": 90.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5552,7 +6015,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 81,
+        "value": 81.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5560,11 +6023,16 @@
         "value": 4.4,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 24720.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "elazig": {
       "european_aqi": {
-        "value": 39,
+        "value": 39.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5589,7 +6057,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 72,
+        "value": 72.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5604,7 +6072,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 317,
+        "value": 317.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5612,11 +6080,16 @@
         "value": 12.7,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 2400.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "erzincan": {
       "european_aqi": {
-        "value": 30,
+        "value": 30.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5641,7 +6114,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 79,
+        "value": 79.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5656,7 +6129,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 278,
+        "value": 278.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5664,11 +6137,16 @@
         "value": 8.0,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 13260.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "erzurum": {
       "european_aqi": {
-        "value": 31,
+        "value": 31.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5693,7 +6171,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 97,
+        "value": 97.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5708,7 +6186,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 191,
+        "value": 191.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5716,11 +6194,16 @@
         "value": 1.8,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 1260.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "eskisehir": {
       "european_aqi": {
-        "value": 52,
+        "value": 52.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5745,7 +6228,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 89,
+        "value": 89.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5760,7 +6243,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 63,
+        "value": 63.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5768,11 +6251,16 @@
         "value": 1.6,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 35060.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "gaziantep": {
       "european_aqi": {
-        "value": 31,
+        "value": 31.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5797,7 +6285,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 58,
+        "value": 58.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5812,7 +6300,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 311,
+        "value": 311.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5820,11 +6308,16 @@
         "value": 10.5,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 38520.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "giresun": {
       "european_aqi": {
-        "value": 31,
+        "value": 31.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5849,7 +6342,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 87,
+        "value": 87.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5864,7 +6357,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 219,
+        "value": 219.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5872,11 +6365,16 @@
         "value": 2.3,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 7860.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "gumushane": {
       "european_aqi": {
-        "value": 18,
+        "value": 18.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5901,7 +6399,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 93,
+        "value": 93.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5916,7 +6414,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 294,
+        "value": 294.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5924,11 +6422,16 @@
         "value": 7.1,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 11840.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "hakkari": {
       "european_aqi": {
-        "value": 23,
+        "value": 23.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5953,7 +6456,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 98,
+        "value": 98.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5968,7 +6471,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 25,
+        "value": 25.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -5976,11 +6479,16 @@
         "value": 6.0,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 2100.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "hatay": {
       "european_aqi": {
-        "value": 43,
+        "value": 43.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6005,7 +6513,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 68,
+        "value": 68.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6020,7 +6528,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 233,
+        "value": 233.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6028,11 +6536,16 @@
         "value": 5.4,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 29740.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "igdir": {
       "european_aqi": {
-        "value": 44,
+        "value": 44.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6057,7 +6570,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 91,
+        "value": 91.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6072,7 +6585,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 175,
+        "value": 175.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6080,11 +6593,16 @@
         "value": 4.0,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 4580.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "isparta": {
       "european_aqi": {
-        "value": 49,
+        "value": 49.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6109,7 +6627,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 74,
+        "value": 74.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6124,7 +6642,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 236,
+        "value": 236.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6132,11 +6650,16 @@
         "value": 5.2,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 48060.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "istanbul": {
       "european_aqi": {
-        "value": 82,
+        "value": 82.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6161,7 +6684,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 93,
+        "value": 93.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6181,14 +6704,19 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 120,
+        "value": 120.0,
         "unit": "°",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 10220.0,
+        "unit": "m",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "izmir": {
       "european_aqi": {
-        "value": 58,
+        "value": 58.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6213,7 +6741,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 82,
+        "value": 82.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6233,14 +6761,19 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 90,
+        "value": 90.0,
         "unit": "°",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 42500.0,
+        "unit": "m",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "kahramanmaras": {
       "european_aqi": {
-        "value": 38,
+        "value": 38.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6265,7 +6798,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 71,
+        "value": 71.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6280,7 +6813,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 250,
+        "value": 250.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6288,11 +6821,16 @@
         "value": 4.2,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 39340.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "karabuk": {
       "european_aqi": {
-        "value": 68,
+        "value": 68.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6317,7 +6855,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 97,
+        "value": 97.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6332,7 +6870,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 104,
+        "value": 104.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6340,11 +6878,16 @@
         "value": 3.0,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 280.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "karaman": {
       "european_aqi": {
-        "value": 38,
+        "value": 38.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6369,7 +6912,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 83,
+        "value": 83.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6384,7 +6927,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 293,
+        "value": 293.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6392,11 +6935,16 @@
         "value": 2.7,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 46320.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "kars": {
       "european_aqi": {
-        "value": 17,
+        "value": 17.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6421,7 +6969,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 86,
+        "value": 86.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6436,7 +6984,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 360,
+        "value": 360.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6444,11 +6992,16 @@
         "value": 8.3,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 10180.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "kastamonu": {
       "european_aqi": {
-        "value": 51,
+        "value": 51.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6473,7 +7026,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 92,
+        "value": 92.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6488,7 +7041,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 198,
+        "value": 198.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6496,11 +7049,16 @@
         "value": 6.8,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 48040.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "kayseri": {
       "european_aqi": {
-        "value": 43,
+        "value": 43.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6525,7 +7083,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 73,
+        "value": 73.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6540,7 +7098,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 214,
+        "value": 214.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6548,11 +7106,16 @@
         "value": 5.2,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 39060.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "kilis": {
       "european_aqi": {
-        "value": 21,
+        "value": 21.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6577,7 +7140,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 48,
+        "value": 48.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6592,7 +7155,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 310,
+        "value": 310.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6600,11 +7163,16 @@
         "value": 12.3,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 39280.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "kirikkale": {
       "european_aqi": {
-        "value": 66,
+        "value": 66.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6629,7 +7197,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 92,
+        "value": 92.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6644,7 +7212,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 135,
+        "value": 135.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6652,11 +7220,16 @@
         "value": 1.0,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 37960.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "kirklareli": {
       "european_aqi": {
-        "value": 46,
+        "value": 46.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6681,7 +7254,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 89,
+        "value": 89.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6696,7 +7269,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 49,
+        "value": 49.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6704,11 +7277,16 @@
         "value": 6.6,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 33820.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "kirsehir": {
       "european_aqi": {
-        "value": 42,
+        "value": 42.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6733,7 +7311,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 84,
+        "value": 84.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6748,7 +7326,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 6,
+        "value": 6.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6756,11 +7334,16 @@
         "value": 3.3,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 38520.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "kocaeli": {
       "european_aqi": {
-        "value": 85,
+        "value": 85.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6785,7 +7368,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 95,
+        "value": 95.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6800,7 +7383,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 347,
+        "value": 347.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6808,11 +7391,16 @@
         "value": 3.3,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 12220.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "konya": {
       "european_aqi": {
-        "value": 45,
+        "value": 45.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6837,7 +7425,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 90,
+        "value": 90.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6852,7 +7440,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 265,
+        "value": 265.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6860,11 +7448,16 @@
         "value": 4.0,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 32300.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "kutahya": {
       "european_aqi": {
-        "value": 39,
+        "value": 39.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6889,7 +7482,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 83,
+        "value": 83.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6904,7 +7497,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 232,
+        "value": 232.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6912,11 +7505,16 @@
         "value": 4.1,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 45800.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "malatya": {
       "european_aqi": {
-        "value": 24,
+        "value": 24.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6941,7 +7539,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 66,
+        "value": 66.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6956,7 +7554,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 227,
+        "value": 227.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6964,11 +7562,16 @@
         "value": 15.8,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 39040.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "manisa": {
       "european_aqi": {
-        "value": 49,
+        "value": 49.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -6993,7 +7596,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 90,
+        "value": 90.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7008,7 +7611,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 131,
+        "value": 131.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7016,11 +7619,16 @@
         "value": 3.3,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 39520.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "mardin": {
       "european_aqi": {
-        "value": 16,
+        "value": 16.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7045,7 +7653,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 91,
+        "value": 91.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7060,7 +7668,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 1,
+        "value": 1.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7068,11 +7676,16 @@
         "value": 15.1,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 580.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "mersin": {
       "european_aqi": {
-        "value": 42,
+        "value": 42.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7097,7 +7710,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 71,
+        "value": 71.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7112,7 +7725,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 327,
+        "value": 327.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7120,11 +7733,16 @@
         "value": 7.3,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 420.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "mugla": {
       "european_aqi": {
-        "value": 30,
+        "value": 30.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7149,7 +7767,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 50,
+        "value": 50.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7164,7 +7782,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 323,
+        "value": 323.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7172,11 +7790,16 @@
         "value": 1.8,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 46980.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "mus": {
       "european_aqi": {
-        "value": 28,
+        "value": 28.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7201,7 +7824,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 95,
+        "value": 95.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7216,7 +7839,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 278,
+        "value": 278.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7224,11 +7847,16 @@
         "value": 12.4,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 6060.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "nevsehir": {
       "european_aqi": {
-        "value": 35,
+        "value": 35.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7253,7 +7881,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 78,
+        "value": 78.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7268,7 +7896,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 281,
+        "value": 281.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7276,11 +7904,16 @@
         "value": 1.8,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 38580.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "nigde": {
       "european_aqi": {
-        "value": 40,
+        "value": 40.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7305,7 +7938,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 75,
+        "value": 75.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7320,7 +7953,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 52,
+        "value": 52.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7328,11 +7961,16 @@
         "value": 14.6,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 10160.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "ordu": {
       "european_aqi": {
-        "value": 44,
+        "value": 44.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7357,7 +7995,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 93,
+        "value": 93.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7372,7 +8010,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 203,
+        "value": 203.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7380,11 +8018,16 @@
         "value": 4.7,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 4240.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "osmaniye": {
       "european_aqi": {
-        "value": 41,
+        "value": 41.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7409,7 +8052,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 76,
+        "value": 76.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7424,7 +8067,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 123,
+        "value": 123.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7432,11 +8075,16 @@
         "value": 7.3,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 39240.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "rize": {
       "european_aqi": {
-        "value": 25,
+        "value": 25.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7461,7 +8109,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 80,
+        "value": 80.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7476,7 +8124,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 207,
+        "value": 207.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7484,11 +8132,16 @@
         "value": 7.2,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 4420.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "sakarya": {
       "european_aqi": {
-        "value": 88,
+        "value": 88.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7513,7 +8166,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 89,
+        "value": 89.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7528,7 +8181,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 180,
+        "value": 180.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7536,11 +8189,16 @@
         "value": 2.2,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 35820.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "samsun": {
       "european_aqi": {
-        "value": 45,
+        "value": 45.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7565,7 +8223,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 85,
+        "value": 85.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7580,7 +8238,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 223,
+        "value": 223.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7588,11 +8246,16 @@
         "value": 8.9,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 28400.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "sanliurfa": {
       "european_aqi": {
-        "value": 22,
+        "value": 22.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7617,7 +8280,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 64,
+        "value": 64.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7632,7 +8295,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 309,
+        "value": 309.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7640,11 +8303,16 @@
         "value": 15.3,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 35020.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "siirt": {
       "european_aqi": {
-        "value": 35,
+        "value": 35.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7669,7 +8337,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 86,
+        "value": 86.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7684,7 +8352,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 360,
+        "value": 360.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7692,11 +8360,16 @@
         "value": 3.6,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 3460.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "sinop": {
       "european_aqi": {
-        "value": 44,
+        "value": 44.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7721,7 +8394,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 92,
+        "value": 92.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7736,7 +8409,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 217,
+        "value": 217.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7744,11 +8417,16 @@
         "value": 3.6,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 420.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "sirnak": {
       "european_aqi": {
-        "value": 23,
+        "value": 23.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7773,7 +8451,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 95,
+        "value": 95.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7788,7 +8466,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 108,
+        "value": 108.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7796,11 +8474,16 @@
         "value": 5.7,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 12820.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "sivas": {
       "european_aqi": {
-        "value": 37,
+        "value": 37.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7825,7 +8508,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 90,
+        "value": 90.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7840,7 +8523,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 266,
+        "value": 266.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7848,11 +8531,16 @@
         "value": 4.7,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 1820.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "tekirdag": {
       "european_aqi": {
-        "value": 38,
+        "value": 38.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7877,7 +8565,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 78,
+        "value": 78.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7892,7 +8580,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 299,
+        "value": 299.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7900,11 +8588,16 @@
         "value": 3.7,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 38360.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "tokat": {
       "european_aqi": {
-        "value": 40,
+        "value": 40.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7929,7 +8622,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 71,
+        "value": 71.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7944,7 +8637,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 127,
+        "value": 127.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7952,11 +8645,16 @@
         "value": 1.8,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 5400.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "trabzon": {
       "european_aqi": {
-        "value": 24,
+        "value": 24.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7981,7 +8679,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 83,
+        "value": 83.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -7996,7 +8694,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 291,
+        "value": 291.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -8004,11 +8702,16 @@
         "value": 3.1,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 24640.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "tunceli": {
       "european_aqi": {
-        "value": 16,
+        "value": 16.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -8033,7 +8736,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 82,
+        "value": 82.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -8048,7 +8751,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 84,
+        "value": 84.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -8056,11 +8759,16 @@
         "value": 3.3,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 42440.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "usak": {
       "european_aqi": {
-        "value": 38,
+        "value": 38.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -8085,7 +8793,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 83,
+        "value": 83.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -8100,7 +8808,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 17,
+        "value": 17.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -8108,11 +8816,16 @@
         "value": 4.9,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 48720.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "van": {
       "european_aqi": {
-        "value": 45,
+        "value": 45.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -8137,7 +8850,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 91,
+        "value": 91.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -8152,7 +8865,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 85,
+        "value": 85.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -8160,11 +8873,16 @@
         "value": 4.3,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 200.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "yalova": {
       "european_aqi": {
-        "value": 61,
+        "value": 61.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -8189,7 +8907,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 78,
+        "value": 78.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -8204,7 +8922,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 164,
+        "value": 164.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -8212,11 +8930,16 @@
         "value": 10.5,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 32600.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "yozgat": {
       "european_aqi": {
-        "value": 26,
+        "value": 26.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -8241,7 +8964,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 87,
+        "value": 87.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -8256,7 +8979,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 342,
+        "value": 342.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -8264,11 +8987,16 @@
         "value": 1.1,
         "unit": "km/h",
         "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 50780.0,
+        "unit": "m",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     },
     "zonguldak": {
       "european_aqi": {
-        "value": 58,
+        "value": 58.0,
         "unit": "index",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -8293,7 +9021,7 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "relative_humidity_2m": {
-        "value": 85,
+        "value": 85.0,
         "unit": "%",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
@@ -8308,13 +9036,18 @@
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_direction_10m": {
-        "value": 152,
+        "value": 152.0,
         "unit": "°",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       },
       "wind_speed_10m": {
         "value": 8.5,
         "unit": "km/h",
+        "hour_utc": "2026-12-30T20:00:00+00:00"
+      },
+      "visibility": {
+        "value": 35800.0,
+        "unit": "m",
         "hour_utc": "2026-12-30T20:00:00+00:00"
       }
     }

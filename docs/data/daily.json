@@ -344,6 +344,15 @@
   {
     "city": "adana",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 16475.833
+  },
+  {
+    "city": "adana",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -430,6 +439,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.9
+  },
+  {
+    "city": "adana",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 40007.5
   },
   {
     "city": "adana",
@@ -794,6 +812,15 @@
   {
     "city": "adiyaman",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 5372.5
+  },
+  {
+    "city": "adiyaman",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -880,6 +907,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 0.75
+  },
+  {
+    "city": "adiyaman",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 19669.167
   },
   {
     "city": "adiyaman",
@@ -1244,6 +1280,15 @@
   {
     "city": "afyonkarahisar",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 24681.667
+  },
+  {
+    "city": "afyonkarahisar",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -1330,6 +1375,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.8
+  },
+  {
+    "city": "afyonkarahisar",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 36487.5
   },
   {
     "city": "afyonkarahisar",
@@ -1694,6 +1748,15 @@
   {
     "city": "agri",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 11216.667
+  },
+  {
+    "city": "agri",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -1780,6 +1843,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 3.05
+  },
+  {
+    "city": "agri",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 11651.667
   },
   {
     "city": "agri",
@@ -2144,6 +2216,15 @@
   {
     "city": "aksaray",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 10300.0
+  },
+  {
+    "city": "aksaray",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -2230,6 +2311,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.75
+  },
+  {
+    "city": "aksaray",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 28462.5
   },
   {
     "city": "aksaray",
@@ -2594,6 +2684,15 @@
   {
     "city": "amasya",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 9021.667
+  },
+  {
+    "city": "amasya",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -2680,6 +2779,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.5
+  },
+  {
+    "city": "amasya",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 25886.667
   },
   {
     "city": "amasya",
@@ -3044,6 +3152,15 @@
   {
     "city": "ankara",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 10181.667
+  },
+  {
+    "city": "ankara",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -3130,6 +3247,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.65
+  },
+  {
+    "city": "ankara",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 19493.333
   },
   {
     "city": "ankara",
@@ -3494,6 +3620,15 @@
   {
     "city": "antalya",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 26938.333
+  },
+  {
+    "city": "antalya",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -3580,6 +3715,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.9
+  },
+  {
+    "city": "antalya",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 33859.167
   },
   {
     "city": "antalya",
@@ -3944,6 +4088,15 @@
   {
     "city": "ardahan",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 4465.833
+  },
+  {
+    "city": "ardahan",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -4030,6 +4183,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.15
+  },
+  {
+    "city": "ardahan",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 4516.667
   },
   {
     "city": "ardahan",
@@ -4394,6 +4556,15 @@
   {
     "city": "artvin",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 14197.5
+  },
+  {
+    "city": "artvin",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -4480,6 +4651,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 0.45
+  },
+  {
+    "city": "artvin",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 15650.0
   },
   {
     "city": "artvin",
@@ -4844,6 +5024,15 @@
   {
     "city": "aydin",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 29619.167
+  },
+  {
+    "city": "aydin",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -4930,6 +5119,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.85
+  },
+  {
+    "city": "aydin",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 40800.0
   },
   {
     "city": "aydin",
@@ -5294,6 +5492,15 @@
   {
     "city": "balikesir",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 21600.833
+  },
+  {
+    "city": "balikesir",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -5380,6 +5587,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.55
+  },
+  {
+    "city": "balikesir",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 30833.333
   },
   {
     "city": "balikesir",
@@ -5744,6 +5960,15 @@
   {
     "city": "bartin",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 5772.5
+  },
+  {
+    "city": "bartin",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -5830,6 +6055,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.1
+  },
+  {
+    "city": "bartin",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 16271.667
   },
   {
     "city": "bartin",
@@ -6194,6 +6428,15 @@
   {
     "city": "batman",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 12639.167
+  },
+  {
+    "city": "batman",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -6280,6 +6523,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 0.3
+  },
+  {
+    "city": "batman",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 5257.5
   },
   {
     "city": "batman",
@@ -6644,6 +6896,15 @@
   {
     "city": "bayburt",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 26585.0
+  },
+  {
+    "city": "bayburt",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -6730,6 +6991,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.95
+  },
+  {
+    "city": "bayburt",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 9554.167
   },
   {
     "city": "bayburt",
@@ -7094,6 +7364,15 @@
   {
     "city": "bilecik",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 14203.333
+  },
+  {
+    "city": "bilecik",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -7180,6 +7459,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.4
+  },
+  {
+    "city": "bilecik",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 32317.5
   },
   {
     "city": "bilecik",
@@ -7544,6 +7832,15 @@
   {
     "city": "bingol",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 7990.833
+  },
+  {
+    "city": "bingol",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -7630,6 +7927,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 0.9
+  },
+  {
+    "city": "bingol",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 11070.833
   },
   {
     "city": "bingol",
@@ -7994,6 +8300,15 @@
   {
     "city": "bitlis",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 4004.167
+  },
+  {
+    "city": "bitlis",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -8080,6 +8395,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 1.65
+  },
+  {
+    "city": "bitlis",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 4712.5
   },
   {
     "city": "bitlis",
@@ -8444,6 +8768,15 @@
   {
     "city": "bolu",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 3313.333
+  },
+  {
+    "city": "bolu",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -8530,6 +8863,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.15
+  },
+  {
+    "city": "bolu",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 26619.167
   },
   {
     "city": "bolu",
@@ -8894,6 +9236,15 @@
   {
     "city": "burdur",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 36805.0
+  },
+  {
+    "city": "burdur",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -8980,6 +9331,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.95
+  },
+  {
+    "city": "burdur",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 38403.333
   },
   {
     "city": "burdur",
@@ -9344,6 +9704,15 @@
   {
     "city": "bursa",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 16803.333
+  },
+  {
+    "city": "bursa",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -9430,6 +9799,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.45
+  },
+  {
+    "city": "bursa",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 14817.5
   },
   {
     "city": "bursa",
@@ -9794,6 +10172,15 @@
   {
     "city": "canakkale",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 21224.167
+  },
+  {
+    "city": "canakkale",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -9880,6 +10267,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.5
+  },
+  {
+    "city": "canakkale",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 37247.5
   },
   {
     "city": "canakkale",
@@ -10244,6 +10640,15 @@
   {
     "city": "cankiri",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 20030.0
+  },
+  {
+    "city": "cankiri",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -10330,6 +10735,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.55
+  },
+  {
+    "city": "cankiri",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 41228.333
   },
   {
     "city": "cankiri",
@@ -10694,6 +11108,15 @@
   {
     "city": "corum",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 7670.833
+  },
+  {
+    "city": "corum",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -10780,6 +11203,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.6
+  },
+  {
+    "city": "corum",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 29622.5
   },
   {
     "city": "corum",
@@ -11144,6 +11576,15 @@
   {
     "city": "denizli",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 36442.5
+  },
+  {
+    "city": "denizli",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -11230,6 +11671,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.8
+  },
+  {
+    "city": "denizli",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 40605.833
   },
   {
     "city": "denizli",
@@ -11594,6 +12044,15 @@
   {
     "city": "diyarbakir",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 7973.333
+  },
+  {
+    "city": "diyarbakir",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -11680,6 +12139,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 1.35
+  },
+  {
+    "city": "diyarbakir",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 6155.0
   },
   {
     "city": "diyarbakir",
@@ -12044,6 +12512,15 @@
   {
     "city": "duzce",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 9928.333
+  },
+  {
+    "city": "duzce",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -12130,6 +12607,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.3
+  },
+  {
+    "city": "duzce",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 21780.833
   },
   {
     "city": "duzce",
@@ -12494,6 +12980,15 @@
   {
     "city": "edirne",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 27098.333
+  },
+  {
+    "city": "edirne",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -12580,6 +13075,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.15
+  },
+  {
+    "city": "edirne",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 31175.833
   },
   {
     "city": "edirne",
@@ -12944,6 +13448,15 @@
   {
     "city": "elazig",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 13420.833
+  },
+  {
+    "city": "elazig",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -13030,6 +13543,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 0.75
+  },
+  {
+    "city": "elazig",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 3811.667
   },
   {
     "city": "elazig",
@@ -13394,6 +13916,15 @@
   {
     "city": "erzincan",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 14232.5
+  },
+  {
+    "city": "erzincan",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -13480,6 +14011,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.1
+  },
+  {
+    "city": "erzincan",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 12674.167
   },
   {
     "city": "erzincan",
@@ -13844,6 +14384,15 @@
   {
     "city": "erzurum",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 3955.0
+  },
+  {
+    "city": "erzurum",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -13930,6 +14479,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.85
+  },
+  {
+    "city": "erzurum",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 3876.667
   },
   {
     "city": "erzurum",
@@ -14294,6 +14852,15 @@
   {
     "city": "eskisehir",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 11667.5
+  },
+  {
+    "city": "eskisehir",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -14380,6 +14947,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.55
+  },
+  {
+    "city": "eskisehir",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 33885.833
   },
   {
     "city": "eskisehir",
@@ -14744,6 +15320,15 @@
   {
     "city": "gaziantep",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 2165.833
+  },
+  {
+    "city": "gaziantep",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -14830,6 +15415,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.1
+  },
+  {
+    "city": "gaziantep",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 18358.333
   },
   {
     "city": "gaziantep",
@@ -15194,6 +15788,15 @@
   {
     "city": "giresun",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 5289.167
+  },
+  {
+    "city": "giresun",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -15280,6 +15883,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 0.75
+  },
+  {
+    "city": "giresun",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 5298.333
   },
   {
     "city": "giresun",
@@ -15644,6 +16256,15 @@
   {
     "city": "gumushane",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 15263.333
+  },
+  {
+    "city": "gumushane",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -15730,6 +16351,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 1.8
+  },
+  {
+    "city": "gumushane",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 6243.333
   },
   {
     "city": "gumushane",
@@ -16094,6 +16724,15 @@
   {
     "city": "hakkari",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 8662.5
+  },
+  {
+    "city": "hakkari",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -16180,6 +16819,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.85
+  },
+  {
+    "city": "hakkari",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 4080.833
   },
   {
     "city": "hakkari",
@@ -16544,6 +17192,15 @@
   {
     "city": "hatay",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 5016.667
+  },
+  {
+    "city": "hatay",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -16630,6 +17287,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.95
+  },
+  {
+    "city": "hatay",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 22154.167
   },
   {
     "city": "hatay",
@@ -16994,6 +17660,15 @@
   {
     "city": "igdir",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 3429.167
+  },
+  {
+    "city": "igdir",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -17080,6 +17755,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 1.65
+  },
+  {
+    "city": "igdir",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 3605.833
   },
   {
     "city": "igdir",
@@ -17444,6 +18128,15 @@
   {
     "city": "isparta",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 26791.667
+  },
+  {
+    "city": "isparta",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -17530,6 +18223,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 3.0
+  },
+  {
+    "city": "isparta",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 22299.167
   },
   {
     "city": "isparta",
@@ -17966,6 +18668,15 @@
   {
     "city": "istanbul",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 21970.833
+  },
+  {
+    "city": "istanbul",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -18052,6 +18763,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.3
+  },
+  {
+    "city": "istanbul",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 14050.0
   },
   {
     "city": "istanbul",
@@ -18488,6 +19208,15 @@
   {
     "city": "izmir",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 30603.333
+  },
+  {
+    "city": "izmir",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -18574,6 +19303,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.75
+  },
+  {
+    "city": "izmir",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 42480.833
   },
   {
     "city": "izmir",
@@ -18938,6 +19676,15 @@
   {
     "city": "kahramanmaras",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 11790.0
+  },
+  {
+    "city": "kahramanmaras",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -19024,6 +19771,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.65
+  },
+  {
+    "city": "kahramanmaras",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 30386.667
   },
   {
     "city": "kahramanmaras",
@@ -19388,6 +20144,15 @@
   {
     "city": "karabuk",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 8041.667
+  },
+  {
+    "city": "karabuk",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -19474,6 +20239,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.25
+  },
+  {
+    "city": "karabuk",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 22120.833
   },
   {
     "city": "karabuk",
@@ -19838,6 +20612,15 @@
   {
     "city": "karaman",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 6065.833
+  },
+  {
+    "city": "karaman",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -19924,6 +20707,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 3.1
+  },
+  {
+    "city": "karaman",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 35924.167
   },
   {
     "city": "karaman",
@@ -20288,6 +21080,15 @@
   {
     "city": "kars",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 11400.0
+  },
+  {
+    "city": "kars",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -20374,6 +21175,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 3.15
+  },
+  {
+    "city": "kars",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 8658.333
   },
   {
     "city": "kars",
@@ -20738,6 +21548,15 @@
   {
     "city": "kastamonu",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 10170.0
+  },
+  {
+    "city": "kastamonu",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -20824,6 +21643,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 1.9
+  },
+  {
+    "city": "kastamonu",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 43076.667
   },
   {
     "city": "kastamonu",
@@ -21188,6 +22016,15 @@
   {
     "city": "kayseri",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 12003.333
+  },
+  {
+    "city": "kayseri",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -21274,6 +22111,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 1.75
+  },
+  {
+    "city": "kayseri",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 25054.167
   },
   {
     "city": "kayseri",
@@ -21638,6 +22484,15 @@
   {
     "city": "kilis",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 7765.0
+  },
+  {
+    "city": "kilis",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -21724,6 +22579,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.55
+  },
+  {
+    "city": "kilis",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 20925.833
   },
   {
     "city": "kilis",
@@ -22088,6 +22952,15 @@
   {
     "city": "kirikkale",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 9905.0
+  },
+  {
+    "city": "kirikkale",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -22174,6 +23047,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.6
+  },
+  {
+    "city": "kirikkale",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 21520.0
   },
   {
     "city": "kirikkale",
@@ -22538,6 +23420,15 @@
   {
     "city": "kirklareli",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 22782.5
+  },
+  {
+    "city": "kirklareli",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -22624,6 +23515,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.15
+  },
+  {
+    "city": "kirklareli",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 36891.667
   },
   {
     "city": "kirklareli",
@@ -22988,6 +23888,15 @@
   {
     "city": "kirsehir",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 12852.5
+  },
+  {
+    "city": "kirsehir",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -23074,6 +23983,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.45
+  },
+  {
+    "city": "kirsehir",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 31284.167
   },
   {
     "city": "kirsehir",
@@ -23438,6 +24356,15 @@
   {
     "city": "kocaeli",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 13836.667
+  },
+  {
+    "city": "kocaeli",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -23524,6 +24451,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.35
+  },
+  {
+    "city": "kocaeli",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 22011.667
   },
   {
     "city": "kocaeli",
@@ -23888,6 +24824,15 @@
   {
     "city": "konya",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 13132.5
+  },
+  {
+    "city": "konya",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -23974,6 +24919,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.95
+  },
+  {
+    "city": "konya",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 35452.5
   },
   {
     "city": "konya",
@@ -24338,6 +25292,15 @@
   {
     "city": "kutahya",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 28919.167
+  },
+  {
+    "city": "kutahya",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -24424,6 +25387,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.65
+  },
+  {
+    "city": "kutahya",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 37992.5
   },
   {
     "city": "kutahya",
@@ -24788,6 +25760,15 @@
   {
     "city": "malatya",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 8933.333
+  },
+  {
+    "city": "malatya",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -24874,6 +25855,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 1.6
+  },
+  {
+    "city": "malatya",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 15727.5
   },
   {
     "city": "malatya",
@@ -25238,6 +26228,15 @@
   {
     "city": "manisa",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 25625.0
+  },
+  {
+    "city": "manisa",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -25324,6 +26323,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.7
+  },
+  {
+    "city": "manisa",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 38353.333
   },
   {
     "city": "manisa",
@@ -25688,6 +26696,15 @@
   {
     "city": "mardin",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 7121.667
+  },
+  {
+    "city": "mardin",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -25774,6 +26791,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 0.45
+  },
+  {
+    "city": "mardin",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 2240.0
   },
   {
     "city": "mardin",
@@ -26138,6 +27164,15 @@
   {
     "city": "mersin",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 19801.667
+  },
+  {
+    "city": "mersin",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -26224,6 +27259,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.9
+  },
+  {
+    "city": "mersin",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 27158.333
   },
   {
     "city": "mersin",
@@ -26588,6 +27632,15 @@
   {
     "city": "mugla",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 32450.833
+  },
+  {
+    "city": "mugla",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -26674,6 +27727,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.95
+  },
+  {
+    "city": "mugla",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 38896.667
   },
   {
     "city": "mugla",
@@ -27038,6 +28100,15 @@
   {
     "city": "mus",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 3999.167
+  },
+  {
+    "city": "mus",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -27124,6 +28195,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 1.75
+  },
+  {
+    "city": "mus",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 2117.5
   },
   {
     "city": "mus",
@@ -27488,6 +28568,15 @@
   {
     "city": "nevsehir",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 16170.0
+  },
+  {
+    "city": "nevsehir",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -27574,6 +28663,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.65
+  },
+  {
+    "city": "nevsehir",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 22819.167
   },
   {
     "city": "nevsehir",
@@ -27938,6 +29036,15 @@
   {
     "city": "nigde",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 14038.333
+  },
+  {
+    "city": "nigde",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -28024,6 +29131,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.8
+  },
+  {
+    "city": "nigde",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 15682.5
   },
   {
     "city": "nigde",
@@ -28388,6 +29504,15 @@
   {
     "city": "ordu",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 10180.833
+  },
+  {
+    "city": "ordu",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -28474,6 +29599,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 0.85
+  },
+  {
+    "city": "ordu",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 5610.0
   },
   {
     "city": "ordu",
@@ -28838,6 +29972,15 @@
   {
     "city": "osmaniye",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 7373.333
+  },
+  {
+    "city": "osmaniye",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -28924,6 +30067,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.85
+  },
+  {
+    "city": "osmaniye",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 33747.5
   },
   {
     "city": "osmaniye",
@@ -29288,6 +30440,15 @@
   {
     "city": "rize",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 9720.0
+  },
+  {
+    "city": "rize",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -29374,6 +30535,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 0.3
+  },
+  {
+    "city": "rize",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 3315.833
   },
   {
     "city": "rize",
@@ -29738,6 +30908,15 @@
   {
     "city": "sakarya",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 17351.667
+  },
+  {
+    "city": "sakarya",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -29824,6 +31003,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.1
+  },
+  {
+    "city": "sakarya",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 25827.5
   },
   {
     "city": "sakarya",
@@ -30188,6 +31376,15 @@
   {
     "city": "samsun",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 4835.833
+  },
+  {
+    "city": "samsun",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -30274,6 +31471,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.1
+  },
+  {
+    "city": "samsun",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 21399.167
   },
   {
     "city": "samsun",
@@ -30638,6 +31844,15 @@
   {
     "city": "sanliurfa",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 7712.5
+  },
+  {
+    "city": "sanliurfa",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -30724,6 +31939,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 1.9
+  },
+  {
+    "city": "sanliurfa",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 10961.667
   },
   {
     "city": "sanliurfa",
@@ -31088,6 +32312,15 @@
   {
     "city": "siirt",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 17913.333
+  },
+  {
+    "city": "siirt",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -31174,6 +32407,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 0.4
+  },
+  {
+    "city": "siirt",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 5291.667
   },
   {
     "city": "siirt",
@@ -31538,6 +32780,15 @@
   {
     "city": "sinop",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 8480.833
+  },
+  {
+    "city": "sinop",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -31624,6 +32875,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 1.95
+  },
+  {
+    "city": "sinop",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 12001.667
   },
   {
     "city": "sinop",
@@ -31988,6 +33248,15 @@
   {
     "city": "sirnak",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 2422.5
+  },
+  {
+    "city": "sirnak",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -32074,6 +33343,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 0.35
+  },
+  {
+    "city": "sirnak",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 2085.0
   },
   {
     "city": "sirnak",
@@ -32438,6 +33716,15 @@
   {
     "city": "sivas",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 2395.833
+  },
+  {
+    "city": "sivas",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -32524,6 +33811,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.65
+  },
+  {
+    "city": "sivas",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 16115.0
   },
   {
     "city": "sivas",
@@ -32888,6 +34184,15 @@
   {
     "city": "tekirdag",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 27006.667
+  },
+  {
+    "city": "tekirdag",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -32974,6 +34279,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.3
+  },
+  {
+    "city": "tekirdag",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 31480.833
   },
   {
     "city": "tekirdag",
@@ -33338,6 +34652,15 @@
   {
     "city": "tokat",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 7965.0
+  },
+  {
+    "city": "tokat",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -33424,6 +34747,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.3
+  },
+  {
+    "city": "tokat",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 8133.333
   },
   {
     "city": "tokat",
@@ -33788,6 +35120,15 @@
   {
     "city": "trabzon",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 15543.333
+  },
+  {
+    "city": "trabzon",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -33874,6 +35215,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 1.35
+  },
+  {
+    "city": "trabzon",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 6908.333
   },
   {
     "city": "trabzon",
@@ -34238,6 +35588,15 @@
   {
     "city": "tunceli",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 6969.167
+  },
+  {
+    "city": "tunceli",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -34324,6 +35683,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 1.35
+  },
+  {
+    "city": "tunceli",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 10378.333
   },
   {
     "city": "tunceli",
@@ -34688,6 +36056,15 @@
   {
     "city": "usak",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 18816.667
+  },
+  {
+    "city": "usak",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -34774,6 +36151,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.75
+  },
+  {
+    "city": "usak",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 34329.167
   },
   {
     "city": "usak",
@@ -35138,6 +36524,15 @@
   {
     "city": "van",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 9735.833
+  },
+  {
+    "city": "van",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -35224,6 +36619,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 3.1
+  },
+  {
+    "city": "van",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 12516.667
   },
   {
     "city": "van",
@@ -35588,6 +36992,15 @@
   {
     "city": "yalova",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 17001.667
+  },
+  {
+    "city": "yalova",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -35674,6 +37087,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.35
+  },
+  {
+    "city": "yalova",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 19581.667
   },
   {
     "city": "yalova",
@@ -36038,6 +37460,15 @@
   {
     "city": "yozgat",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 5333.333
+  },
+  {
+    "city": "yozgat",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -36124,6 +37555,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.65
+  },
+  {
+    "city": "yozgat",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 36563.333
   },
   {
     "city": "yozgat",
@@ -36488,6 +37928,15 @@
   {
     "city": "zonguldak",
     "date": "2026-12-29",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 7117.5
+  },
+  {
+    "city": "zonguldak",
+    "date": "2026-12-29",
     "metric": "wind_direction_10m",
     "source": "open-meteo-weather",
     "unit": "°",
@@ -36574,6 +38023,15 @@
     "unit": "index",
     "hour_count": 24,
     "value": 2.2
+  },
+  {
+    "city": "zonguldak",
+    "date": "2026-12-30",
+    "metric": "visibility",
+    "source": "open-meteo-weather",
+    "unit": "m",
+    "hour_count": 24,
+    "value": 24125.0
   },
   {
     "city": "zonguldak",
