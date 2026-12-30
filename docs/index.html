@@ -212,9 +212,15 @@ body.dark .fresh-head{background:#304758}
 body.dark .national-chart{border-color:#485864}
 body.dark .national-bars li:last-child i{background:#75c9ae}
 @media(max-width:700px){.national-charts{grid-template-columns:minmax(0,1fr)}.national-bars{height:110px}}
+body{--night:0;--dusk:0}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:2000;
+ background:linear-gradient(115deg,rgba(255,169,74,calc(.16 * var(--dusk))),transparent 80%),rgba(22,42,93,calc(.2 * var(--night)));
+ transition:background-color .22s linear}
+body.dark::after{opacity:.65}
+#timeline[hidden]{display:none}
 </style></head>
 <body><main><header><div class="brand"><h1>Açık Şehir</h1><button onclick="document.body.classList.toggle('dark')">◐ Tema</button><p>Türkiye'nin açık veri atlası · 81 il</p></div><div class="header-data"><div id="updated" class="updated" role="status">Veri yükleniyor…</div><a href="https://github.com/onurcan-b/acik-sehir">GitHub</a> · <a href="data/panel.csv">CSV</a> · <a href="data/atlas.json">JSON</a></div></header>
-<div class="layout" id="map-view"><section class="box map-panel"><div class="maphead"><h2>Türkiye haritası</h2><button id="reset">Türkiye'ye dön</button></div><div class="controls"><label>Gösterge <select id="layer" aria-label="Harita göstergesi"></select></label><div class="measure-switch" role="group" aria-label="Sayım göstergelerinin ölçü birimi"><button type="button" id="rateMode" aria-pressed="true">Nüfusa göre</button><button type="button" id="totalMode" aria-pressed="false">Toplam sayı</button><small id="measureHint">Sayım göstergeleri için · kişi başına değer varsayılan</small></div><label class="quake-toggle"><input id="eq" type="checkbox"> Deprem noktaları</label></div><div id="timeline"><button id="play">▶ Oynat</button> <select id="period" aria-label="Dönem"><option value="24">24 saat</option><option value="168">7 gün</option><option value="720">30 gün</option></select> <output id="moment"></output><input type="range" id="time" aria-label="Harita saati" min="0"></div><div id="atlas"></div><div class="legend" id="legend"></div><div id="leaders"></div></section>
+<div class="layout" id="map-view"><section class="box map-panel"><div class="maphead"><h2>Türkiye haritası</h2><button id="reset">Türkiye'ye dön</button></div><div class="controls"><label>Gösterge <select id="layer" aria-label="Harita göstergesi"></select></label><div class="measure-switch" role="group" aria-label="Sayım göstergelerinin ölçü birimi"><button type="button" id="rateMode" aria-pressed="true">Nüfusa göre</button><button type="button" id="totalMode" aria-pressed="false">Toplam sayı</button><small id="measureHint">Sayım göstergeleri için · kişi başına değer varsayılan</small></div><label class="quake-toggle"><input id="eq" type="checkbox"> Deprem noktaları</label></div><div id="timeline"><button id="play">▶ Oynat</button> <select id="speed" aria-label="Oynatma hızı" title="Oynatma hızı"><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select> <select id="period" aria-label="Dönem"><option value="24">24 saat</option><option value="168">7 gün</option><option value="720">30 gün</option></select> <output id="moment"></output><input type="range" id="time" aria-label="Harita saati" min="0"></div><div id="atlas"></div><div class="legend" id="legend"></div><div id="leaders"></div></section>
 <aside class="box panel"><div class="city-h"><h2 id="cityName">İstanbul</h2><select id="city" aria-label="İl seçimi"></select></div><div id="hero"></div><details class="score-disclosure" open><summary>7 tema · bileşik skorlar</summary><div id="scoreline"></div></details></aside></div>
 <section class="atlas-details" id="details-view"><div class="section-context"><h2>Şehir atlası</h2><span id="tabCity">Türkiye</span></div><div class="atlas-tabs" role="tablist" aria-label="Atlas bölümleri"><button role="tab" id="tab-overview" aria-controls="view-overview" aria-selected="true" tabindex="0" data-tab="overview">Genel bakış</button><button role="tab" id="tab-economy" aria-controls="view-economy" aria-selected="false" tabindex="-1" data-tab="economy">Ekonomi</button><button role="tab" id="tab-energy" aria-controls="view-energy" aria-selected="false" tabindex="-1" data-tab="energy">Enerji</button><button role="tab" id="tab-services" aria-controls="view-services" aria-selected="false" tabindex="-1" data-tab="services">Sağlık ve eğitim</button><button role="tab" id="tab-mobility" aria-controls="view-mobility" aria-selected="false" tabindex="-1" data-tab="mobility">Ulaşım ve güvenlik</button><button role="tab" id="tab-culture" aria-controls="view-culture" aria-selected="false" tabindex="-1" data-tab="culture">Kültür ve yaşam</button><button role="tab" id="tab-profile" aria-controls="view-profile" aria-selected="false" tabindex="-1" data-tab="profile">İl profili</button><button role="tab" id="tab-fit" aria-controls="view-fit" aria-selected="false" tabindex="-1" data-tab="fit">Kişisel uyum</button><button role="tab" id="tab-sources" aria-controls="view-sources" aria-selected="false" tabindex="-1" data-tab="sources">Kaynaklar</button></div><section class="dashboard-view" id="view-overview" role="tabpanel" aria-labelledby="tab-overview"><details open class="section box disclosure" id="panel-pulse" data-panel="pulse"><summary class="disclosure-head"><h2>Beş büyük ilin nabzı</h2></summary><div class="disclosure-body"><div id="pulse" class="five"></div></div></details><section class="box topic" id="freshOverview"><div class="topic-head"><h2>Veri güncelliği</h2><button class="inline-link" data-switch="sources">Tüm kaynaklar</button></div><div id="freshSummary" class="fresh-summary"></div></section><details open class="section box fitbox disclosure" id="panel-themes" data-panel="themes"><summary class="disclosure-head"><h2>Şehir nabzı nasıl oluşuyor?</h2></summary><div class="disclosure-body"><p id="themeCoverage"></p><div id="themeBreakdown" class="theme-grid"></div></div></details></section><section class="dashboard-view" id="view-energy" role="tabpanel" aria-labelledby="tab-energy" hidden>
   <article class="box topic">
@@ -466,6 +472,121 @@ function renderBreakdown(t){
   const btn=el('button','','Haritada göster');btn.onclick=()=>{selectLayer(k);paintOuter();$('atlas').scrollIntoView({behavior:'smooth',block:'center'})};d.append(btn);root.append(d);
  }
 }
+
+// Approximate solar declination and equation of time from the UTC day of year.
+function sunPosition(ms){
+ const date=new Date(ms), year=date.getUTCFullYear();
+ const start=Date.UTC(year,0,1);
+ const angle=2*Math.PI*(ms-start-43200000)/(Date.UTC(year+1,0,1)-start);
+ const {sin,cos}=Math;
+ const declination=.006918-.399912*cos(angle)+.070257*sin(angle)
+  -.006758*cos(2*angle)+.000907*sin(2*angle)-.002697*cos(3*angle)+.00148*sin(3*angle);
+ const correction=229.18*(.000075+.001868*cos(angle)-.032077*sin(angle)
+  -.014615*cos(2*angle)-.040849*sin(2*angle));
+ const longitude=180-(ms%86400000/60000+correction)/4;
+ return {longitude,declination};
+}
+
+const daylightCanvas=document.createElement('canvas');
+daylightCanvas.setAttribute('aria-hidden','true');
+daylightCanvas.style.cssText='position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:450';
+const radians=Math.PI/180;
+let lightTime,lightFrame;
+
+function drawLight(ms){
+ lightTime=ms;
+ const {longitude,declination}=sunPosition(ms);
+ const {x:width,y:height}=map.getSize();
+ if(!width||!height)return;
+ const west=map.containerPointToLatLng([0,0]).lng;
+ const span=map.containerPointToLatLng([width,0]).lng-west;
+ const center=map.getCenter();
+ const {lat,lon}=profiles[city]||{lat:center.lat,lon:center.lng};
+ const altitude=Math.sin(lat*radians)*Math.sin(declination)
+  +Math.cos(lat*radians)*Math.cos(declination)*Math.cos((lon-longitude)*radians);
+ const night=clip((.32-altitude)/.55);
+ const dusk=Math.exp(-100*altitude*altitude);
+ document.body.style.setProperty('--night',night.toFixed(3));
+ document.body.style.setProperty('--dusk',dusk.toFixed(3));
+
+ if(daylightCanvas.width!==width)daylightCanvas.width=width;
+ if(daylightCanvas.height!==height)daylightCanvas.height=height;
+ const ctx=daylightCanvas.getContext('2d');
+ ctx.clearRect(0,0,width,height);
+ // Solve the horizon at each latitude, repeating across wrapped map copies.
+ const world=360*width/span;
+ const paths=new Map();
+ for(let y=0;y<height;y+=4){
+  const latitude=map.containerPointToLatLng([0,y+2]).lat*radians;
+  const limit=-Math.tan(latitude)*Math.tan(declination);
+  if(limit<=-1)continue;
+  ctx.fillStyle='rgba(12,27,73,.43)';
+  if(limit>=1){ctx.fillRect(0,y,width,4);continue}
+  const halfDay=Math.acos(limit)/radians;
+  const sunset=(longitude+halfDay-west)*width/span;
+  const nightWidth=world*(1-halfDay/180);
+  const fade=Math.min(world*.045,nightWidth*.45,(world-nightWidth)*.45);
+  for(let i=Math.floor(-sunset/world)-1;sunset+i*world<width+fade;i++){
+   const left=sunset+i*world,right=left+nightWidth;
+   if(right<-fade)continue;
+   const shade=ctx.createLinearGradient(left-fade,0,right+fade,0);
+   const edge=fade/(nightWidth+2*fade);
+   shade.addColorStop(0,'rgba(255,195,107,0)');
+   shade.addColorStop(edge,'rgba(255,164,92,.29)');
+   shade.addColorStop(2*edge,'rgba(12,27,73,.43)');
+   shade.addColorStop(1-2*edge,'rgba(12,27,73,.43)');
+   shade.addColorStop(1-edge,'rgba(255,164,92,.29)');
+   shade.addColorStop(1,'rgba(255,195,107,0)');
+   ctx.fillStyle=shade;
+   ctx.fillRect(left-fade,y,nightWidth+2*fade,4);
+   for(const [side,x] of [['west',left],['east',right]]){
+    const key=side+i;
+    if(!paths.has(key))paths.set(key,new Path2D());
+    paths.get(key).lineTo(x,y+2);
+   }
+  }
+ }
+ ctx.save();
+ ctx.strokeStyle='#ffedb9';
+ ctx.lineWidth=1.6;
+ ctx.shadowColor='#ad521e';
+ ctx.shadowBlur=5;
+ for(const path of paths.values())ctx.stroke(path);
+ ctx.restore();
+}
+
+function updateLight(t){
+ const end=Date.parse(t),start=lightTime;
+ cancelAnimationFrame(lightFrame);
+ if(!Number.isFinite(end))return;
+ if(!daylightCanvas.parentNode){
+  map.getContainer().append(daylightCanvas);
+  map.on('move resize',()=>drawLight(lightTime));
+ }
+ if(!timer||end<=start||!Number.isFinite(start)||matchMedia('(prefers-reduced-motion: reduce)').matches){
+  drawLight(end);
+  return;
+ }
+ const begin=performance.now(),duration=playDelay();
+ function tick(now){
+  const progress=clip((now-begin)/duration);
+  drawLight(start+(end-start)*progress);
+  if(progress<1)lightFrame=requestAnimationFrame(tick);
+ }
+ lightFrame=requestAnimationFrame(tick);
+}
+
+function playDelay(){return 450/Number($('speed').value)}
+function schedulePlayback(){
+ clearInterval(timer);
+ const slider=$('time');
+ timer=setInterval(()=>{
+  slider.stepUp();
+  paint();
+  if(+slider.value>=+slider.max)stop();
+ },playDelay());
+}
+
 function stop(){clearInterval(timer);timer=null;$('play').textContent='▶ Oynat'}
 function range(){
  stop();times=Object.keys(frames).sort();let end=Date.parse(times.at(-1));
@@ -478,6 +599,7 @@ function paint(){
  syncMeasure();
  const k=mapKey(),[label,unit,min,max]=fields[k],fixed=annual(k)||k==='events'||Boolean(liveFields[k]),t=times[+$('time').value],get=id=>valueAt(id,k,t);
  $('timeline').hidden=fixed;
+ updateLight(fixed?times.at(-1):t);
  $('moment').textContent=date(t)+' TSİ';
  const ranked=Object.keys(profiles).filter(i=>get(i)!=null).sort((a,b)=>get(b)-get(a));
  const green=['#b43e50','#e67845','#f5bd59','#a4cc79','#36a683','#006456'],blue=['#e1f3f6','#b0dce8','#76bed6','#398dbd','#315c99','#242e69'];
@@ -558,7 +680,9 @@ async function init(){
  for(const k of ['cities','eq'])groups[k]=L.layerGroup();groups.cities.addTo(map);map.createPane('regions').style.zIndex=350;
  for(const q of quakeList)L.circleMarker([q[1],q[0]],{radius:Math.max(3,q[2]*2.7),color:'#cf502b',fillOpacity:.35,weight:1.4}).bindPopup('M '+q[2]+' · '+q[4]+' km derinlik · '+date(q[3])+' · '+quakeSource).addTo(groups.eq);
  $('eq').onchange=e=>{if(e.target.checked)groups.eq.addTo(map);else map.removeLayer(groups.eq)};
- $('layer').onchange=()=>{stop();paint()};$('period').onchange=()=>{range();paint()};$('time').oninput=()=>{stop();paint()};$('play').onclick=()=>{if(timer)return stop();let s=$('time');if(+s.value>=+s.max)s.value=0;paint();$('play').textContent='Ⅱ Duraklat';timer=setInterval(()=>{s.stepUp();paint();if(+s.value>=+s.max)stop()},450)};paint();
+ $('layer').onchange=()=>{stop();paint()};$('period').onchange=()=>{range();paint()};$('time').oninput=()=>{stop();paint()};$('play').onclick=()=>{if(timer)return stop();let s=$('time');if(+s.value>=+s.max)s.value=0;paint();$('play').textContent='Ⅱ Duraklat';schedulePlayback()};
+ $('speed').onchange=()=>{if(timer)schedulePlayback()};
+ paint();
  }catch(e){$('atlas').textContent='Harita yüklenemedi. İl göstergeleri kullanılabilir.';console.error(e)}
 }
 function market(){
