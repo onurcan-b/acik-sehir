@@ -18,13 +18,18 @@ function paintQuakes(t){
 }
 function scoreTrend(card,id,key,t){
  const index=['pulseScore',...CityScores.themes].indexOf(key);
- const end=Date.parse(t), days=[];
+ const end=Date.parse(t);
+ if(!Number.isFinite(end))return;
+ const days=[], signatures=[], reconstructed=[];
  for(let day=6;day>=0;day--){
   const stamp=new Date(end-day*86400000).toISOString().replace('.000Z','+00:00');
-  days.push(scoreHistory[stamp]?.[id]?.[index]??null);
+  const record=scoreHistory[stamp];
+  days.push(record?.[id]?.[index]??null);
+  signatures.push(record?.[id]?.[8]?.[index]??null);
+  reconstructed.push(Boolean(record?.reconstructed));
  }
- const delta=days[5]!=null&&days[6]!=null?days[6]-days[5]:null;
- card.append(el('small','',delta==null?'24 sa · geçmiş bekleniyor':'24 sa · '+(delta>0?'+':'')+fmt(delta,1)+' puan'));
+ const delta=days[5]!=null&&days[6]!=null&&signatures[5]&&signatures[5]===signatures[6]?days[6]-days[5]:null;
+ card.append(el('small','',delta==null?'24 sa · karşılaştırılabilir kayıt yok':'24 sa · '+(delta>0?'+':'')+fmt(delta,1)+' puan'));
  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
  svg.setAttribute('viewBox','0 0 104 26');svg.setAttribute('width','104');svg.setAttribute('height','26');
  svg.setAttribute('aria-label','Son 7 gün, aynı saat · '+days.map(v=>v==null?'eksik':fmt(v)).join(', '));
@@ -34,9 +39,10 @@ function scoreTrend(card,id,key,t){
   const [x,y]=xy(i,days[i]);
   if(i&&days[i-1]!=null){const line=document.createElementNS(svg.namespaceURI,'line');
    const [px,py]=xy(i-1,days[i-1]);for(const [k,v] of Object.entries({x1:px,y1:py,x2:x,y2:y,stroke:'currentColor'}))line.setAttribute(k,v);svg.append(line)}
-  const dot=document.createElementNS(svg.namespaceURI,'circle');dot.setAttribute('cx',x);dot.setAttribute('cy',y);dot.setAttribute('r','2');dot.setAttribute('fill','currentColor');svg.append(dot);
+  const dot=document.createElementNS(svg.namespaceURI,'circle');dot.setAttribute('cx',x);dot.setAttribute('cy',y);dot.setAttribute('r','2');dot.setAttribute('fill',reconstructed[i]?'none':'currentColor');dot.setAttribute('stroke','currentColor');svg.append(dot);
  }
  card.append(svg);
+ if(days.some((v,i)=>v!=null&&reconstructed[i]))card.append(el('small','','Boş nokta · geriye dönük hesaplama'));
 }
 function operationalCards(root,id){
  const p=profiles[id],place=id==='tr'?'Türkiye':p.name;
