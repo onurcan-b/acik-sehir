@@ -3,7 +3,7 @@
     "name": "Güncel Akaryakıt Fiyatları",
     "source": "https://guncelakaryakitfiyatlari.com/veri/iller.csv",
     "cadence_hours": 24,
-    "checked_at": "2026-12-28T21:38:18.966971+00:00",
+    "checked_at": "2026-12-30T01:53:16.353977+00:00",
     "rows": {
       "adana": {
         "fuel_petrol": 79.1,
@@ -493,14 +493,14 @@
       }
     },
     "period": "2026-12-24",
-    "fetched_at": "2026-12-28T21:38:18.966971+00:00",
+    "fetched_at": "2026-12-30T01:53:16.353977+00:00",
     "ok": true
   },
   "pharmacy": {
     "name": "Eczane Adresi · TİTCK",
     "source": "https://eczaneadresi.com/api-docs",
     "cadence_hours": 24,
-    "checked_at": "2026-12-29T20:47:58.885681+00:00",
+    "checked_at": "2026-12-30T01:53:16.353977+00:00",
     "ok": false,
     "error": "daily official lists pending or unavailable"
   },
@@ -508,7 +508,7 @@
     "name": "UHKİA · istasyon ölçümleri",
     "source": "https://sim.csb.gov.tr/Services/AirQuality",
     "cadence_hours": 1,
-    "checked_at": "2026-12-29T20:47:58.885681+00:00",
+    "checked_at": "2026-12-30T01:53:16.353977+00:00",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
@@ -516,7 +516,7 @@
     "name": "NASA FIRMS · NOAA-20 VIIRS",
     "source": "https://firms.modaps.eosdis.nasa.gov/",
     "cadence_hours": 3,
-    "checked_at": "2026-12-29T20:47:58.885681+00:00",
+    "checked_at": "2026-12-30T01:53:16.353977+00:00",
     "rows": {
       "adana": {
         "thermal_anomalies": 0,
@@ -747,7 +747,7 @@
         "period": "2026-12-29T14:31:00+00:00"
       },
       "mersin": {
-        "thermal_anomalies": 1,
+        "thermal_anomalies": 0,
         "period": "2026-12-29T14:31:00+00:00"
       },
       "mugla": {
@@ -844,14 +844,14 @@
       }
     },
     "period": "2026-12-29T14:31:00+00:00",
-    "fetched_at": "2026-12-29T20:47:58.885681+00:00",
+    "fetched_at": "2026-12-30T01:53:16.353977+00:00",
     "ok": true
   },
   "water": {
     "name": "İZSU · arıza kaynaklı su kesintileri",
     "source": "https://openapi.izmir.bel.tr/api/izsu/arizakaynaklisukesintileri",
     "cadence_hours": 1,
-    "checked_at": "2026-12-29T20:47:58.885681+00:00",
+    "checked_at": "2026-12-30T01:53:16.353977+00:00",
     "ok": false,
     "error": "HTTP Error 500: Internal Server Error"
   }
