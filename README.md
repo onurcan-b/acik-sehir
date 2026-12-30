@@ -1,12 +1,24 @@
 # Açık Şehir · Urban Data Türkiye
 
-[![Son 48 saatte sıcaklık ve PM2.5](docs/data/overview.svg)](https://onurcan-b.github.io/acik-sehir/)
-
-[Şehir atlası](https://onurcan-b.github.io/acik-sehir/) · [Harita verisi](docs/data/atlas.json)
-
-Harita her saat 17 geçe planlanan çalışmada [NOAA METAR](https://aviationweather.gov/) havalimanı sıcaklıklarını ve [USGS](https://earthquake.usgs.gov/) son 7 günlük Türkiye çevresi depremlerini derler. Kapsam eksik olabilir. Acil uyarı sistemi değildir.
+**[GitHub Pages’te Açık Şehir’i aç](https://onurcan-b.github.io/acik-sehir/)**
 
 81 il için saatlik, kaynakları izlenebilir şehir verisi. GitHub Actions verileri toplar; CSV ve JSON dosyaları ile statik dashboard üretir.
+
+## Şehir Nabzı · İl skorları
+
+![Şehir Nabzı puanına göre sıralanmış 81 ilin yatay çubuk grafiği](charts/sehir-nabzi.svg)
+
+30.12.2026 20:00 TSİ anlık görünümü. Puanlar 0–100 aralığında ve 7 ortak tema eşit ağırlıklı. Sıra her sütunda yukarıdan aşağıya ilerler. Saatlik skorlar için [canlı göstergeyi](https://onurcan-b.github.io/acik-sehir/), hesaplama için [skor yöntemini](#bileşik-skorlar-v3) açın.
+
+## Son 48 saatte sıcaklık ve PM2.5
+
+[![İstanbul ve İzmir için 48 saatlik sıcaklık (°C) ve PM2.5 (µg/m³) model serileri](docs/data/overview.svg)](https://onurcan-b.github.io/acik-sehir/)
+
+Grafiğin altındaki sayılar serilerin son mevcut değerleridir. Sıcaklık ve PM2.5 panelleri ayrı ölçekler kullanır. Kaynaklar Open-Meteo ve Copernicus CAMS şehir merkezi model verileridir.
+
+[Harita verisi](docs/data/atlas.json)
+
+Harita her saat 17 geçe planlanan çalışmada [NOAA METAR](https://aviationweather.gov/) havalimanı sıcaklıklarını ve [USGS](https://earthquake.usgs.gov/) son 7 günlük Türkiye çevresi depremlerini derler. Kapsam eksik olabilir. Acil uyarı sistemi değildir.
 
 ## Veri kapsamı
 
