@@ -1,7 +1,7 @@
 /* Açık Şehir v3 — transparent, shared scoring registry. */
 (function(root,factory){const api=factory();if(typeof module==='object')module.exports=api;else root.CityScores=api})(typeof globalThis==='object'?globalThis:this,()=>{
  'use strict';
- const VERSION='3.1';
+ const VERSION='4.0';
  const themes=['environment','comfort','living','structural','mobility','culture','safety'];
  const names={environment:'Çevre',comfort:'Dışarı çıkma konforu',living:'Yaşanabilirlik',structural:'Yapısal koşullar',mobility:'Ulaşım',culture:'Kültür ve sosyal yaşam',safety:'Güvenlik ve afet · pilot'};
  const civicKeys={cinema_screens:'cinema',cinema_per_100k:'cinema',theatre_halls:'theatre',theatre_per_100k:'theatre',library_visits:'library',library_per_1000:'library',road_deaths:'safety',road_injuries:'safety',road_deaths_per_100k:'safety',road_injuries_per_100k:'safety',osm_bus_stops:'osm',osm_rail_stops:'osm',osm_bicycle_parking:'osm',osm_park_nodes:'osm',osm_bus_stops_per_100k:'osm',osm_rail_stops_per_100k:'osm',osm_bicycle_parking_per_100k:'osm',osm_park_nodes_per_100k:'osm'};
@@ -21,7 +21,7 @@
   safety:[['road_deaths_per_100k',.6,-1],['road_injuries_per_100k',.4,-1]]
  };
  const socialKeys={unemployment:'labor',employment:'labor',beds_per_10k:'health',icu_beds_per_10k:'health',family_doctor_load:'health',basic_students_per_classroom:'schools',primary_students_per_teacher:'schools',middle_students_per_teacher:'schools',high_students_per_classroom:'schools',rent_inflation_yoy:'rent_regions'};
- function create({profiles,social,civic,frames,basketPenalty=()=>null}){
+ function create({profiles,social,civic,frames,reference={},signals={},live={},basketPenalty=()=>null}){
   const ids=Object.keys(profiles),cache=new Map();
   function raw(id,key,t){if(civicKeys[key])return civic[civicKeys[key]]?.rows?.[id]?.[key]??null;
    if(socialKeys[key])return social[socialKeys[key]]?.rows?.[id]?.[key]??null;
@@ -32,6 +32,12 @@
    if(!cache.has(label)){
     const vals=ids.map(i=>[i,raw(i,key)*direction]).filter(([i,n])=>Number.isFinite(raw(i,key))&&Number.isFinite(n));
     const r={};
+    if(reference[key]?.length){
+     const baseline=reference[key].map(v=>direction*v);
+     for(const [i,x] of vals)r[i]=100*baseline.reduce((sum,y)=>sum+(y<x?1:y===x?.5:0),0)/baseline.length;
+     cache.set(label,r);
+     return r[id]??null;
+    }
     if(vals.length>1)for(const [i,x] of vals)r[i]=100*vals.reduce((s,[j,y])=>s+(j===i?0:y<x?1:y===x?.5:0),0)/(vals.length-1);
     cache.set(label,r);
    }
@@ -39,9 +45,41 @@
   }
   // Missing static metrics disable that entire theme uniformly, not selectively per province.
   const active=themes.filter(theme=>theme==='environment'||theme==='comfort'||specs[theme].every(([key])=>ids.every(i=>Number.isFinite(raw(i,key)))));
+  const last=Object.keys(frames).sort().at(-1);
+  const plates=Object.fromEntries(ids.map((id,i)=>[id,i+1]));
+  const osm=civic.osm?.rows||{};
+  const complete=key=>ids.every(i=>Number.isFinite(osm[i]?.[key]));
+  const healthKey='osm_health_nodes_per_100k',cultureKey='osm_culture_nodes_per_100k';
+  const healthReady=complete(healthKey),cultureReady=complete(cultureKey);
+  function supplement(id,theme,t){
+   if(theme==='structural'&&healthReady)return [healthKey,osm[id][healthKey],x=>100*x/(x+10)];
+   if(theme==='culture'&&cultureReady)return [cultureKey,osm[id][cultureKey],x=>100*x/(x+3)];
+   const visibility=frames[t]?.[id]?.visibility;
+   if(theme==='mobility'&&Number.isFinite(visibility))return ['visibility',visibility,x=>100*clip(x/5000)];
+   if(t!==last)return null;
+   const fuel=live.fuel;
+   if(theme==='living'&&fuel?.ok&&Date.parse(t)-Date.parse(fuel.period)<8*86400000&&Date.parse(t)>=Date.parse(fuel.period)){
+    const value=fuel.rows?.[id]?.fuel_petrol;
+    if(Number.isFinite(value))return ['fuel_petrol',value,x=>100*clip(1-(x-60)/60)];
+   }
+   const warnings=signals.warnings;
+   if(theme==='safety'&&warnings?.ok&&Math.abs(Date.parse(warnings.fetched_at)-Date.parse(t))<7200000){
+    let level=0;
+    for(const a of warnings.data)if(Date.parse(a.begin)<=Date.parse(t)&&Date.parse(a.end)>=Date.parse(t))
+     ['yellow','orange','red'].forEach((color,i)=>{if(a.towns[color].some(n=>Math.floor((n-90000)/100)===plates[id]))level=Math.max(level,i+1)});
+    return ['warning_level',level,x=>100*(1-x/3)];
+   }
+   return null;
+  }
   function breakdown(id,theme,t,preset='balanced'){
    if(!specs[theme])return [];
-   return specs[theme].map(([key,weight,normalize])=>{let value=raw(id,key,t);return {key,weight,value,score:Number.isFinite(value)?typeof normalize==='function'?(key==='temperature_2m'?temperatureScore(value,preset):normalize(value)):rank(id,key,normalize):null}});
+   const parts=specs[theme].map(([key,weight,normalize])=>{let value=raw(id,key,t);return {key,weight,value,score:Number.isFinite(value)?typeof normalize==='function'?(key==='temperature_2m'?temperatureScore(value,preset):normalize(value)):rank(id,key,normalize):null}});
+   const extra=supplement(id,theme,t);
+   if(extra){
+    for(const part of parts)part.weight*=.85;
+    parts.push({key:extra[0],value:extra[1],score:extra[2](extra[1]),weight:.15});
+   }
+   return parts;
   }
   function score(id,theme,t,preset='balanced'){
    if(!active.includes(theme))return null;

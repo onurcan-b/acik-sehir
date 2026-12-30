@@ -63,6 +63,8 @@ jobs:
         run: |
           python scripts/collect.py
           python atlas_build.py
+          python -m scripts.signals
+          node scripts/score-history.js
       - name: Commit data
         id: commit_data
         run: |

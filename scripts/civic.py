@@ -113,7 +113,7 @@ def osm(profiles):
     ids=[f["properties"]["id"] for f in features]
     if set(ids)!=set(profiles): raise ValueError("Boundary mismatch")
     geoms=[make_valid(shape(f["geometry"])) for f in features]
-    tree=STRtree(geoms); metrics=("osm_bus_stops","osm_rail_stops","osm_bicycle_parking","osm_park_nodes")
+    tree=STRtree(geoms); metrics=("osm_bus_stops","osm_rail_stops","osm_bicycle_parking","osm_park_nodes","osm_health_nodes","osm_culture_nodes")
     counts={i:{m:0 for m in metrics} for i in ids}
     class Handler(osmium.SimpleHandler):
         def node(self,n):
@@ -124,6 +124,8 @@ def osm(profiles):
                 keys.append("osm_rail_stops")
             if tags.get("amenity")=="bicycle_parking": keys.append("osm_bicycle_parking")
             if tags.get("leisure")=="park": keys.append("osm_park_nodes")
+            if tags.get("amenity") in ("clinic","doctors","hospital","pharmacy"): keys.append("osm_health_nodes")
+            if tags.get("amenity") in ("theatre","arts_centre","cinema","library") or tags.get("tourism") in ("museum","gallery"): keys.append("osm_culture_nodes")
             if not keys or not n.location.valid(): return
             p=Point(n.location.lon,n.location.lat)
             found=tree.query(p,predicate="covered_by")
@@ -139,7 +141,7 @@ def osm(profiles):
                 if size>2_000_000_000: raise ValueError("OSM extract too large")
                 file.write(chunk)
         if size<10_000_000: raise ValueError("OSM extract incomplete")
-        Handler().apply_file(str(target),locations=False,filters=[osmium.filter.EntityFilter(osmium.osm.NODE),osmium.filter.KeyFilter("highway","public_transport","railway","amenity","leisure")])
+        Handler().apply_file(str(target),locations=False,filters=[osmium.filter.EntityFilter(osmium.osm.NODE),osmium.filter.KeyFilter("highway","public_transport","railway","amenity","leisure","tourism")])
         # Header date is the extract timestamp if provided; otherwise label download date.
         reader=osmium.io.Reader(str(target)); header=reader.header()
         stamp=header.get("osmosis_replication_timestamp"); reader.close()
@@ -151,6 +153,7 @@ def osm(profiles):
     return (stamp or datetime.now(timezone.utc).isoformat())[:10],result
 
 def due(prev,now):
+    if prev.get("ok") and "osm_bus_stops" in prev.get("rows",{}).get("tr",{}) and "osm_health_nodes" not in prev["rows"]["tr"]: return True
     if not prev.get("checked_at"): return True
     return now-datetime.fromisoformat(prev["checked_at"])>=timedelta(days=7 if prev.get("ok") else 1)
 

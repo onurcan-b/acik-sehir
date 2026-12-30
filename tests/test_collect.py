@@ -13,7 +13,7 @@ class Tests(unittest.TestCase):
             ts=["2026-12-27T11:00","2026-12-27T12:00","2026-12-27T13:00"]
             return {"hourly":{"time":ts,**{m:[1,None,2] for m in params["hourly"].split(",")}}}
         rows=model_rows("izmir",(38,27),"weather",NOW,fake)
-        self.assertEqual(len(rows),6)
+        self.assertEqual(len(rows),7)
         self.assertTrue(all(r["hour_utc"]=="2026-12-27T11:00:00+00:00" for r in rows))
     def test_traffic_local_time(self):
         rows=traffic_rows(NOW,lambda url:[{"TrafficIndex":40,"TrafficIndexDate":"2026-12-27T14:00:00"},{"TrafficIndex":101,"TrafficIndexDate":"2026-12-27T14:00:00"}])

@@ -90,7 +90,13 @@ Belediye kaynağı kesildiğinde son başarılı veri, varsa, zaman damgasıyla 
 | [TCMB](https://www.tcmb.gov.tr/) | Yeni Kiracı Kira Endeksi yıllık yüzde değişimi, 19 istatistik bölgesi (Grafik 8); 81 il bölgeleriyle eşleştirilir | Aylık / günlük |
 | [BETAM / sahibindex](https://betam.bahcesehir.edu.tr/) | Ortalama kiralık konut ilan TL/m²; İstanbul, Ankara, İzmir ve Türkiye geneli | Aylık / günlük |
 
-## Bileşik skorlar v3
+## Bileşik skorlar v4
+
+30 Aralık 2026 itibarıyla illerin yapısal göstergeleri sabit başlangıç dağılımına göre puanlanır. Saatlik skor kayıtları 30 gün saklanır. Kartlar aynı saatin 24 saatlik değişimini ve son yedi günün örneklerini gösterir. Eksik örneklerde çizgi kesilir.
+
+Ortak ek bileşen varsa tema içinde %15 ağırlık alır. Yaşanabilirlikte il benzin fiyatı (60–120 TL/litre ters doğrusal pilot ölçek), ulaşımda saatlik görüş mesafesi (0–5 km), güvenlikte geçerli MGM uyarısı (ilin en yüksek seviyesi) kullanılır. Yapısal koşullarda haritalanmış sağlık, kültürde kültür tesisi noktaları haftalık Geofabrik verisinden sayılır. 100 bin kişi başına sırasıyla 10 ve 3 nokta, ek bileşende 50 puana karşılık gelir. OSM haritalama yoğunluğu sonuçları etkiler. İzmir etkinlikleri ve nöbetçi eczaneler yerel göstergelerdir.
+
+### Temel bileşenler (v3)
 
 Şehir Nabzı, yedi temanın eşit ağırlıklı ortalamasıdır (tam kapsamada her biri 1/7). Kişisel uyum aynı temalara kullanıcı ağırlıkları uygular. Skorlar açıklanabilir deneysel endekslerdir, önceki sürüm ile karşılaştırılamaz. Tekil normalizasyon ve ağırlıkların tek kaynağı [scores.js](docs/scores.js).
 

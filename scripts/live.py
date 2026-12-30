@@ -72,6 +72,16 @@ def pharmacies(profiles, now, old):
         if rows:
             for i,r in ex.map(one,[i for i in missing if i not in probe]):
                 if r is not None: rows[i]=r
+    if "izmir" in profiles and "izmir" not in rows:
+        try:
+            url = "https://openapi.izmir.bel.tr/api/ibb/nobetcieczaneler"
+            published = json.loads(get(url))
+            names = {(r["Adi"],r.get("Adres")) for r in published if r["Tarih"][:10] == day}
+            if names:
+                rows["izmir"] = {"period":day,"observed_at":now.isoformat(),"source":url,
+                                 "duty_pharmacies":len(names),"duty_pharmacies_per_100k":round(100000*len(names)/profiles["izmir"]["population"],2)}
+        except (OSError,ValueError,TypeError,KeyError):
+            pass
     if not rows: raise ValueError("daily official lists pending or unavailable")
     return rows,day
 
@@ -89,6 +99,16 @@ def air(payload, ids, now):
             if x is not None:
                 vals[city][key].append(x); dates[city].append(t)
     rows={i:{**{k:round(median(v),2) for k,v in data.items()},**{k+"_stations":len(v) for k,v in data.items()},"period":max(dates[i]).isoformat()} for i,data in vals.items()}
+    if "izmir" in profiles and "izmir" not in rows:
+        try:
+            url = "https://openapi.izmir.bel.tr/api/ibb/nobetcieczaneler"
+            published = json.loads(get(url))
+            names = {(r["Adi"],r.get("Adres")) for r in published if r["Tarih"][:10] == day}
+            if names:
+                rows["izmir"] = {"period":day,"observed_at":now.isoformat(),"source":url,
+                                 "duty_pharmacies":len(names),"duty_pharmacies_per_100k":round(100000*len(names)/profiles["izmir"]["population"],2)}
+        except (OSError,ValueError,TypeError,KeyError):
+            pass
     if not rows: raise ValueError("no fresh station measurements")
     return rows,max(r["period"] for r in rows.values())
 
