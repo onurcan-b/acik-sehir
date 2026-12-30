@@ -436,9 +436,14 @@ function sample(k,t){
  if(k==='traffic_index')return [];
  return Object.keys(profiles).map(i=>valueAt(i,k,t)).filter(Number.isFinite)
 }
+const historicalScoreKeys=['pulseScore',...CityScores.themes];
+function usesMapEstimate(k,t){
+ const index=historicalScoreKeys.indexOf(k), record=scoreHistory[t];
+ return index>=0&&record?.reconstructed&&!Number.isFinite(record.tr?.[index]);
+}
 function valueAt(id,k,t){
- const index=['pulseScore',...CityScores.themes].indexOf(k);
- if(index>=0 && scoreHistory[t]?.[id])return scoreHistory[t][id][index];
+ const index=historicalScoreKeys.indexOf(k);
+ if(index>=0 && scoreHistory[t]?.[id]&&!usesMapEstimate(k,t))return scoreHistory[t][id][index];
  if(liveFields[k])return liveValue(id,k);
  if(k==='pulseScore')return model.overall(id,t);
  if(k==='personalFit')return fitScore(id,t);
@@ -619,9 +624,9 @@ function paint(){
  if(rateByCount[k])legend.append(el('span','','Mutlak sayı · renkler risk veya kalite anlamına gelmez'));
  const x=get(city);const country=city==='tr';
  let before=times.find(s=>Date.parse(s)===Date.parse(t)-86400000)||Object.keys(frames).find(s=>Date.parse(s)===Date.parse(t)-86400000),old=valueAt(city,k,before);
- let hero=el('div','hero');hero.append(el('p','',label+(country&&liveFields[k]?(['duty_pharmacies','thermal_anomalies','water_outages'].includes(k)?' · kapsanan illerin toplamı':k==='duty_pharmacies_per_100k'?' · kapsanan nüfusa göre oran':' · kapsanan illerin ortalaması'):'')+(country?((socialKeys[k]||CityScores.civicKeys[k])?' · Türkiye geneli':' · '+sample(k,t).length+'/81 il') :'')),el('div','big',x==null?'Veri yok':fmt(x,countPairs[k]?2:1)+' '+unit),el('small','',fixed?(k==='events'?quakeSource+' · son 7 gün':stamp(city,k)):date(t)+(old!=null&&x!=null?' · 24 saatte '+(x>old?'+':'')+fmt(x-old):'')));
+ let hero=el('div','hero');hero.append(el('p','',label+(country&&liveFields[k]?(['duty_pharmacies','thermal_anomalies','water_outages'].includes(k)?' · kapsanan illerin toplamı':k==='duty_pharmacies_per_100k'?' · kapsanan nüfusa göre oran':' · kapsanan illerin ortalaması'):'')+(country?((socialKeys[k]||CityScores.civicKeys[k])?' · Türkiye geneli':' · '+sample(k,t).length+'/81 il') :'')),el('div','big',x==null?'Veri yok':fmt(x,countPairs[k]?2:1)+' '+unit),el('small','',fixed?(k==='events'?quakeSource+' · son 7 gün':stamp(city,k)):date(t)+(usesMapEstimate(k,t)&&x!=null?' · Güncel yapısal verilerle tahmin':'')+(!usesMapEstimate(k,t)&&!usesMapEstimate(k,before)&&old!=null&&x!=null?' · 24 saatte '+(x>old?'+':'')+fmt(x-old):'')));
  $('hero').replaceChildren(hero);
- $('scoreline').replaceChildren(...['pulseScore',...CityScores.themes].map(s=>{const n=valueAt(city,s,t),card=tile(fields[s][0],fmt(n),s==='pulseScore'?model.active.length+'/7 tema · /100':themeCoverage(city,s,t));if(typeof n==='number'&&Number.isFinite(n)){const meter=el('div','score-meter'),fill=el('i'),v=Math.max(0,Math.min(100,n));meter.setAttribute('aria-hidden','true');fill.style.width=v+'%';fill.style.background=['#b43e50','#e67845','#f5bd59','#a4cc79','#36a683','#006456'][[17,33,50,67,83].filter(c=>v>=c).length];meter.append(fill);card.append(meter)}scoreTrend(card,city,s,t);return card}));
+ $('scoreline').replaceChildren(...['pulseScore',...CityScores.themes].map(s=>{const n=valueAt(city,s,t),card=tile(fields[s][0],fmt(n),s==='pulseScore'?model.active.length+'/7 tema · /100':themeCoverage(city,s,t));if(typeof n==='number'&&Number.isFinite(n)){const meter=el('div','score-meter'),fill=el('i'),v=Math.max(0,Math.min(100,n));meter.setAttribute('aria-hidden','true');fill.style.width=v+'%';fill.style.background=['#b43e50','#e67845','#f5bd59','#a4cc79','#36a683','#006456'][[17,33,50,67,83].filter(c=>v>=c).length];meter.append(fill);card.append(meter)}if(usesMapEstimate(s,t)&&Number.isFinite(n))card.append(el('small','','Güncel yapısal verilerle tahmin'));scoreTrend(card,city,s,t);return card}));
  renderBreakdown(t);
  renderFit(t);
  $('leaders').replaceChildren(el('b','','En yüksek değerler'),...ranked.slice(0,3).map(i=>{let b=el('button','',profiles[i].name+' '+fmt(get(i),countPairs[k]?2:1));b.onclick=()=>setCity(i);return b}));
