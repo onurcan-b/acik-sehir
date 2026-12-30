@@ -500,7 +500,7 @@
     "name": "Eczane Adresi · TİTCK",
     "source": "https://eczaneadresi.com/api-docs",
     "cadence_hours": 24,
-    "checked_at": "2026-12-30T01:53:16.353977+00:00",
+    "checked_at": "2026-12-30T09:22:33.327663+00:00",
     "ok": false,
     "error": "daily official lists pending or unavailable"
   },
@@ -508,7 +508,7 @@
     "name": "UHKİA · istasyon ölçümleri",
     "source": "https://sim.csb.gov.tr/Services/AirQuality",
     "cadence_hours": 1,
-    "checked_at": "2026-12-30T01:53:16.353977+00:00",
+    "checked_at": "2026-12-30T09:22:33.327663+00:00",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
@@ -516,342 +516,342 @@
     "name": "NASA FIRMS · NOAA-20 VIIRS",
     "source": "https://firms.modaps.eosdis.nasa.gov/",
     "cadence_hours": 3,
-    "checked_at": "2026-12-30T01:53:16.353977+00:00",
+    "checked_at": "2026-12-30T09:22:33.327663+00:00",
     "rows": {
       "adana": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "adiyaman": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "afyonkarahisar": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "agri": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "amasya": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "antalya": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "artvin": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "aydin": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "balikesir": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "ankara": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "aksaray": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "ardahan": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "bartin": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "batman": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "bayburt": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "bilecik": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "bingol": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "bitlis": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "bolu": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "burdur": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "bursa": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "canakkale": {
-        "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "thermal_anomalies": 1,
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "cankiri": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "corum": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "denizli": {
-        "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "thermal_anomalies": 1,
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "diyarbakir": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "duzce": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "edirne": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "elazig": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "erzincan": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "erzurum": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "eskisehir": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "gaziantep": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "giresun": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "gumushane": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "hakkari": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "hatay": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "igdir": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "isparta": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "istanbul": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "izmir": {
-        "thermal_anomalies": 1,
-        "period": "2026-12-29T14:31:00+00:00"
+        "thermal_anomalies": 4,
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "kahramanmaras": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "karabuk": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "karaman": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "kars": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "kastamonu": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "kayseri": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "kilis": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "kirikkale": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "kirklareli": {
-        "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "thermal_anomalies": 3,
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "kirsehir": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "kocaeli": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "konya": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "kutahya": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "malatya": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "manisa": {
-        "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "thermal_anomalies": 2,
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "mardin": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "mersin": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "mugla": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "mus": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "nevsehir": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "nigde": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "ordu": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "osmaniye": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "rize": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "sakarya": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "samsun": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "siirt": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "sinop": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "sivas": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "tekirdag": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "tokat": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "trabzon": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "tunceli": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "usak": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "van": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "yalova": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "yozgat": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "zonguldak": {
-        "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "thermal_anomalies": 1,
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "sirnak": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       },
       "sanliurfa": {
         "thermal_anomalies": 0,
-        "period": "2026-12-29T14:31:00+00:00"
+        "period": "2026-12-30T02:51:00+00:00"
       }
     },
-    "period": "2026-12-29T14:31:00+00:00",
-    "fetched_at": "2026-12-30T01:53:16.353977+00:00",
+    "period": "2026-12-30T02:51:00+00:00",
+    "fetched_at": "2026-12-30T09:22:33.327663+00:00",
     "ok": true
   },
   "water": {
     "name": "İZSU · arıza kaynaklı su kesintileri",
     "source": "https://openapi.izmir.bel.tr/api/izsu/arizakaynaklisukesintileri",
     "cadence_hours": 1,
-    "checked_at": "2026-12-30T01:53:16.353977+00:00",
+    "checked_at": "2026-12-30T09:22:33.327663+00:00",
     "ok": false,
     "error": "HTTP Error 500: Internal Server Error"
   }
