@@ -500,7 +500,7 @@
     "name": "Eczane Adresi · TİTCK",
     "source": "https://eczaneadresi.com/api-docs",
     "cadence_hours": 24,
-    "checked_at": "2026-12-31T06:25:38.459070+00:00",
+    "checked_at": "2026-12-31T15:19:54.133195+00:00",
     "ok": false,
     "rows": {
       "izmir": {
@@ -512,14 +512,14 @@
       }
     },
     "period": "2026-12-31",
-    "fetched_at": "2026-12-31T06:25:38.459070+00:00",
+    "fetched_at": "2026-12-31T15:19:54.133195+00:00",
     "error": "Partial daily coverage; retry scheduled"
   },
   "measured_air": {
     "name": "UHKİA · istasyon ölçümleri",
     "source": "https://sim.csb.gov.tr/Services/AirQuality",
     "cadence_hours": 1,
-    "checked_at": "2026-12-31T06:25:38.459070+00:00",
+    "checked_at": "2026-12-31T15:19:54.133195+00:00",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
@@ -527,7 +527,7 @@
     "name": "NASA FIRMS · NOAA-20 VIIRS",
     "source": "https://firms.modaps.eosdis.nasa.gov/",
     "cadence_hours": 3,
-    "checked_at": "2026-12-31T06:25:38.459070+00:00",
+    "checked_at": "2026-12-31T15:19:54.133195+00:00",
     "rows": {
       "adana": {
         "thermal_anomalies": 0,
@@ -856,13 +856,14 @@
     },
     "period": "2026-12-31T02:34:00+00:00",
     "fetched_at": "2026-12-31T06:25:38.459070+00:00",
-    "ok": true
+    "ok": false,
+    "error": "<urlopen error [Errno 101] Network is unreachable>"
   },
   "water": {
     "name": "İZSU · arıza kaynaklı su kesintileri",
     "source": "https://openapi.izmir.bel.tr/api/izsu/arizakaynaklisukesintileri",
     "cadence_hours": 1,
-    "checked_at": "2026-12-31T06:25:38.459070+00:00",
+    "checked_at": "2026-12-31T15:19:54.133195+00:00",
     "ok": false,
     "error": "HTTP Error 500: Internal Server Error"
   }
