@@ -3,523 +3,523 @@
     "name": "Güncel Akaryakıt Fiyatları",
     "source": "https://guncelakaryakitfiyatlari.com/veri/iller.csv",
     "cadence_hours": 24,
-    "checked_at": "2026-12-31T06:25:38.459070+00:00",
+    "checked_at": "2027-01-01T11:09:00.128277+00:00",
     "rows": {
       "adana": {
-        "fuel_petrol": 79.1,
-        "fuel_diesel": 91.1,
+        "fuel_petrol": 79.3,
+        "fuel_diesel": 86.36,
         "fuel_lpg": 47.92,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "adiyaman": {
-        "fuel_petrol": 79.5,
-        "fuel_diesel": 91.49,
+        "fuel_petrol": 79.7,
+        "fuel_diesel": 86.75,
         "fuel_lpg": 48.07,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "afyonkarahisar": {
-        "fuel_petrol": 79.4,
-        "fuel_diesel": 91.5,
+        "fuel_petrol": 79.6,
+        "fuel_diesel": 86.65,
         "fuel_lpg": 47.71,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "agri": {
-        "fuel_petrol": 79.9,
-        "fuel_diesel": 91.86,
+        "fuel_petrol": 80.1,
+        "fuel_diesel": 87.12,
         "fuel_lpg": 49.48,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "amasya": {
-        "fuel_petrol": 78.9,
-        "fuel_diesel": 90.9,
-        "fuel_lpg": 48.32,
-        "period": "2026-12-24"
+        "fuel_petrol": 79.1,
+        "fuel_diesel": 86.1,
+        "fuel_lpg": 48.34,
+        "period": "2027-01-01"
       },
       "ankara": {
-        "fuel_petrol": 78.3,
-        "fuel_diesel": 90.3,
+        "fuel_petrol": 78.5,
+        "fuel_diesel": 85.5,
         "fuel_lpg": 47.95,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "antalya": {
-        "fuel_petrol": 79.53,
-        "fuel_diesel": 91.6,
+        "fuel_petrol": 79.72,
+        "fuel_diesel": 86.77,
         "fuel_lpg": 47.85,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "artvin": {
-        "fuel_petrol": 79.23,
-        "fuel_diesel": 91.2,
+        "fuel_petrol": 79.4,
+        "fuel_diesel": 86.43,
         "fuel_lpg": 49.12,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "aydin": {
-        "fuel_petrol": 78.8,
-        "fuel_diesel": 90.8,
+        "fuel_petrol": 79.01,
+        "fuel_diesel": 85.98,
         "fuel_lpg": 47.71,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "balikesir": {
-        "fuel_petrol": 78.9,
-        "fuel_diesel": 90.9,
+        "fuel_petrol": 79.11,
+        "fuel_diesel": 86.04,
         "fuel_lpg": 47.65,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "bilecik": {
-        "fuel_petrol": 78.3,
-        "fuel_diesel": 90.05,
+        "fuel_petrol": 78.55,
+        "fuel_diesel": 85.27,
         "fuel_lpg": 47.51,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "bingol": {
-        "fuel_petrol": 79.9,
-        "fuel_diesel": 92.0,
+        "fuel_petrol": 80.19,
+        "fuel_diesel": 87.2,
         "fuel_lpg": 48.4,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "bitlis": {
-        "fuel_petrol": 80.0,
-        "fuel_diesel": 92.0,
+        "fuel_petrol": 80.22,
+        "fuel_diesel": 87.3,
         "fuel_lpg": 48.29,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "bolu": {
-        "fuel_petrol": 78.38,
-        "fuel_diesel": 90.1,
+        "fuel_petrol": 78.69,
+        "fuel_diesel": 85.4,
         "fuel_lpg": 47.54,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "burdur": {
-        "fuel_petrol": 79.4,
-        "fuel_diesel": 91.45,
+        "fuel_petrol": 79.6,
+        "fuel_diesel": 86.65,
         "fuel_lpg": 47.96,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "bursa": {
-        "fuel_petrol": 78.4,
-        "fuel_diesel": 90.19,
+        "fuel_petrol": 78.6,
+        "fuel_diesel": 85.41,
         "fuel_lpg": 47.39,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "canakkale": {
-        "fuel_petrol": 79.0,
-        "fuel_diesel": 90.9,
+        "fuel_petrol": 79.12,
+        "fuel_diesel": 86.15,
         "fuel_lpg": 47.37,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "cankiri": {
-        "fuel_petrol": 78.73,
-        "fuel_diesel": 90.7,
+        "fuel_petrol": 78.92,
+        "fuel_diesel": 85.9,
         "fuel_lpg": 48.14,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "corum": {
-        "fuel_petrol": 78.93,
-        "fuel_diesel": 90.9,
+        "fuel_petrol": 79.2,
+        "fuel_diesel": 86.13,
         "fuel_lpg": 48.12,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "denizli": {
-        "fuel_petrol": 79.1,
-        "fuel_diesel": 91.1,
+        "fuel_petrol": 79.3,
+        "fuel_diesel": 86.27,
         "fuel_lpg": 47.75,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "diyarbakir": {
-        "fuel_petrol": 79.8,
-        "fuel_diesel": 91.9,
+        "fuel_petrol": 80.0,
+        "fuel_diesel": 87.1,
         "fuel_lpg": 48.15,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "edirne": {
-        "fuel_petrol": 78.41,
-        "fuel_diesel": 90.4,
+        "fuel_petrol": 78.6,
+        "fuel_diesel": 85.57,
         "fuel_lpg": 48.03,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "elazig": {
-        "fuel_petrol": 79.97,
-        "fuel_diesel": 91.9,
+        "fuel_petrol": 80.22,
+        "fuel_diesel": 87.25,
         "fuel_lpg": 48.14,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "erzincan": {
-        "fuel_petrol": 79.33,
-        "fuel_diesel": 91.3,
+        "fuel_petrol": 79.52,
+        "fuel_diesel": 86.55,
         "fuel_lpg": 48.82,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "erzurum": {
-        "fuel_petrol": 79.37,
-        "fuel_diesel": 91.31,
+        "fuel_petrol": 79.51,
+        "fuel_diesel": 86.6,
         "fuel_lpg": 48.7,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "eskisehir": {
-        "fuel_petrol": 78.56,
-        "fuel_diesel": 90.3,
+        "fuel_petrol": 78.8,
+        "fuel_diesel": 85.53,
         "fuel_lpg": 47.7,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "gaziantep": {
-        "fuel_petrol": 79.2,
-        "fuel_diesel": 91.2,
+        "fuel_petrol": 79.41,
+        "fuel_diesel": 86.45,
         "fuel_lpg": 47.98,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "giresun": {
-        "fuel_petrol": 79.15,
-        "fuel_diesel": 91.1,
+        "fuel_petrol": 79.33,
+        "fuel_diesel": 86.37,
         "fuel_lpg": 48.36,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "gumushane": {
-        "fuel_petrol": 79.1,
-        "fuel_diesel": 91.0,
+        "fuel_petrol": 79.3,
+        "fuel_diesel": 86.3,
         "fuel_lpg": 48.71,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "hakkari": {
-        "fuel_petrol": 80.01,
-        "fuel_diesel": 92.0,
+        "fuel_petrol": 80.27,
+        "fuel_diesel": 87.3,
         "fuel_lpg": 48.97,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "hatay": {
-        "fuel_petrol": 79.0,
-        "fuel_diesel": 91.0,
+        "fuel_petrol": 79.2,
+        "fuel_diesel": 86.26,
         "fuel_lpg": 47.98,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "isparta": {
-        "fuel_petrol": 79.4,
-        "fuel_diesel": 91.5,
+        "fuel_petrol": 79.61,
+        "fuel_diesel": 86.68,
         "fuel_lpg": 48.04,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "mersin": {
-        "fuel_petrol": 79.11,
-        "fuel_diesel": 91.1,
+        "fuel_petrol": 79.3,
+        "fuel_diesel": 86.39,
         "fuel_lpg": 48.01,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "izmir": {
-        "fuel_petrol": 78.6,
-        "fuel_diesel": 90.5,
+        "fuel_petrol": 78.8,
+        "fuel_diesel": 85.73,
         "fuel_lpg": 47.64,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "kars": {
-        "fuel_petrol": 79.4,
-        "fuel_diesel": 91.38,
+        "fuel_petrol": 79.6,
+        "fuel_diesel": 86.63,
         "fuel_lpg": 48.76,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "kastamonu": {
-        "fuel_petrol": 79.05,
-        "fuel_diesel": 91.0,
+        "fuel_petrol": 79.21,
+        "fuel_diesel": 86.2,
         "fuel_lpg": 48.26,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "kayseri": {
-        "fuel_petrol": 79.3,
-        "fuel_diesel": 91.29,
+        "fuel_petrol": 79.5,
+        "fuel_diesel": 86.5,
         "fuel_lpg": 48.04,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "kirklareli": {
-        "fuel_petrol": 78.43,
-        "fuel_diesel": 90.39,
+        "fuel_petrol": 78.64,
+        "fuel_diesel": 85.6,
         "fuel_lpg": 47.98,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "kirsehir": {
-        "fuel_petrol": 78.65,
-        "fuel_diesel": 90.6,
+        "fuel_petrol": 78.83,
+        "fuel_diesel": 85.8,
         "fuel_lpg": 48.12,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "kocaeli": {
-        "fuel_petrol": 77.74,
-        "fuel_diesel": 89.5,
+        "fuel_petrol": 78.0,
+        "fuel_diesel": 84.73,
         "fuel_lpg": 47.41,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "konya": {
-        "fuel_petrol": 79.3,
-        "fuel_diesel": 91.4,
+        "fuel_petrol": 79.55,
+        "fuel_diesel": 86.66,
         "fuel_lpg": 47.98,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "kutahya": {
-        "fuel_petrol": 79.21,
-        "fuel_diesel": 91.0,
-        "fuel_lpg": 47.87,
-        "period": "2026-12-24"
+        "fuel_petrol": 79.5,
+        "fuel_diesel": 86.25,
+        "fuel_lpg": 47.89,
+        "period": "2027-01-01"
       },
       "malatya": {
-        "fuel_petrol": 79.5,
-        "fuel_diesel": 91.4,
+        "fuel_petrol": 79.71,
+        "fuel_diesel": 86.72,
         "fuel_lpg": 48.1,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "manisa": {
-        "fuel_petrol": 78.69,
-        "fuel_diesel": 90.6,
+        "fuel_petrol": 78.9,
+        "fuel_diesel": 85.85,
         "fuel_lpg": 47.66,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "kahramanmaras": {
-        "fuel_petrol": 79.3,
-        "fuel_diesel": 91.29,
+        "fuel_petrol": 79.5,
+        "fuel_diesel": 86.56,
         "fuel_lpg": 47.95,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "mardin": {
-        "fuel_petrol": 79.8,
-        "fuel_diesel": 91.9,
+        "fuel_petrol": 80.03,
+        "fuel_diesel": 87.1,
         "fuel_lpg": 48.11,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "mugla": {
-        "fuel_petrol": 79.17,
-        "fuel_diesel": 91.15,
+        "fuel_petrol": 79.41,
+        "fuel_diesel": 86.32,
         "fuel_lpg": 47.81,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "mus": {
-        "fuel_petrol": 79.93,
-        "fuel_diesel": 91.9,
+        "fuel_petrol": 80.11,
+        "fuel_diesel": 87.2,
         "fuel_lpg": 48.41,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "nevsehir": {
-        "fuel_petrol": 79.2,
-        "fuel_diesel": 91.2,
+        "fuel_petrol": 79.4,
+        "fuel_diesel": 86.39,
         "fuel_lpg": 48.18,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "nigde": {
-        "fuel_petrol": 79.1,
-        "fuel_diesel": 91.09,
+        "fuel_petrol": 79.3,
+        "fuel_diesel": 86.35,
         "fuel_lpg": 47.89,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "ordu": {
-        "fuel_petrol": 78.94,
-        "fuel_diesel": 90.88,
+        "fuel_petrol": 79.1,
+        "fuel_diesel": 86.07,
         "fuel_lpg": 48.21,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "rize": {
-        "fuel_petrol": 79.1,
-        "fuel_diesel": 91.0,
+        "fuel_petrol": 79.21,
+        "fuel_diesel": 86.26,
         "fuel_lpg": 48.74,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "sakarya": {
-        "fuel_petrol": 78.04,
-        "fuel_diesel": 89.8,
+        "fuel_petrol": 78.3,
+        "fuel_diesel": 85.05,
         "fuel_lpg": 47.26,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "samsun": {
-        "fuel_petrol": 78.9,
-        "fuel_diesel": 90.9,
+        "fuel_petrol": 79.12,
+        "fuel_diesel": 86.1,
         "fuel_lpg": 48.11,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "siirt": {
-        "fuel_petrol": 79.84,
-        "fuel_diesel": 91.9,
+        "fuel_petrol": 80.04,
+        "fuel_diesel": 87.1,
         "fuel_lpg": 48.17,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "sinop": {
-        "fuel_petrol": 78.97,
-        "fuel_diesel": 90.9,
+        "fuel_petrol": 79.15,
+        "fuel_diesel": 86.1,
         "fuel_lpg": 48.34,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "sivas": {
-        "fuel_petrol": 79.31,
-        "fuel_diesel": 91.3,
+        "fuel_petrol": 79.51,
+        "fuel_diesel": 86.45,
         "fuel_lpg": 48.47,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "tekirdag": {
-        "fuel_petrol": 78.02,
-        "fuel_diesel": 90.0,
+        "fuel_petrol": 78.2,
+        "fuel_diesel": 85.13,
         "fuel_lpg": 47.57,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "tokat": {
-        "fuel_petrol": 78.93,
-        "fuel_diesel": 90.9,
+        "fuel_petrol": 79.11,
+        "fuel_diesel": 86.09,
         "fuel_lpg": 48.44,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "trabzon": {
-        "fuel_petrol": 79.04,
-        "fuel_diesel": 91.0,
+        "fuel_petrol": 79.21,
+        "fuel_diesel": 86.29,
         "fuel_lpg": 48.47,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "tunceli": {
-        "fuel_petrol": 79.91,
-        "fuel_diesel": 91.93,
+        "fuel_petrol": 80.04,
+        "fuel_diesel": 87.21,
         "fuel_lpg": 48.81,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "sanliurfa": {
-        "fuel_petrol": 79.41,
-        "fuel_diesel": 91.4,
+        "fuel_petrol": 79.62,
+        "fuel_diesel": 86.7,
         "fuel_lpg": 48.06,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "usak": {
-        "fuel_petrol": 79.1,
-        "fuel_diesel": 91.1,
+        "fuel_petrol": 79.3,
+        "fuel_diesel": 86.29,
         "fuel_lpg": 47.79,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "van": {
-        "fuel_petrol": 79.9,
-        "fuel_diesel": 91.9,
+        "fuel_petrol": 80.1,
+        "fuel_diesel": 87.15,
         "fuel_lpg": 48.42,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "yozgat": {
-        "fuel_petrol": 79.0,
-        "fuel_diesel": 90.9,
+        "fuel_petrol": 79.2,
+        "fuel_diesel": 86.15,
         "fuel_lpg": 48.4,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "zonguldak": {
-        "fuel_petrol": 78.59,
-        "fuel_diesel": 90.3,
+        "fuel_petrol": 78.79,
+        "fuel_diesel": 85.53,
         "fuel_lpg": 47.79,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "aksaray": {
-        "fuel_petrol": 79.21,
-        "fuel_diesel": 91.17,
+        "fuel_petrol": 79.41,
+        "fuel_diesel": 86.44,
         "fuel_lpg": 48.08,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "bayburt": {
-        "fuel_petrol": 79.2,
-        "fuel_diesel": 91.2,
+        "fuel_petrol": 79.4,
+        "fuel_diesel": 86.43,
         "fuel_lpg": 48.81,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "karaman": {
-        "fuel_petrol": 79.2,
-        "fuel_diesel": 91.2,
+        "fuel_petrol": 79.4,
+        "fuel_diesel": 86.45,
         "fuel_lpg": 48.24,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "kirikkale": {
-        "fuel_petrol": 78.61,
-        "fuel_diesel": 90.6,
+        "fuel_petrol": 78.81,
+        "fuel_diesel": 85.8,
         "fuel_lpg": 47.91,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "batman": {
-        "fuel_petrol": 79.8,
-        "fuel_diesel": 91.9,
+        "fuel_petrol": 80.02,
+        "fuel_diesel": 87.1,
         "fuel_lpg": 48.29,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "sirnak": {
-        "fuel_petrol": 79.91,
-        "fuel_diesel": 91.99,
+        "fuel_petrol": 80.11,
+        "fuel_diesel": 87.21,
         "fuel_lpg": 48.54,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "bartin": {
-        "fuel_petrol": 78.7,
-        "fuel_diesel": 90.5,
+        "fuel_petrol": 79.0,
+        "fuel_diesel": 85.79,
         "fuel_lpg": 47.9,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "ardahan": {
-        "fuel_petrol": 79.4,
-        "fuel_diesel": 91.4,
+        "fuel_petrol": 79.62,
+        "fuel_diesel": 86.64,
         "fuel_lpg": 49.05,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "igdir": {
-        "fuel_petrol": 79.87,
-        "fuel_diesel": 91.84,
+        "fuel_petrol": 80.1,
+        "fuel_diesel": 87.13,
         "fuel_lpg": 49.58,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "yalova": {
-        "fuel_petrol": 78.04,
-        "fuel_diesel": 89.8,
+        "fuel_petrol": 78.21,
+        "fuel_diesel": 85.02,
         "fuel_lpg": 47.19,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "karabuk": {
-        "fuel_petrol": 78.7,
-        "fuel_diesel": 90.49,
-        "fuel_lpg": 47.66,
-        "period": "2026-12-24"
+        "fuel_petrol": 78.83,
+        "fuel_diesel": 85.71,
+        "fuel_lpg": 47.67,
+        "period": "2027-01-01"
       },
       "kilis": {
-        "fuel_petrol": 79.02,
-        "fuel_diesel": 91.0,
+        "fuel_petrol": 79.2,
+        "fuel_diesel": 86.24,
         "fuel_lpg": 47.63,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "osmaniye": {
-        "fuel_petrol": 79.0,
-        "fuel_diesel": 91.0,
+        "fuel_petrol": 79.21,
+        "fuel_diesel": 86.25,
         "fuel_lpg": 47.97,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "duzce": {
-        "fuel_petrol": 78.23,
-        "fuel_diesel": 90.0,
+        "fuel_petrol": 78.5,
+        "fuel_diesel": 85.22,
         "fuel_lpg": 47.51,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       },
       "istanbul": {
-        "fuel_petrol": 77.23,
-        "fuel_diesel": 89.1,
+        "fuel_petrol": 77.44,
+        "fuel_diesel": 84.3,
         "fuel_lpg": 47.52,
-        "period": "2026-12-24"
+        "period": "2027-01-01"
       }
     },
-    "period": "2026-12-24",
-    "fetched_at": "2026-12-31T06:25:38.459070+00:00",
+    "period": "2027-01-01",
+    "fetched_at": "2027-01-01T11:09:00.128277+00:00",
     "ok": true
   },
   "pharmacy": {
     "name": "Eczane Adresi · TİTCK",
     "source": "https://eczaneadresi.com/api-docs",
     "cadence_hours": 24,
-    "checked_at": "2027-01-01T02:45:18.176273+00:00",
+    "checked_at": "2027-01-01T11:09:00.128277+00:00",
     "ok": false,
     "rows": {
       "izmir": {
-        "period": "2026-12-31",
-        "observed_at": "2026-12-31T06:25:38.459070+00:00",
+        "period": "2027-01-01",
+        "observed_at": "2027-01-01T11:09:00.128277+00:00",
         "source": "https://openapi.izmir.bel.tr/api/ibb/nobetcieczaneler",
-        "duty_pharmacies": 73,
-        "duty_pharmacies_per_100k": 1.62
+        "duty_pharmacies": 74,
+        "duty_pharmacies_per_100k": 1.64
       }
     },
-    "period": "2026-12-31",
-    "fetched_at": "2026-12-31T15:19:54.133195+00:00",
-    "error": "daily official lists pending or unavailable"
+    "period": "2027-01-01",
+    "fetched_at": "2027-01-01T11:09:00.128277+00:00",
+    "error": "Partial daily coverage; retry scheduled"
   },
   "measured_air": {
     "name": "UHKİA · istasyon ölçümleri",
     "source": "https://sim.csb.gov.tr/Services/AirQuality",
     "cadence_hours": 1,
-    "checked_at": "2027-01-01T02:45:18.176273+00:00",
+    "checked_at": "2027-01-01T11:09:00.128277+00:00",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
@@ -527,7 +527,7 @@
     "name": "NASA FIRMS · NOAA-20 VIIRS",
     "source": "https://firms.modaps.eosdis.nasa.gov/",
     "cadence_hours": 3,
-    "checked_at": "2027-01-01T02:45:18.176273+00:00",
+    "checked_at": "2027-01-01T11:09:00.128277+00:00",
     "rows": {
       "adana": {
         "thermal_anomalies": 0,
@@ -682,7 +682,7 @@
         "period": "2026-12-31T22:52:00+00:00"
       },
       "isparta": {
-        "thermal_anomalies": 2,
+        "thermal_anomalies": 0,
         "period": "2026-12-31T22:52:00+00:00"
       },
       "istanbul": {
@@ -738,7 +738,7 @@
         "period": "2026-12-31T22:52:00+00:00"
       },
       "konya": {
-        "thermal_anomalies": 4,
+        "thermal_anomalies": 0,
         "period": "2026-12-31T22:52:00+00:00"
       },
       "kutahya": {
@@ -855,14 +855,14 @@
       }
     },
     "period": "2026-12-31T22:52:00+00:00",
-    "fetched_at": "2027-01-01T02:45:18.176273+00:00",
+    "fetched_at": "2027-01-01T11:09:00.128277+00:00",
     "ok": true
   },
   "water": {
     "name": "İZSU · arıza kaynaklı su kesintileri",
     "source": "https://openapi.izmir.bel.tr/api/izsu/arizakaynaklisukesintileri",
     "cadence_hours": 1,
-    "checked_at": "2027-01-01T02:45:18.176273+00:00",
+    "checked_at": "2027-01-01T11:09:00.128277+00:00",
     "ok": false,
     "error": "HTTP Error 500: Internal Server Error"
   }
