@@ -500,7 +500,7 @@
     "name": "Eczane Adresi · TİTCK",
     "source": "https://eczaneadresi.com/api-docs",
     "cadence_hours": 24,
-    "checked_at": "2027-01-01T18:52:50.669581+00:00",
+    "checked_at": "2027-01-02T00:45:47.909623+00:00",
     "ok": false,
     "rows": {
       "izmir": {
@@ -513,13 +513,13 @@
     },
     "period": "2027-01-01",
     "fetched_at": "2027-01-01T18:52:50.669581+00:00",
-    "error": "Partial daily coverage; retry scheduled"
+    "error": "daily official lists pending or unavailable"
   },
   "measured_air": {
     "name": "UHKİA · istasyon ölçümleri",
     "source": "https://sim.csb.gov.tr/Services/AirQuality",
     "cadence_hours": 1,
-    "checked_at": "2027-01-01T18:52:50.669581+00:00",
+    "checked_at": "2027-01-02T00:45:47.909623+00:00",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
@@ -527,7 +527,7 @@
     "name": "NASA FIRMS · NOAA-20 VIIRS",
     "source": "https://firms.modaps.eosdis.nasa.gov/",
     "cadence_hours": 3,
-    "checked_at": "2027-01-01T18:52:50.669581+00:00",
+    "checked_at": "2027-01-02T00:45:47.909623+00:00",
     "rows": {
       "adana": {
         "thermal_anomalies": 0,
@@ -614,7 +614,7 @@
         "period": "2027-01-01T15:24:00+00:00"
       },
       "canakkale": {
-        "thermal_anomalies": 1,
+        "thermal_anomalies": 0,
         "period": "2027-01-01T15:24:00+00:00"
       },
       "cankiri": {
@@ -734,7 +734,7 @@
         "period": "2027-01-01T15:24:00+00:00"
       },
       "kocaeli": {
-        "thermal_anomalies": 1,
+        "thermal_anomalies": 0,
         "period": "2027-01-01T15:24:00+00:00"
       },
       "konya": {
@@ -758,7 +758,7 @@
         "period": "2027-01-01T15:24:00+00:00"
       },
       "mersin": {
-        "thermal_anomalies": 2,
+        "thermal_anomalies": 0,
         "period": "2027-01-01T15:24:00+00:00"
       },
       "mugla": {
@@ -842,7 +842,7 @@
         "period": "2027-01-01T15:24:00+00:00"
       },
       "zonguldak": {
-        "thermal_anomalies": 4,
+        "thermal_anomalies": 0,
         "period": "2027-01-01T15:24:00+00:00"
       },
       "sirnak": {
@@ -855,14 +855,14 @@
       }
     },
     "period": "2027-01-01T15:24:00+00:00",
-    "fetched_at": "2027-01-01T18:52:50.669581+00:00",
+    "fetched_at": "2027-01-02T00:45:47.909623+00:00",
     "ok": true
   },
   "water": {
     "name": "İZSU · arıza kaynaklı su kesintileri",
     "source": "https://openapi.izmir.bel.tr/api/izsu/arizakaynaklisukesintileri",
     "cadence_hours": 1,
-    "checked_at": "2027-01-01T18:52:50.669581+00:00",
+    "checked_at": "2027-01-02T00:45:47.909623+00:00",
     "ok": false,
     "error": "HTTP Error 500: Internal Server Error"
   }
