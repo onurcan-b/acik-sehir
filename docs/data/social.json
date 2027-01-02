@@ -2256,7 +2256,7 @@
     "name": "TCMB Yeni Kiracı Kira Endeksi",
     "cadence": "monthly",
     "check_days": 1,
-    "checked_at": "2027-01-01T02:45:13.703026+00:00",
+    "checked_at": "2027-01-02T07:46:31.069648+00:00",
     "period": "2026-11",
     "rows": {
       "istanbul": {
@@ -2597,7 +2597,7 @@
     "name": "BETAM / sahibindex",
     "cadence": "monthly",
     "check_days": 1,
-    "checked_at": "2027-01-01T02:45:13.703026+00:00",
+    "checked_at": "2027-01-02T07:46:31.069648+00:00",
     "period": "2026-10",
     "rows": {
       "tr": {
